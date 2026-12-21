@@ -3,48 +3,155 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jana 每日中文新闻早报 · 2026-12-21</title>
+<title>Jana 每日晨报 · Daily Briefing</title>
 <style>
-  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:#0b1224; color:#e2e8f0; line-height:1.65; }
-  .wrap { max-width:680px; margin:0 auto; padding:16px 16px 48px; }
-  .lang-nav { display:flex; justify-content:center; gap:10px; margin-bottom:18px; }
-  .lang-nav a { padding:7px 18px; border-radius:999px; text-decoration:none; font-size:14px; font-weight:600; color:#94a3b8; background:#111c36; border:1px solid #24324d; }
-  .lang-nav a.active { color:#fff; background:#1d4ed8; border-color:#38bdf8; }
-  .hdr { text-align:center; margin-bottom:18px; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif; background:#0b1224; color:#e2e8f0; line-height:1.65; }
+  .wrap { max-width:720px; margin:0 auto; padding:16px 16px 52px; }
+  .top-bar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:18px; padding-bottom:12px; border-bottom:1px solid #1e2d4a; }
+  .lang-nav { display:flex; gap:8px; }
+  .lang-btn { padding:7px 16px; border-radius:999px; font-size:14px; font-weight:600; color:#94a3b8; background:#111c36; border:1px solid #24324d; cursor:pointer; }
+  .lang-btn.active { color:#fff; background:#1d4ed8; border-color:#38bdf8; }
+  .archive-box { display:flex; align-items:center; gap:6px; font-size:13px; color:#94a3b8; }
+  select#archive-select { padding:6px 10px; border-radius:8px; border:1px solid #2a3c5f; background:#111c36; color:#e2e8f0; font-size:13px; cursor:pointer; }
+  .hdr { text-align:center; margin-bottom:16px; }
   .badge { display:inline-block; padding:4px 12px; border-radius:999px; background:#162a4a; color:#7dd3fc; font-size:13px; border:1px solid #38bdf8; }
-  h1 { font-size:24px; margin:12px 0 4px; color:#fff; }
+  h1 { font-size:25px; margin:12px 0 4px; color:#fff; }
   .sub { font-size:14px; color:#94a3b8; margin:0; }
   .video-box { background:#111c36; border:1px solid #263554; border-radius:16px; padding:10px; margin:18px 0; }
   video { width:100%; max-height:72vh; border-radius:10px; background:#000; display:block; }
-  .note { background:#13203d; border:1px solid #2b426b; border-radius:12px; padding:12px 14px; font-size:14px; color:#bae6fd; margin-bottom:22px; }
-  h2 { font-size:18px; color:#fff; margin:26px 0 12px; }
+  .editors-note { background:#13203d; border-left:4px solid #38bdf8; border-radius:10px; padding:14px 16px; margin:16px 0 22px; }
+  .editors-note-title { font-size:14px; font-weight:700; color:#7dd3fc; margin-bottom:6px; }
+  .editors-note-text { font-size:14.5px; color:#e2e8f0; line-height:1.7; }
+  .note { background:#0f1930; border:1px solid #24324d; border-radius:10px; padding:10px 14px; font-size:13.5px; color:#bae6fd; margin-bottom:18px; }
+  h2 { font-size:18px; color:#fff; margin:24px 0 12px; padding-left:10px; }
   .card { background:#111c36; border:1px solid #24324d; border-radius:12px; padding:14px; margin-bottom:10px; }
-  .card-title { font-size:16px; font-weight:600; color:#fff; margin-bottom:6px; }
+  .card-title { font-size:15.5px; font-weight:600; color:#fff; margin-bottom:6px; }
   .num { color:#38bdf8; margin-right:8px; font-family:monospace; }
   .card-body { font-size:14px; color:#cbd5e1; margin:0 0 6px; }
-  .src { font-size:12px; color:#64748b; }
+  .meta-row { display:flex; justify-content:space-between; font-size:12px; color:#64748b; }
   footer { text-align:center; font-size:12px; color:#64748b; margin-top:32px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="lang-nav">
-    <a href="index.html" class="active">中文早报</a>
-    <a href="en.html">English</a>
+  <div class="top-bar">
+    <div class="lang-nav">
+      <button class="lang-btn active" id="btn-zh" onclick="switchLang('zh')">中文早报</button>
+      <button class="lang-btn" id="btn-en" onclick="switchLang('en')">English</button>
+    </div>
+    <div class="archive-box">
+      <label for="archive-select" id="archive-label">📅 历史归档：</label>
+      <select id="archive-select" onchange="loadBriefing(this.value)"></select>
+    </div>
   </div>
-  <div class="hdr">
-    <span class="badge">07:30 AM NZT · 每日中文新闻早报</span>
-    <h1>Jana 每日晨报</h1>
-    <p class="sub">2026-12-21 星期一</p>
-  </div>
-  <div class="video-box">
-    <video controls playsinline preload="metadata">
-      <source src="latest.mp4" type="video/mp4">
-    </video>
-  </div>
-  <div class="note">🔔 早安！今天是2026年12月21日，星期一，现在是新西兰时间早上七点半，为您播报今日全球、新西兰、中国及AI科技新闻早报。</div>
-  <section><h2 style="border-left:4px solid rgb(56,189,248);padding-left:10px;">世界新闻 TOP 10</h2><div class="card"><div class="card-title"><span class="num">01</span>黎巴嫩贝鲁特爆发大规模反政府抗议</div><p class="card-body">真主党支持者在贝鲁特市中心举行大规模抗议活动，此前该武装组织与黎巴嫩政府之间的权力斗争显著加剧。</p><span class="src">NPR World</span></div><div class="card"><div class="card-title"><span class="num">02</span>以色列爆发抗议浪潮 示威者封锁主要公路</div><p class="card-body">这是自艾森科特担任总理以来以色列最大规模的抗议活动，民众封锁公路并点燃篝火，当局已针对暴力威胁发出警告。</p><span class="src">NPR World</span></div><div class="card"><div class="card-title"><span class="num">03</span>塞尔维亚一工厂爆炸致十六人遇难</div><p class="card-body">塞尔维亚正寻求国际协助调查工厂爆炸事故，不排除任何导致惨剧的原因，据称美方官员将此归咎于俄罗斯间谍。</p><span class="src">BBC World</span></div><div class="card"><div class="card-title"><span class="num">04</span>美拟对以色列实施七十八亿美元军售</div><p class="card-body">美国国务院宣布将向四个盟友出售总额达七十八亿美元的武器，引发民主党议员的强烈质疑与愤慨。</p><span class="src">BBC World</span></div><div class="card"><div class="card-title"><span class="num">05</span>英外交官施压联合国发布关于阿联酋涉苏丹冲突的报告</div><p class="card-body">英国驻联合国代表团正推动尽快公开一份专家报告，该报告指控阿联酋在武器禁运期间持续武装苏丹交战派系。</p><span class="src">The Guardian</span></div><div class="card"><div class="card-title"><span class="num">06</span>电影《沙丘3》在华首映礼据报遭取消</div><p class="card-body">据报该片在中国的首映活动被取消，原因涉及电影服装设计师曾公开表示其设计灵感源自达赖喇嘛。</p><span class="src">The Guardian</span></div><div class="card"><div class="card-title"><span class="num">07</span>泰国外岛发现逾百名罗兴亚等族裔移民</div><p class="card-body">泰国当局在无人岛上发现了一百多名来自孟加拉国和缅甸的移民，其中包括受迫害的罗兴亚人，目前正展开人口贩卖调查。</p><span class="src">Al Jazeera</span></div><div class="card"><div class="card-title"><span class="num">08</span>英国首相提议废除非民选上议院</div><p class="card-body">英国首相安迪·伯纳姆提出计划，拟用民选的“国家与地区参议院”取代拥有七百年历史的上议院。</p><span class="src">NPR World</span></div><div class="card"><div class="card-title"><span class="num">09</span>《一千日的一天》主演热内维耶芙·布卓去世</div><p class="card-body">曾获奥斯卡提名的著名演员热内维耶芙·布卓在洛杉矶去世，享年八十四岁，她在演艺生涯中出演了七十余部电影。</p><span class="src">The Guardian</span></div><div class="card"><div class="card-title"><span class="num">10</span>厄瓜多尔遭极端暴雨侵袭 至少十二人死亡</div><p class="card-body">受厄尔尼诺现象引发的持续暴雨影响，厄瓜多尔多个社区被洪水摧毁，救援人员正在受灾地区搜寻生还者。</p><span class="src">The Guardian</span></div></section><section><h2 style="border-left:4px solid rgb(52,211,153);padding-left:10px;">新西兰新闻 TOP 5</h2><div class="card"><div class="card-title"><span class="num">01</span>坎特伯雷喷射快艇翻覆事故致一人死亡</div><p class="card-body">北坎特伯雷一条河流发生喷射快艇翻覆事故，造成一人死亡，另有四人中度至重伤被送往医院治疗。</p><span class="src">RNZ</span></div><div class="card"><div class="card-title"><span class="num">02</span>达尼丁一号国道发生大量硫酸泄漏事故</div><p class="card-body">数百升硫酸在达尼丁一号国道倾倒，目前该路段仍处于关闭状态，附近一栋建筑物已紧急疏散。</p><span class="src">RNZ</span></div><div class="card"><div class="card-title"><span class="num">03</span>新西兰海岸警卫队取消固定翼空中搜救服务</div><p class="card-body">新西兰海岸警卫队决定正式裁撤奥克兰和北地的空中巡逻单位，该服务自九月以来一直处于停飞状态。</p><span class="src">RNZ</span></div><div class="card"><div class="card-title"><span class="num">04</span>奥波蒂基学校项目为贫困学生免费提供眼镜</div><p class="card-body">Painga项目发出警示称视力问题影响学生学习，目前当地已有部分学生获得免费眼镜，但仍有数百人等待救助。</p><span class="src">RNZ</span></div><div class="card"><div class="card-title"><span class="num">05</span>新西兰圣诞节天气预报：北岛面临强风大雨预警</div><p class="card-body">北岛部分地区已发布强风预警，预计降雨可能影响户外圣诞午餐计划，相关部门提醒民众关注天气变化。</p><span class="src">Stuff / NZ</span></div></section><section><h2 style="border-left:4px solid rgb(251,113,133);padding-left:10px;">中国新闻 TOP 5</h2><div class="card"><div class="card-title"><span class="num">01</span>美参议院通过芯片出口限制法案</div><p class="card-body">针对近期英伟达相关风波，美国参议院通过三项法案收紧芯片出口管控，此举可能引发中方报复并加剧贸易紧张局势。</p><span class="src">SCMP</span></div><div class="card"><div class="card-title"><span class="num">02</span>澳门举行系列活动庆祝回归祖国二十七周年</div><p class="card-body">澳门各地举行庆祝回归二十七周年活动，特区政府强调将把维护国家安全放在首位，展示多元共生的魅力。</p><span class="src">Google News China</span></div><div class="card"><div class="card-title"><span class="num">03</span>黑龙江省对哈尔滨病猪屠宰事件提级调查</div><p class="card-body">针对哈尔滨企业非法屠宰销售濒死病猪丑闻，黑龙江省启动提级调查，此前已有数十人被采取刑事强制措施。</p><span class="src">ThePaper.cn</span></div><div class="card"><div class="card-title"><span class="num">04</span>国泰航空赴新德里航班因刹车过热停飞</div><p class="card-body">国泰航空一架前往新德里的波音777飞机在起飞前因刹车问题停飞，消防人员已到场处置，未发生严重事故。</p><span class="src">SCMP</span></div><div class="card"><div class="card-title"><span class="num">05</span>香港六岁未接种疫苗女童流感重症</div><p class="card-body">香港卫生防护中心通报一名未接种流感疫苗的六岁女童病情危重，当局提醒冬季流感活跃度上升，呼吁市民注意防护。</p><span class="src">SCMP</span></div></section><section><h2 style="border-left:4px solid rgb(167,139,250);padding-left:10px;">IT / AI 科技 TOP 5</h2><div class="card"><div class="card-title"><span class="num">01</span>OpenAI宣称解决千年数学难题之一</div><p class="card-body">OpenAI表示其AI模型成功解决了一项困扰全球数学界数十年的难题，若经证实，将成为AI在科学领域取得的又一突破。</p><span class="src">The Verge</span></div><div class="card"><div class="card-title"><span class="num">02</span>电子前沿基金会发布浏览器插件可屏蔽搜索AI</div><p class="card-body">针对谷歌和必应搜索结果中的AI摘要，电子前沿基金会推出免费浏览器插件，呼吁赋予用户自主关闭AI搜索功能的权利。</p><span class="src">TechCrunch AI</span></div><div class="card"><div class="card-title"><span class="num">03</span>美联邦航空管理局吹哨人指控AI整合导致混乱</div><p class="card-body">美联邦航空局一名空中交通管制员指出，匆忙集成名为SMART的AI工具导致一线人员感到困惑与沮丧，安全隐患引发关注。</p><span class="src">TechCrunch AI</span></div><div class="card"><div class="card-title"><span class="num">04</span>数据中心繁荣带来的甲烷排放警告</div><p class="card-body">研究指出，各大科技巨头为满足AI计算需求大量建设数据中心，依赖气体发动机可能大幅增加甲烷这一强力温室气体的排放。</p><span class="src">MIT Tech Review</span></div><div class="card"><div class="card-title"><span class="num">05</span>Mercor承认其客户因安全事件暂停项目</div><p class="card-body">针对安全事件的指控，初创公司Mercor首席执行官作出回应，并确认部分客户在相关事件后暂停了其项目合作。</p><span class="src">TechCrunch AI</span></div></section>
-  <footer>每日自动更新 · 仅展示最新早报内容</footer>
+  <main id="app"><p style="color:#94a3b8;text-align:center;">正在加载早报内容...</p></main>
+  <footer>Jana Daily Briefing · 每日 07:30 AM NZT 中英文同步自动更新</footer>
 </div>
+<script>
+  let currentLang = 'zh';
+  let latestDate = '';
+  let currentData = null;
+
+  function esc(s) {
+    return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  async function init() {
+    try {
+      const res = await fetch(`archive/manifest.json?t=${Date.now()}`);
+      const dates = await res.json();
+      const select = document.getElementById('archive-select');
+      if (!dates.length) throw new Error('empty');
+      latestDate = dates[0];
+      select.innerHTML = dates.map((d, i) => `<option value="${esc(d)}">${esc(d)}${i === 0 ? ' (最新)' : ''}</option>`).join('');
+      await loadBriefing(dates[0]);
+    } catch (e) {
+      document.getElementById('app').innerHTML = '<p style="color:#94a3b8;text-align:center;">暂无归档数据，请先运行一次 GitHub Actions 生成最新早报。</p>';
+    }
+  }
+
+  async function loadBriefing(dateStr) {
+    const res = await fetch(`archive/${dateStr}.json?t=${Date.now()}`);
+    currentData = await res.json();
+    render();
+  }
+
+  function switchLang(lang) {
+    currentLang = lang;
+    document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('archive-label').textContent = lang === 'zh' ? '📅 历史归档：' : '📅 Archive:';
+    render();
+  }
+
+  function render() {
+    if (!currentData) return;
+    const isLatest = currentData.date === latestDate;
+    const app = document.getElementById('app');
+
+    if (currentLang === 'zh') {
+      const sections = [
+        { key: 'world', title: '世界新闻 TOP 10', color: '#38bdf8' },
+        { key: 'nz', title: '新西兰新闻 TOP 5', color: '#34d399' },
+        { key: 'china', title: '中国新闻 TOP 5', color: '#fb7185' },
+        { key: 'ai', title: 'IT / AI 科技 TOP 5', color: '#a78bfa' }
+      ];
+      const videoHtml = isLatest
+        ? `<div class="video-box"><video controls playsinline preload="metadata"><source src="latest.mp4?t=${encodeURIComponent(currentData.date)}" type="video/mp4"></video></div>`
+        : '';
+      const editorHtml = currentData.zh_editors_note
+        ? `<div class="editors-note"><div class="editors-note-title">🧭 今日主编观察</div><div class="editors-note-text">${esc(currentData.zh_editors_note)}</div></div>`
+        : '';
+      app.innerHTML = `
+        <div class="hdr">
+          <span class="badge">${esc(currentData.generated_at)} · 每日中文新闻早报</span>
+          <h1>Jana 每日晨报</h1>
+          <p class="sub">${esc(currentData.display_date_zh)}</p>
+        </div>
+        ${videoHtml}
+        <div class="note">🔔 ${esc(currentData.greeting_zh)}</div>
+        ${editorHtml}
+        ${sections.map(sec => {
+          const items = (currentData.zh_news && currentData.zh_news[sec.key]) || [];
+          return `<section><h2 style="border-left:4px solid ${sec.color};">${sec.title}</h2>` +
+            items.map((it, i) => `
+              <div class="card">
+                <div class="card-title"><span class="num">${String(i+1).padStart(2,'0')}</span>${esc(it.title)}</div>
+                <p class="card-body">${esc(it.summary)}</p>
+                <div class="meta-row"><span>${esc(it.source)}</span></div>
+              </div>`).join('') + `</section>`;
+        }).join('')}
+      `;
+    } else {
+      const en = currentData.en_edition || {};
+      const videoHtml = isLatest
+        ? `<div class="video-box"><video controls playsinline preload="metadata"><source src="latest_en.mp4?t=${encodeURIComponent(currentData.date)}" type="video/mp4"></video></div>`
+        : '';
+      const editorHtml = en.en_editors_note
+        ? `<div class="editors-note"><div class="editors-note-title">🧭 Editor's Note</div><div class="editors-note-text">${esc(en.en_editors_note)}</div></div>`
+        : '';
+      const items = en.top_10_news || [];
+      app.innerHTML = `
+        <div class="hdr">
+          <span class="badge">${esc(currentData.generated_at)} · EN-GB RYAN · TOP 10</span>
+          <h1>Jana Morning Briefing</h1>
+          <p class="sub">${esc(currentData.display_date_en)}</p>
+        </div>
+        ${videoHtml}
+        <div class="note">🎙️ ${esc(currentData.greeting_en || "Good morning! Here are today's top 10 curated stories.")}</div>
+        ${editorHtml}
+        <section><h2 style="border-left:4px solid #38bdf8;">GLOBAL & TECH TOP 10</h2>` +
+        (items.length ? items.map(it => `
+          <div class="card">
+            <div class="card-title"><span class="num">${esc(it.rank)}</span>${esc(it.headline)}</div>
+            <p class="card-body">${esc(it.summary)}</p>
+            <div class="meta-row"><span>${esc(it.category)}</span><span>${esc(it.source)}</span></div>
+          </div>`).join('') : '<p style="color:#94a3b8;">No English edition available for this date.</p>') +
+        `</section>`;
+    }
+  }
+
+  init();
+</script>
 </body>
 </html>
