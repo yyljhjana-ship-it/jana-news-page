@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-23",
+  "display_date_zh": "2026-12-23 星期三",
+  "display_date_en": "Wednesday, 23 December 2026",
+  "generated_at": "NZT · 晨间早报",
+  "greeting_zh": "早安！今天是2026年12月23日，星期三，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
+  "greeting_en": "Good morning! Today is Wednesday, December 23. Here is your synced 10-story English morning briefing.",
+  "zh_editors_note": "地缘冲突与技术竞争在年终显现出更深层的制度性摩擦。乌克兰弹道导弹试射与中东军售折射出传统威慑的升级，而前沿AI治理的内部撕裂与激光合成突破，则昭示着技术主权正重构全球安全边际。无论是国际外交陷入代理人僵局，还是科技领袖对AI安全的公开警示，规则的重塑已不可逆转。",
+  "zh_news": {
+    "world": [
+      {
+        "title": "俄乌在圣诞节停火前加大攻势 乌克兰首次成功试射国产弹道导弹",
+        "summary": "俄乌双方在圣诞节停火前夕加大了对重要桥梁设施的打击力度。与此同时，乌克兰宣布成功使用最新自主研发的弹道导弹精准击中目标。",
+        "source": "BBC World"
+      },
+      {
+        "title": "马拉多纳救治失职案宣判 医疗团队六名成员被判定谋杀罪成",
+        "summary": "阿根廷法院对球星马拉多纳逝世案作出裁决，认定其医疗团队的六名成员在术后护理中存在严重渎职，分别因过失杀人和不作为杀人罪被判处刑罚。",
+        "source": "BBC World"
+      },
+      {
+        "title": "塞尔维亚工厂爆炸事故死亡人数升至20人 俄方否认参与破坏",
+        "summary": "塞尔维亚爆炸事故死亡人数已升至20人，当局未排除人为蓄意破坏的可能性。克里姆林宫发表声明，称指责俄罗斯涉入该起爆炸的说法毫无根据。",
+        "source": "BBC World"
+      },
+      {
+        "title": "以色列新总理艾森科特首访美国 将与特朗普重点讨论伊朗局势",
+        "summary": "以色列新任总理艾森科特前往美国佛罗里达州，准备与美国总统特朗普举行首次会晤。双方预订将中东局势及伊朗核安全问题列为本次会谈的核心议题。",
+        "source": "BBC World"
+      },
+      {
+        "title": "伊朗指责美军在伊拉克发动袭击 造成三名伊朗人及一名伊拉克人死亡",
+        "summary": "伊朗方面指责美军对伊拉克南部的一辆汽车实施无人机空袭，造成三名伊朗公民和一名伊拉克公民死亡。美军目前尚未对这一指控发表公开评论。",
+        "source": "BBC World"
+      },
+      {
+        "title": "特朗普宣布将红十字会大楼出售给其基金会 交易价格引发争议",
+        "summary": "美国总统特朗普宣布已达成协议，将红十字会在华盛顿的历史总部以2500万美元出售给其总统图书馆基金会。该价格仅为评估价值的四分之一。",
+        "source": "BBC World"
+      },
+      {
+        "title": "英国拟行使否决权阻止阿根廷加入太平洋伙伴关系协定",
+        "summary": "针对阿根廷政府针对马尔维纳斯群岛采取的经济施压政策，英国准备行使否决权，阻止阿根廷加入跨太平洋伙伴关系协定。",
+        "source": "The Guardian"
+      },
+      {
+        "title": "印度煤矿发生严重爆炸事故 已致36人遇难另有58人失踪",
+        "summary": "印度智纳库里煤矿发生严重爆炸事故，官方已确认造成36人遇难，仍有58人失踪。遇难者家属正与救援部门及矿业企业展开沟通。",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "美国批准向沙特阿拉伯出售价值120亿美元的弹道导弹预警系统",
+        "summary": "为应对也门胡塞武装频繁的空袭威胁，美国政府批准向沙特阿拉伯出售价值高达120亿美元的弹道导弹预警和防空系统，以提升该国空防能力。",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "联合国秘书长遴选深陷僵局 安理会推荐副秘书长波拉德代理职务",
+        "summary": "联合国安理会在新任秘书长人选上未能达成一致，决定向联大推荐现任副秘书长波拉德自次年1月1日起担任代理秘书长，负责统筹日常事务。",
+        "source": "NPR World"
+      }
+    ],
+    "nz": [
+      {
+        "title": "马克·米切尔无异议当选国家党新副党魁 正式接任党内要职",
+        "summary": "在新西兰国家党党团会议上，马克·米切尔在无竞争对手的情况下无异议当选为该党新任副党魁，进一步巩固了其在执政党内部的核心领导地位。",
+        "source": "Google News NZ"
+      },
+      {
+        "title": "奥克兰房价近十年仅微涨0.8% 市场表现显著落后于新西兰全国",
+        "summary": "最新房产数据显示，过去十年间奥克兰房屋均价年均仅增长0.8%，远低于新西兰其他主要地区的增长速度，房地产市场持续呈现疲软态势。",
+        "source": "RNZ"
+      },
+      {
+        "title": "新西兰政府收紧居留权上诉机制 移民律师表示担忧但大臣坚持原案",
+        "summary": "新西兰移民与保护法庭收紧了居留权裁决的上诉渠道，引发移民律师群体的强烈关切。然而移民大臣对此明确表示不会改变既定的政策方向。",
+        "source": "Google News NZ"
+      },
+      {
+        "title": "基督城平安夜气温预报高达35摄氏度 或创当地12月历史高温纪录",
+        "summary": "气象部门预测基督城在平安夜将迎来高达35摄氏度的酷热天气，这可能成为当地有记录以来最炎热的12月天气之一，当局提醒居民注意防暑。",
+        "source": "Google News NZ"
+      },
+      {
+        "title": "新西兰国家板球队击败澳大利亚队 取得历史性五日测试赛胜利",
+        "summary": "新西兰国家板球队黑帽队在阿德莱德举行的五日测试赛第5天最后阶段完成逆转，战胜强敌澳大利亚队，赢得了这场备受关注的经典对决。",
+        "source": "Google News NZ"
+      }
+    ],
+    "china": [
+      {
+        "title": "习近平听取香港特首李家超述职 强调落实好五年规划开创新局",
+        "summary": "国家主席习近平在京听取了香港特区行政长官李家超的述职报告，充分肯定特区政府工作，并要求香港积极融入国家发展大局，保持社会大局稳定。",
+        "source": "新华网"
+      },
+      {
+        "title": "2026年中国快递年业务量首次突破2000亿件 创下历史新高",
+        "summary": "国家邮政局发布最新统计数据，2026年中国快递年业务量首次突破2000亿件大关，刷新历史纪录，凸显出国内消费市场与物流网络的强劲韧性。",
+        "source": "199IT"
+      },
+      {
+        "title": "海南自由贸易港全面封关运行一周年 持续释放高水平开放红利",
+        "summary": "海南自贸港迎来封关运行一周年，在政策落地、通关便利化及吸引外资等方面均取得积极成效，向全球展示了中国扩大对外开放的坚定决心。",
+        "source": "世界新聞網"
+      },
+      {
+        "title": "王毅同欧盟外事代表卡拉斯通电话 强调中欧是伙伴而非对手",
+        "summary": "外交部长王毅同欧盟外交与安全政策高级代表卡拉斯通电话，指出中欧没有根本利益冲突，希望欧方秉持客观理性认知，共同推动中欧关系稳定发展。",
+        "source": "新华网"
+      },
+      {
+        "title": "中国国防科技大学实现超万束激光合成 刷新光束合成世界纪录",
+        "summary": "中国国防科技大学科研团队成功将1万多束激光精准合成为单一高能光束，突破了多束光束相位控制的技术瓶颈，创造了该领域的全新世界纪录。",
+        "source": "SCMP"
+      }
+    ],
+    "ai": [
+      {
+        "title": "微软首席执行官纳德拉发文抨击AI实验室 指其引发网络安全危机",
+        "summary": "微软首席执行官萨蒂亚·纳德拉在个人博客发文，严厉批评部分前沿AI实验室在技术研发中制造了严重的网络安全隐患，并借由此类危机谋取商业利益。",
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "谷歌撤回云计算博客文章 承认AI搜索功能导致合作网站流量下滑",
+        "summary": "谷歌在发表并迅速删除的一篇云计算文章中承认，其在搜索中引入的AI概览功能使得引用源网站的访问流量出现明显下降，引发出版商群体关注。",
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Cognition将AI编程助手Devin推向移动端 支持平板及手机操作",
+        "summary": "人工智初创公司Cognition宣布将其AI代码助手Devin延伸至iPhone和iPad设备，使开发者无需电脑即可提交代码审查和处理开发任务。",
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "谷歌DeepMind研究员因AI安全顾虑辞职 呼吁政府介入监管",
+        "summary": "谷歌DeepMind知名可解释性研究员尼尔·南达宣布辞职。他表达了对前沿AI研发迭代速度过快及安全机制落后的担忧，呼吁政府出台强制干预措施。",
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "OpenAI招募合作伙伴测试未公开模型GPT-Ada 评估前沿性能",
+        "summary": "人工智能研究公司OpenAI正在为其尚未正式发布的强力大模型GPT-Ada寻找外部合作测试方，以在更广泛的复杂应用场景中验证其综合能力。",
+        "source": "TechCrunch AI"
+      }
+    ]
+  },
+  "en_edition": {
+    "en_editors_note": "As the year draws to a close, geopolitical friction intersects sharply with technological sovereignty. From escalating deterrence in Ukraine and the Middle East to deep rifts over artificial intelligence governance, global institutions are struggling to keep pace. Whether navigating diplomatic stalemates or managing breakneck technological breakthroughs, the battleground of international stability is being fundamentally redefined by sovereign innovation and fragile security frameworks.",
+    "top_10_news": [
+      {
+        "rank": "01",
+        "category": "World",
+        "headline": "Ukraine Successfully Test-Fires Domestic Ballistic Missile as Hostilities Escalate Ahead of Christmas",
+        "summary": "Kyiv and Moscow have intensified strikes on critical infrastructure ahead of a proposed holiday ceasefire. Amid ongoing clashes, Ukraine confirmed the successful combat test of its first domestically developed ballistic missile against an undisclosed strategic target.",
+        "source": "BBC World"
+      },
+      {
+        "rank": "02",
+        "category": "World",
+        "headline": "UN Security Council Deadlock Prompts Appointment of Interim Secretary-General Ahead of New Year",
+        "summary": "Deep divisions within the United Nations Security Council have stalled the selection of a permanent leader. Consequently, the Council has recommended Under-Secretary-General Guy Pollard to serve as acting chief, effective the first of January.",
+        "source": "NPR World"
+      },
+      {
+        "rank": "03",
+        "category": "World",
+        "headline": "United States Approves Twelve Billion Dollar Early Warning Missile Defence Sale to Saudi Arabia",
+        "summary": "To counter persistent aerial threats from Houthi forces in Yemen, Washington has formally approved a twelve billion dollar arms package for Saudi Arabia, providing advanced ballistic missile early warning systems to bolster regional air defences.",
+        "source": "Al Jazeera"
+      },
+      {
+        "rank": "04",
+        "category": "Tech & AI",
+        "headline": "Microsoft Chief Executive Accuses Frontier Artificial Intelligence Labs of Triggering Major Cybersecurity Risks",
+        "summary": "Microsoft chief executive Satya Nadella has published a scathing critique of rival frontier AI labs. Nadella warned that reckless model releases are actively creating critical cybersecurity threats while commercialising the subsequent demand for digital protection.",
+        "source": "TechCrunch AI"
+      },
+      {
+        "rank": "05",
+        "category": "Tech & AI",
+        "headline": "Chinese Military Researchers Achieve Landmark World Record in Coherent High-Power Laser Beam Combining",
+        "summary": "Researchers at China's National University of Defence Technology have successfully synchronised over ten thousand laser beams into a single high-energy output. The breakthrough resolves persistent phase-control bottlenecks, setting a new benchmark in advanced directed-energy technology.",
+        "source": "SCMP"
+      },
+      {
+        "rank": "06",
+        "category": "World",
+        "headline": "Israeli Prime Minister Arrives in Florida for High-Stakes Strategic Talks with Donald Trump",
+        "summary": "Making his inaugural diplomatic trip to the United States, Israeli Prime Minister Gadi Eisenkot has travelled to Florida. The bilateral talks with President Donald Trump will focus predominantly on regional escalation and containment of Iran's nuclear capabilities.",
+        "source": "BBC World"
+      },
+      {
+        "rank": "07",
+        "category": "Tech & AI",
+        "headline": "Prominent DeepMind Interpretability Researcher Resigns Citing Urgent Unaddressed Artificial Intelligence Safety Risks",
+        "summary": "Renowned AI safety researcher Neel Nanda has resigned from Google DeepMind, issuing a stark warning about breakneck development speeds. Nanda argued that internal safety mechanisms remain critically inadequate and demanded mandatory government oversight across the sector.",
+        "source": "TechCrunch AI"
+      },
+      {
+        "rank": "08",
+        "category": "Asia-Pacific",
+        "headline": "Chinese Foreign Minister Wang Yi Urges European Union to Maintain Strategic Partnership Mindset",
+        "summary": "In a telephone conference with European foreign policy chief Kaja Kallas, Chinese Foreign Minister Wang Yi stressed that Beijing and Brussels share no fundamental conflict of interest, calling for rational cooperation rather than systemic rivalry.",
+        "source": "新华网"
+      },
+      {
+        "rank": "09",
+        "category": "Asia-Pacific",
+        "headline": "China Sets Historic Logistics Benchmark as Annual Parcel Delivery Volume Surpasses Two Hundred Billion",
+        "summary": "Official data reveals that China's domestic postal sector has processed more than two hundred billion parcels in 2026. The milestone marks a global industry record and underscores the formidable resilience of the country's consumer logistics network.",
+        "source": "199IT"
+      },
+      {
+        "rank": "10",
+        "category": "New Zealand",
+        "headline": "Mark Mitchell Elected Unopposed as New Deputy Leader of New Zealand National Party",
+        "summary": "Following a pivotal caucus meeting in Wellington, Mark Mitchell was elected unopposed as deputy leader of the governing National Party. The unanimous decision significantly consolidates his influence within the ruling coalition heading into the election cycle.",
+        "source": "Google News NZ"
+      }
+    ]
+  }
+}
