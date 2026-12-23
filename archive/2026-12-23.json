@@ -5,214 +5,214 @@
   "generated_at": "NZT · 晨间早报",
   "greeting_zh": "早安！今天是2026年12月23日，星期三，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
   "greeting_en": "Good morning! Today is Wednesday, December 23. Here is your synced 10-story English morning briefing.",
-  "zh_editors_note": "今日新闻揭示了全球秩序的深层撕裂：地缘政治的博弈正与科技演进的失控共振。无论是AI巨头因利益驱使引发的网络安全危机，还是地质构造发现挑战物理常识，乃至巴以局势的动荡，其背后皆是旧有秩序在技术与气候双重压力下的脆弱。我们正处于一个‘秩序重启’的临界点：当AI重塑搜索、数据中心排放甲烷，技术不再仅仅是工具，而是深刻重写社会契约与环境边界的决定性变量。观察者应警惕这种狂飙下的代价失衡。",
+  "zh_editors_note": "今日全球动态呈现出明显的反差：一方面，SpaceX与高能同步辐射光源等硬核科技正在重塑人类边界，试图驾驭未知；另一方面，AI行业安全争议及地缘冲突仍在消耗信任与资源。当技术演进的速度超越了安全机制的迭代，这种不对称性正成为本世纪中叶全球性脆弱感的根源。人类正处于从被动适应到被迫防守的十字路口，科技力量的最终归宿，仍取决于我们能否先于失控前建立起新的治理共识。",
   "zh_news": {
     "world": [
       {
-        "title": "特朗普会见以色列新总理，称对伊暂无军事计划",
-        "summary": "美国总统特朗普在佛罗里达州会见以色列新任总理艾森科特，双方讨论伊朗问题并确认目前没有立即采取新军事行动的计划。",
+        "title": "特朗普会见以色列总理，称暂无对伊军事行动计划",
+        "summary": "特朗普与以色列新任总理艾森科特举行首次会谈，双方表示当前暂无针对伊朗的军事行动计划，伊朗议题成为焦点。",
+        "source": "BBC World"
+      },
+      {
+        "title": "俄乌冲突升级，圣诞停火前夕多地遭大规模袭击",
+        "summary": "在预定的48小时圣诞停火窗口期前夕，俄乌双方加剧了对桥梁等基础设施的攻击，造成至少10人丧生。",
         "source": "BBC World"
       },
       {
         "title": "SpaceX成功实现星舰助推器与飞船双重回收",
-        "summary": "SpaceX在第16次飞行测试中，首次完成了轨道火箭两级的同时回收，标志着航天回收技术的又一重大里程碑。",
+        "summary": "SpaceX星舰第16次飞行测试完成历史性壮举，首次实现轨道火箭两级均成功回收，标志着航天技术的新突破。",
         "source": "BBC World"
       },
       {
-        "title": "博茨瓦纳发现37亿年古老大陆核，重塑板块构造学",
-        "summary": "地质学家在博茨瓦纳发现的一处被激活的古老断层，挑战了长期以来关于大陆裂谷形成方式的科学假设。",
-        "source": "The Guardian"
-      },
-      {
-        "title": "风暴“黛安”席卷西班牙，沿海遭遇20米巨浪",
-        "summary": "风暴“黛安”为伊比利亚半岛西部海岸带来时速100英里的大风和20米巨浪，多地处于红色预警状态。",
-        "source": "The Guardian"
-      },
-      {
-        "title": "马拉多纳医疗团队六人因医疗过失被判刑",
-        "summary": "阿根廷法院裁定马拉多纳生前六名医疗成员犯有杀人罪，认为其医疗护理不当直接导致了这位球星的离世。",
-        "source": "The Guardian"
-      },
-      {
-        "title": "佛州因以色列定居点限制问题将欧盟国家列入黑名单",
-        "summary": "佛罗里达州扩大反抵制立法，针对采取限制以色列定居点措施的欧盟国家实施制裁，引发激烈争议。",
+        "title": "巴基斯坦对阿富汗发动空袭，造成19名武装人员死亡",
+        "summary": "巴基斯坦军方近日对阿富汗帕克蒂卡省的两处目标发动空中打击，导致19名武装人员丧生，地区局势趋于紧张。",
         "source": "Al Jazeera"
       },
       {
-        "title": "巴基斯坦对阿富汗发动空袭，造成19人死亡",
-        "summary": "巴基斯坦军方称对阿富汗帕克蒂卡省的两个目标进行了精准打击，击毙了19名武装组织成员。",
-        "source": "Al Jazeera"
+        "title": "博茨瓦纳发现37亿年前大陆核，或将改写板块构造论",
+        "summary": "地质学家在博茨瓦纳发现的一处古老板块裂缝，挑战了现有大陆形成理论，为研究大陆漂移提供了珍贵的历史视角。",
+        "source": "The Guardian"
       },
       {
-        "title": "奥斯卡获奖导演克林特·伊斯特伍德去世，享年96岁",
-        "summary": "传奇导演兼演员克林特·伊斯特伍德在加州农场平静离世，其代表作包括《肮脏的哈里》及《不可饶恕》。",
-        "source": "Al Jazeera"
+        "title": "马拉多纳医疗团队六名成员因疏忽致死罪名成立",
+        "summary": "阿根廷法院裁定马拉多纳去世前的六名医疗人员犯有杀人罪，认定其救治过程中存在严重疏忽和不当医疗行为。",
+        "source": "The Guardian"
       },
       {
-        "title": "金正恩呼吁2027年进一步扩大核武力量",
-        "summary": "朝鲜劳动党年底会议期间，金正恩要求在明年继续推进核力量建设，以应对周边局势并突破防御系统。",
-        "source": "NPR World"
+        "title": "埃及流行乐巨星穆罕默德·穆尼尔逝世，享年72岁",
+        "summary": "将努比亚旋律与现代流行音乐融合的传奇歌手穆罕默德·穆尼尔于周一去世，在阿拉伯世界留下深远影响。",
+        "source": "The Guardian"
       },
       {
-        "title": "国际援救组织警告海地饥荒与儿童营养不良加剧",
-        "summary": "受帮派暴力和援助中断影响，海地的人道主义救援面临严峻挑战，当地饥荒与儿童营养不良状况持续恶化。",
+        "title": "奥克兰市长布朗承诺停止公开活动饮酒并接受心理辅导",
+        "summary": "奥克兰市长因威胁记者及不当言论引发强烈批评，近日公开致歉并承诺将接受情绪控制辅导以改善执政形象。",
+        "source": "The Guardian"
+      },
+      {
+        "title": "朝鲜指责日本通过危险的军事扩张加剧地区紧张",
+        "summary": "针对日本近期宣布的国防预算增加及安全战略调整，朝鲜予以强烈抨击，警告相关举措将使日本成为攻击目标。",
+        "source": "The Guardian"
+      },
+      {
+        "title": "教皇方济各呼吁以囚犯释放及乌克兰停火迎接圣诞",
+        "summary": "在圣诞庆祝活动前夕，教皇在周日祈祷中对古巴释放囚犯及乌克兰停火进程表示欢迎与支持。",
         "source": "NPR World"
       }
     ],
     "nz": [
       {
-        "title": "奥克兰市议会投票谴责市长韦恩·布朗行为不当",
-        "summary": "奥克兰市议员因市长近期的一系列公开言论及争议行为通过谴责动议，并要求其自费接受行为辅导。",
+        "title": "奥克兰议会投票通过谴责市长布朗行为的决议",
+        "summary": "奥克兰议会议员投票谴责市长布朗近期活动中的不当行为，要求其自费进行专业行为辅导。",
         "source": "RNZ"
       },
       {
-        "title": "基督城枪击事件三人被捕，受害者伤情危重",
-        "summary": "基督城疑似发生关联性枪击案件，目前已有三人落网，受害者头部中弹后伤情仍处于危重状态。",
-        "source": "Google News NZ"
+        "title": "基督城枪击事件持续发酵，三人面临刑事指控",
+        "summary": "针对基督城发生的导致一名男子伤势危重的枪击事件，警方目前已对三人提起诉讼，案件调查仍在深入开展。",
+        "source": "1News"
       },
       {
-        "title": "罗托鲁瓦湖区因入侵物种蛤蜊发现实施新规",
-        "summary": "为防止入侵性淡水蛤蜊进一步扩散，官方对罗托鲁瓦湖及周边水域发布了严格的船舶压舱水及管理条例。",
-        "source": "Google News NZ"
+        "title": "新西兰多地迎高温，部分地区圣诞前夕或破纪录",
+        "summary": "气象部门预测圣诞前夕部分地区气温将高达36摄氏度，可能打破历史同期最高纪录，南部地区将面临持续酷热。",
+        "source": "NZ Herald"
       },
       {
-        "title": "ACC受数字化医疗服务网络安全漏洞影响",
-        "summary": "ACC（意外赔偿局）回应一起涉及BPAC Clinical Solutions的网络安全事件，目前正在评估受影响程度。",
+        "title": "数码医疗服务遭网络攻击，ACC理赔系统受影响",
+        "summary": "临床服务供应商BPAC遭遇网络安全攻击，导致相关数字医疗系统瘫痪，新西兰事故赔偿局（ACC）理赔处理受到波及。",
         "source": "Stuff / NZ"
       },
       {
-        "title": "威灵顿多处河流因有毒藻类发布红色警报",
-        "summary": "威灵顿地区议会提醒民众，圣诞假期期间多处流行游泳河流出现有毒藻类，已发布红色警报与琥珀色预警。",
+        "title": "好莱坞传奇影星克林特·伊斯特伍德去世，享年96岁",
+        "summary": "作为奥斯卡获奖导演及影星，克林特·伊斯特伍德走完了其96年的传奇人生，全球影坛人士纷纷表示哀悼。",
         "source": "Stuff / NZ"
       }
     ],
     "china": [
       {
-        "title": "中外记者见面会：航天员张志远等返回后首次公开亮相",
-        "summary": "我国三名执行任务的航天员返回地球后首次公开亮相，包括首位外籍航天员齐尚·阿里，现场状态良好。",
-        "source": "新浪财经"
-      },
-      {
-        "title": "高能同步辐射光源正式通过国家验收",
-        "summary": "我国重大科技基础设施高能同步辐射光源已顺利完成建设任务，并通过国家权威验收，具备运行条件。",
+        "title": "高能同步辐射光源项目正式通过国家验收",
+        "summary": "我国重大科技基础设施高能同步辐射光源已顺利完成建设任务，并通过国家验收，为基础科学研究提供强力支撑。",
         "source": "新华网"
       },
       {
-        "title": "香港将军澳工地发生致命工业事故，工人遭吊车困死",
-        "summary": "将军澳一处房屋署项目工地发生严重事故，一名建筑工人被履带式起重机夹困，经抢救无效不幸身亡。",
-        "source": "SCMP"
+        "title": "澜湄合作第五次领导人会议将于月底在桂林举行",
+        "summary": "外交部宣布澜湄合作第五次领导人会议将于12月27日至29日在桂林召开，东南亚五国领导人将出席共谋发展。",
+        "source": "联合早报"
       },
       {
-        "title": "香港天主教领袖警告国家安全焦虑影响心理健康",
-        "summary": "香港天主教领袖周守仁枢机表示，社会对国家安全的过度强调正影响市民的心理健康，并关注人工智能带来的挑战。",
-        "source": "SCMP"
+        "title": "国台办回应两岸服务业发展，强调优势互补合作共赢",
+        "summary": "国台办表示两岸服务业具备极强优势互补性，支持台商积极拓展大陆市场，共同深化经贸融合发展。",
+        "source": "ThePaper.cn"
       },
       {
-        "title": "北京鼓励私企主导重大技术突破项目",
-        "summary": "国家发改委出台新行动计划，旨在通过扩大市场准入，鼓励私营资本在半导体等前沿科技领域发挥更大作用。",
-        "source": "SCMP"
+        "title": "中国气象局启动重大寒潮四级应急响应",
+        "summary": "受强冷空气影响，我国多地气温骤降，气象部门已启动寒潮四级应急响应，防范极端低温及相关次生灾害。",
+        "source": "中国青年网"
+      },
+      {
+        "title": "2026高校科技成果交易会在重庆成功举办",
+        "summary": "本次科交会汇聚逾4000项高校科技研发成果，通过政校企深度对接，加速科研项目向新质生产力转化。",
+        "source": "ThePaper.cn"
       }
     ],
     "ai": [
       {
-        "title": "微软CEO批评AI实验室制造网络安全危机并借此获利",
-        "summary": "萨提亚·纳德拉公开指责AI实验室不仅人为制造了安全风险，还通过修复这些风险的商业产品从中谋取不正当利益。",
+        "title": "微软CEO纳德拉发文批评AI实验室加剧网络安全危机",
+        "summary": "萨提亚·纳德拉公开指责AI实验室在创造网络安全威胁的同时，却通过兜售安全产品从中牟取暴利。",
         "source": "TechCrunch AI"
       },
       {
-        "title": "谷歌DeepMind研究员因AI发展速度忧虑离职",
-        "summary": "尼尔·南达因担忧现有安全机制无法跟上AI技术迭代，呼吁政府介入干预，从而辞去谷歌相关研究职务。",
-        "source": "TechCrunch AI"
-      },
-      {
-        "title": "FTC对Roblox发起诉讼，指控其欺骗家长与儿童安全信息",
-        "summary": "联邦贸易委员会联合多州对Roblox及其CEO提起诉讼，指控该平台存在欺骗行为且未能保护未成年人隐私。",
-        "source": "The Verge"
-      },
-      {
-        "title": "谷歌承认AI搜索功能导致网站访问量显著下降",
-        "summary": "谷歌在一篇已删除的博客中承认，其AI搜索功能的推广正主动缩减给出版商和网站带来的直接流量。",
-        "source": "The Verge"
-      },
-      {
-        "title": "数据中心热潮引发甲烷排放激增，AI环保成本受关注",
-        "summary": "科技巨头为AI扩建数据中心所依赖的特定燃气发动机，导致强效温室气体甲烷的排放量大幅飙升。",
+        "title": "数据中心热潮引发甲烷排放激增，AI环保成本引关注",
+        "summary": "AI算力竞赛导致数据中心能源需求猛增，部分引擎排放的甲烷引发环保组织对AI行业气候影响的严重担忧。",
         "source": "MIT Tech Review"
+      },
+      {
+        "title": "独立评估机构对Anthropic AI代理控制系统发出警告",
+        "summary": "一份最新的第三方评估报告指出，Anthropic在AI代理监控与控制系统方面存在局限，需要更严格的监管措施。",
+        "source": "Hacker News"
+      },
+      {
+        "title": "科研AI发展探讨：Adam机器人的启示与存在性风险",
+        "summary": "回溯首个自主科研机器人Adam的发展历程，专家探讨了在人工智能深度介入科学研究时需应对的五大存在性难题。",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "Google DeepMind研究员辞职，呼吁减缓前沿AI开发",
+        "summary": "知名可解释性研究员尼尔·南达宣布辞职，他警告现有安全机制已落后于AI进化速度，呼吁政府介入干预。",
+        "source": "TechCrunch AI"
       }
     ]
   },
   "en_edition": {
-    "en_editors_note": "Today's headlines reveal a world at a critical nexus: geopolitical friction is now converging with the volatile, unchecked acceleration of artificial intelligence. From systemic cybersecurity risks orchestrated by tech giants to the urgent environmental costs of data centers, the traditional social contract is fraying. These events suggest that our reliance on rapid innovation is decoupling from stable global governance. We are witnessing a fundamental 'system reset,' where technology acts less as a utility and more as a radical, unpredictable architect of our future.",
+    "en_editors_note": "Today’s global landscape highlights a stark paradox: while frontier technologies like SpaceX’s Starship and advanced particle accelerators expand human potential, we face growing fragility due to AI security concerns and geopolitical friction. When the velocity of technological evolution outpaces our regulatory frameworks, vulnerability ensues. Humanity stands at a critical juncture; whether these innovations serve as foundations for progress or catalysts for instability depends entirely on our ability to establish robust, proactive governance before existing safety mechanisms fail.",
     "top_10_news": [
       {
         "rank": "01",
         "category": "Tech & AI",
-        "headline": "SpaceX Achieves Historic Milestone with Double Recovery of Starship Booster and Craft",
-        "summary": "In its sixteenth flight test, SpaceX has successfully achieved the simultaneous recovery of both orbital rocket stages. This significant engineering triumph marks a major milestone in reusable space technology, drastically reducing the future costs and complexity of reaching low-Earth orbit and beyond.",
+        "headline": "SpaceX Achieves Historic Dual-Stage Recovery Milestone in 16th Starship Test Flight",
+        "summary": "SpaceX has achieved a monumental breakthrough in aerospace engineering by successfully recovering both the booster and the spacecraft during its 16th Starship test. This historic accomplishment marks a pivotal leap toward affordable, rapid-reusable space transport, signaling a new era for orbital exploration technology.",
         "source": "BBC World"
       },
       {
         "rank": "02",
         "category": "Tech & AI",
-        "headline": "Microsoft CEO Satya Nadella Criticizes AI Labs for Profiting from Security Vulnerabilities",
-        "summary": "Microsoft CEO Satya Nadella has publicly condemned major AI labs, accusing them of manufacturing cybersecurity crises to profit from subsequent repair products. This critique highlights growing concerns over the industry’s ethics as AI safety becomes a central pillar of corporate strategy.",
+        "headline": "Microsoft CEO Satya Nadella Criticizes AI Labs for Monetizing Cybersecurity Vulnerabilities",
+        "summary": "Microsoft CEO Satya Nadella has publicly rebuked major AI laboratories, alleging they exacerbate cybersecurity threats while simultaneously profiting from the sale of defensive security products. The critique highlights growing ethical concerns regarding the industry's dual role as both the architect and the remedy for digital risks.",
         "source": "TechCrunch AI"
       },
       {
         "rank": "03",
         "category": "World",
-        "headline": "President Trump Meets Israeli PM Eisenkot Amidst Ongoing Tensions in the Middle East",
-        "summary": "President Trump met with Israeli Prime Minister Eisenkot in Florida to discuss regional stability. Both leaders confirmed there are currently no immediate plans for new military action against Iran, signaling a temporary preference for diplomatic maneuvering over direct escalation in the volatile Middle East.",
+        "headline": "Heightened Tensions in Russia-Ukraine Conflict Ahead of Proposed Christmas Ceasefire Window",
+        "summary": "Tensions have escalated sharply between Russia and Ukraine, with intensified attacks on critical infrastructure occurring just before a proposed 48-hour Christmas ceasefire. The strikes, which have claimed at least 10 lives, cast significant doubt on the feasibility of a temporary humanitarian pause in the region.",
         "source": "BBC World"
       },
       {
         "rank": "04",
-        "category": "Tech & AI",
-        "headline": "Google Admits AI-Driven Search Features are Significantly Reducing Website Traffic for Publishers",
-        "summary": "Google has acknowledged that its recent AI search integrations are intentionally curbing direct traffic to third-party websites. This admission raises alarming questions about the economic future of the open web and the balance of power between search giants and online content creators.",
-        "source": "The Verge"
-      },
-      {
-        "rank": "05",
-        "category": "World",
-        "headline": "North Korean Leader Kim Jong Un Orders Expansion of Nuclear Arsenal for 2027",
-        "summary": "During a year-end party meeting, Kim Jong Un demanded the continued development of North Korea's nuclear capabilities. The mandate aims to bolster national defenses and penetrate foreign surveillance systems, signaling a more aggressive nuclear posture as we move into the coming calendar year.",
-        "source": "NPR World"
-      },
-      {
-        "rank": "06",
         "category": "Asia-Pacific",
-        "headline": "China’s High-Energy Synchrotron Light Source Successfully Passes Rigorous National Acceptance Testing",
-        "summary": "China’s major scientific infrastructure project, the High-Energy Synchrotron Light Source, has successfully passed national inspection. Now fully operational, the facility is poised to provide world-class research capabilities, enabling advanced discoveries across physics, materials science, and various frontier technologies in the coming decade.",
+        "headline": "China Successfully Completes Construction and Inspection of High-Energy Synchrotron Light Source",
+        "summary": "China has officially passed national inspection for its High-Energy Synchrotron Light Source, a major scientific infrastructure project. This state-of-the-art facility is set to provide a powerful platform for fundamental scientific research, significantly advancing the nation's capabilities in materials science and physical exploration.",
         "source": "新华网"
       },
       {
-        "rank": "07",
+        "rank": "05",
         "category": "Tech & AI",
-        "headline": "AI Data Center Expansion Sparks Surge in Harmful Methane Emissions Globally",
-        "summary": "The rapid expansion of data centers to support AI growth has led to a spike in methane emissions, largely due to specific gas engines used for cooling. This trend raises urgent concerns regarding the long-term environmental sustainability of high-compute artificial intelligence systems.",
+        "headline": "AI Data Center Surge Triggers Methane Emission Concerns Amid Growing Environmental Costs",
+        "summary": "The rapid expansion of AI computing power has triggered a surge in energy demand, leading to concerns over associated methane emissions. Environmental organizations are now pressuring the industry to address the hidden climate costs of data centers as the global search for computational scale continues.",
         "source": "MIT Tech Review"
       },
       {
-        "rank": "08",
+        "rank": "06",
         "category": "World",
-        "headline": "Storm Diana Lashes Spain with 100mph Winds and Massive 20-Meter Coastal Waves",
-        "summary": "Severe Storm Diana has battered the Iberian Peninsula, bringing 100mph winds and catastrophic 20-meter waves to western coastlines. Multiple regions remain under red alerts as emergency services struggle to mitigate the widespread damage caused by this intense and unpredictable winter weather event.",
+        "headline": "Pope Francis Advocates for Prisoner Releases and Ukrainian Ceasefire in Christmas Message",
+        "summary": "Ahead of Christmas, Pope Francis has issued a strong appeal for peace, publicly supporting the release of prisoners in Cuba and calling for an urgent ceasefire in Ukraine. His address emphasized the humanitarian imperative to end conflicts and foster reconciliation during the festive season.",
+        "source": "NPR World"
+      },
+      {
+        "rank": "07",
+        "category": "World",
+        "headline": "Discovery of 3.7 Billion-Year-Old Crustal Core Challenges Traditional Plate Tectonics Theory",
+        "summary": "Geologists in Botswana have identified an ancient crustal fracture dating back 3.7 billion years, potentially overturning long-standing theories of continental formation. This significant discovery provides a unique historical perspective, suggesting that our understanding of early Earth's plate tectonics may require a major scientific revision.",
         "source": "The Guardian"
+      },
+      {
+        "rank": "08",
+        "category": "Tech & AI",
+        "headline": "Google DeepMind Researcher Resigns, Calling for Stricter Government Oversight of AI Development",
+        "summary": "Prominent AI interpretability researcher Neel Nanda has resigned from Google DeepMind, warning that current safety protocols cannot keep pace with rapid AI evolution. He is calling for immediate government intervention to regulate the development of frontier artificial intelligence before safety mechanisms are entirely bypassed.",
+        "source": "TechCrunch AI"
       },
       {
         "rank": "09",
-        "category": "Asia-Pacific",
-        "headline": "Beijing Launches New Initiative Encouraging Private Firms to Lead Major Technological Breakthroughs",
-        "summary": "The National Development and Reform Commission has introduced a new action plan to drive innovation. By easing market access, the government aims to empower private capital to spearhead advancements in sensitive fields like semiconductor design and other critical frontier technologies in 2027.",
-        "source": "SCMP"
+        "category": "World",
+        "headline": "Pakistan Launches Targeted Airstrikes in Afghanistan, Neutralizing 19 Militant Personnel",
+        "summary": "The Pakistani military has conducted targeted airstrikes in Afghanistan's Paktika province, resulting in the deaths of 19 suspected militants. The operation marks a volatile development in cross-border security dynamics, further straining the already fragile relationship between the neighboring nations and heightening regional military tensions.",
+        "source": "Al Jazeera"
       },
       {
         "rank": "10",
-        "category": "World",
-        "headline": "Geologists Discover 3.7 Billion-Year-Old Continental Core, Challenging Plate Tectonics Theory",
-        "summary": "Researchers in Botswana have identified an ancient continental core, or craton, that is currently being reactivated. This unexpected geological find fundamentally challenges long-standing scientific assumptions regarding how continental rifts form and evolve, offering a new perspective on Earth's complex tectonic history.",
-        "source": "The Guardian"
+        "category": "New Zealand",
+        "headline": "Cybersecurity Breach Disrupts New Zealand Clinical Services and ACC Claims Processing",
+        "summary": "Clinical service provider BPAC has suffered a major cyberattack, forcing the temporary shutdown of critical digital healthcare systems. The disruption has significantly impacted the New Zealand Accident Compensation Corporation's claims processing capabilities, leaving many patients and administrative processes waiting for restoration of secure network services.",
+        "source": "Stuff / NZ"
       }
     ]
   }
