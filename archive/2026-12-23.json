@@ -5,214 +5,214 @@
   "generated_at": "NZT · 晨间早报",
   "greeting_zh": "早安！今天是2026年12月23日，星期三，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
   "greeting_en": "Good morning! Today is Wednesday, December 23. Here is your synced 10-story English morning briefing.",
-  "zh_editors_note": "今日全球动态呈现出明显的反差：一方面，SpaceX与高能同步辐射光源等硬核科技正在重塑人类边界，试图驾驭未知；另一方面，AI行业安全争议及地缘冲突仍在消耗信任与资源。当技术演进的速度超越了安全机制的迭代，这种不对称性正成为本世纪中叶全球性脆弱感的根源。人类正处于从被动适应到被迫防守的十字路口，科技力量的最终归宿，仍取决于我们能否先于失控前建立起新的治理共识。",
+  "zh_editors_note": "今日新闻折射出全球治理的深层矛盾：一方面是SpaceX与AI科研在技术巅峰的狂奔，另一面是地缘冲突、气候危机与数据中心环保代价带来的不可控性。从教皇呼吁停火到大国对芯片法案的审慎反制，人类在AI技术跃迁与生态韧性之间陷入了脆弱的平衡。这种矛盾暗示，我们正处于技术效率至上与文明安全底线博弈的临界点，盲目扩张核武或数据算力，终将反噬自身的安全生态。",
   "zh_news": {
     "world": [
       {
-        "title": "特朗普会见以色列总理，称暂无对伊军事行动计划",
-        "summary": "特朗普与以色列新任总理艾森科特举行首次会谈，双方表示当前暂无针对伊朗的军事行动计划，伊朗议题成为焦点。",
+        "title": "特朗普与以色列总理会谈，伊朗议题成焦点",
+        "summary": "美国总统特朗普与以色列新任总理艾森科特首次会晤，双方表示目前没有针对伊朗采取进一步军事行动的迫切计划。",
         "source": "BBC World"
       },
       {
-        "title": "俄乌冲突升级，圣诞停火前夕多地遭大规模袭击",
-        "summary": "在预定的48小时圣诞停火窗口期前夕，俄乌双方加剧了对桥梁等基础设施的攻击，造成至少10人丧生。",
+        "title": "俄乌冲突升级，圣诞停火前夕袭击致十人死亡",
+        "summary": "在48小时停火协议生效前夕，乌克兰多地遭俄军袭击，双方在桥梁等关键基础设施的争夺战中加剧了攻势。",
         "source": "BBC World"
       },
       {
-        "title": "SpaceX成功实现星舰助推器与飞船双重回收",
-        "summary": "SpaceX星舰第16次飞行测试完成历史性壮举，首次实现轨道火箭两级均成功回收，标志着航天技术的新突破。",
+        "title": "SpaceX星舰实现历史性双回收，商业航天再立标杆",
+        "summary": "星舰第16次飞行任务中，上层飞行器成功被捕获，标志着轨道火箭的两级均首次实现回收，具有里程碑意义。",
         "source": "BBC World"
       },
       {
-        "title": "巴基斯坦对阿富汗发动空袭，造成19名武装人员死亡",
-        "summary": "巴基斯坦军方近日对阿富汗帕克蒂卡省的两处目标发动空中打击，导致19名武装人员丧生，地区局势趋于紧张。",
+        "title": "智利对英美资源集团高管提起刑事诉讼",
+        "summary": "由于铜矿污水泄漏污染了供水河流，智利当局对英美资源集团两名高管提起刑事指控，并传唤了公司首席执行官。",
+        "source": "The Guardian"
+      },
+      {
+        "title": "巴基斯坦对阿富汗境内目标发动空袭",
+        "summary": "巴基斯坦军方近日对阿富汗帕克蒂卡省的两个地点发动空袭，造成19名武装组织成员死亡。",
         "source": "Al Jazeera"
       },
       {
-        "title": "博茨瓦纳发现37亿年前大陆核，或将改写板块构造论",
-        "summary": "地质学家在博茨瓦纳发现的一处古老板块裂缝，挑战了现有大陆形成理论，为研究大陆漂移提供了珍贵的历史视角。",
+        "title": "朝鲜领导人金正恩呼吁2027年扩大核武力量",
+        "summary": "在年终党内会议上，金正恩指示进一步扩张核武库，以应对日益复杂的半岛及周边安全环境。",
+        "source": "NPR World"
+      },
+      {
+        "title": "风暴“黛安”席卷西班牙，沿海遭遇二十米巨浪",
+        "summary": "极端风暴“黛安”袭击伊比利亚半岛，西班牙加利西亚地区录得时速超100英里的强风，沿海海浪高度惊人。",
         "source": "The Guardian"
       },
       {
-        "title": "马拉多纳医疗团队六名成员因疏忽致死罪名成立",
-        "summary": "阿根廷法院裁定马拉多纳去世前的六名医疗人员犯有杀人罪，认定其救治过程中存在严重疏忽和不当医疗行为。",
+        "title": "埃及流行乐之王穆罕默德·穆尼尔去世，享年72岁",
+        "summary": "这位将努比亚旋律与流行乐融合的乐坛巨匠在周一辞世，被誉为阿拉伯世界最具影响力的艺术家之一。",
         "source": "The Guardian"
       },
       {
-        "title": "埃及流行乐巨星穆罕默德·穆尼尔逝世，享年72岁",
-        "summary": "将努比亚旋律与现代流行音乐融合的传奇歌手穆罕默德·穆尼尔于周一去世，在阿拉伯世界留下深远影响。",
-        "source": "The Guardian"
+        "title": "奥斯卡获奖导演克林特·伊斯特伍德逝世，享年96岁",
+        "summary": "曾出演《肮脏的哈里》等经典名作的传奇影星及导演伊斯特伍德，在加州家中平静离世。",
+        "source": "Al Jazeera"
       },
       {
-        "title": "奥克兰市长布朗承诺停止公开活动饮酒并接受心理辅导",
-        "summary": "奥克兰市长因威胁记者及不当言论引发强烈批评，近日公开致歉并承诺将接受情绪控制辅导以改善执政形象。",
-        "source": "The Guardian"
-      },
-      {
-        "title": "朝鲜指责日本通过危险的军事扩张加剧地区紧张",
-        "summary": "针对日本近期宣布的国防预算增加及安全战略调整，朝鲜予以强烈抨击，警告相关举措将使日本成为攻击目标。",
-        "source": "The Guardian"
-      },
-      {
-        "title": "教皇方济各呼吁以囚犯释放及乌克兰停火迎接圣诞",
-        "summary": "在圣诞庆祝活动前夕，教皇在周日祈祷中对古巴释放囚犯及乌克兰停火进程表示欢迎与支持。",
+        "title": "教皇方济各呼吁释放古巴囚犯并支持乌克兰停火",
+        "summary": "在周日的午后祈福中，教皇在圣诞前夕对国际人道主义议题表达了深切关注，并呼吁和平解决冲突。",
         "source": "NPR World"
       }
     ],
     "nz": [
       {
-        "title": "奥克兰议会投票通过谴责市长布朗行为的决议",
-        "summary": "奥克兰议会议员投票谴责市长布朗近期活动中的不当行为，要求其自费进行专业行为辅导。",
-        "source": "RNZ"
+        "title": "奥克兰市长布朗遭议员投票谴责，要求接受行为辅导",
+        "summary": "奥克兰市议员投票谴责市长布朗在活动中的行为，要求其自费接受相关辅导，布朗承诺未来将避免在公开场合饮酒。",
+        "source": "Google News NZ"
       },
       {
-        "title": "基督城枪击事件持续发酵，三人面临刑事指控",
-        "summary": "针对基督城发生的导致一名男子伤势危重的枪击事件，警方目前已对三人提起诉讼，案件调查仍在深入开展。",
-        "source": "1News"
+        "title": "基督城发生枪击事件，三人被捕且一人伤势危重",
+        "summary": "基督城近日发生一起疑似枪击事件，导致一名男子头部重伤，警方目前已逮捕三名相关嫌疑人。",
+        "source": "Google News NZ"
       },
       {
-        "title": "新西兰多地迎高温，部分地区圣诞前夕或破纪录",
-        "summary": "气象部门预测圣诞前夕部分地区气温将高达36摄氏度，可能打破历史同期最高纪录，南部地区将面临持续酷热。",
-        "source": "NZ Herald"
-      },
-      {
-        "title": "数码医疗服务遭网络攻击，ACC理赔系统受影响",
-        "summary": "临床服务供应商BPAC遭遇网络安全攻击，导致相关数字医疗系统瘫痪，新西兰事故赔偿局（ACC）理赔处理受到波及。",
+        "title": "数字医疗服务遭网络攻击，ACC理赔系统受波及",
+        "summary": "临床解决方案提供商BPAC遭遇安全事故，新西兰意外赔偿局（ACC）的部分系统受到波及，目前正在进行响应处理。",
         "source": "Stuff / NZ"
       },
       {
-        "title": "好莱坞传奇影星克林特·伊斯特伍德去世，享年96岁",
-        "summary": "作为奥斯卡获奖导演及影星，克林特·伊斯特伍德走完了其96年的传奇人生，全球影坛人士纷纷表示哀悼。",
+        "title": "惠灵顿多地河流检出有毒藻类，发布红色预警",
+        "summary": "大惠灵顿地区在圣诞节前夕对两条热门河流发布毒藻红色警报，提醒游客注意游泳安全及规避潜在风险。",
         "source": "Stuff / NZ"
+      },
+      {
+        "title": "圣诞夜高温预警，部分城市气温或破历史记录",
+        "summary": "新西兰南部地区预计在圣诞节迎来极端高温，气温可能达到36摄氏度，接近当地12月份的历史最高水平。",
+        "source": "Google News NZ"
       }
     ],
     "china": [
       {
-        "title": "高能同步辐射光源项目正式通过国家验收",
-        "summary": "我国重大科技基础设施高能同步辐射光源已顺利完成建设任务，并通过国家验收，为基础科学研究提供强力支撑。",
+        "title": "李强将出席澜沧江—湄公河合作第五次领导人会议",
+        "summary": "外交部宣布澜湄合作第五次领导人会议将于12月27日至29日在广西桂林举行，届时李强将出席会议。",
+        "source": "财联社"
+      },
+      {
+        "title": "寒潮预警持续，全国中东部气温大幅下降",
+        "summary": "中国气象局启动寒潮四级应急响应，预计中东部大部地区气温将下降6至8℃，东北部分地区降温超14℃。",
         "source": "新华网"
       },
       {
-        "title": "澜湄合作第五次领导人会议将于月底在桂林举行",
-        "summary": "外交部宣布澜湄合作第五次领导人会议将于12月27日至29日在桂林召开，东南亚五国领导人将出席共谋发展。",
-        "source": "联合早报"
+        "title": "高能同步辐射光源通过国家验收，科研能力再突破",
+        "summary": "中国高能同步辐射光源项目圆满通过国家验收，该装置将为基础科学与尖端技术研究提供强有力的支持。",
+        "source": "新华网"
       },
       {
-        "title": "国台办回应两岸服务业发展，强调优势互补合作共赢",
-        "summary": "国台办表示两岸服务业具备极强优势互补性，支持台商积极拓展大陆市场，共同深化经贸融合发展。",
+        "title": "商务部回应美对华芯片出口管制法案影响",
+        "summary": "针对美国会通过的相关法案，中国外交部发言人表示仍在评估其影响，中方将视情况采取必要反制措施。",
         "source": "ThePaper.cn"
       },
       {
-        "title": "中国气象局启动重大寒潮四级应急响应",
-        "summary": "受强冷空气影响，我国多地气温骤降，气象部门已启动寒潮四级应急响应，防范极端低温及相关次生灾害。",
-        "source": "中国青年网"
-      },
-      {
-        "title": "2026高校科技成果交易会在重庆成功举办",
-        "summary": "本次科交会汇聚逾4000项高校科技研发成果，通过政校企深度对接，加速科研项目向新质生产力转化。",
-        "source": "ThePaper.cn"
+        "title": "2026高校科技成果交易会在重庆开幕",
+        "summary": "超过4000项高校科技成果在渝进行对接转化，旨在推动实验室技术向生产力高效转化，服务地方产业升级。",
+        "source": "重庆日报"
       }
     ],
     "ai": [
       {
-        "title": "微软CEO纳德拉发文批评AI实验室加剧网络安全危机",
-        "summary": "萨提亚·纳德拉公开指责AI实验室在创造网络安全威胁的同时，却通过兜售安全产品从中牟取暴利。",
-        "source": "TechCrunch AI"
-      },
-      {
-        "title": "数据中心热潮引发甲烷排放激增，AI环保成本引关注",
-        "summary": "AI算力竞赛导致数据中心能源需求猛增，部分引擎排放的甲烷引发环保组织对AI行业气候影响的严重担忧。",
+        "title": "数据中心热潮引发甲烷排放担忧，AI环保代价引关注",
+        "summary": "大型数据中心使用的某些类型燃气引擎导致甲烷排放激增，AI计算需求的激增正带来超出预期的环境挑战。",
         "source": "MIT Tech Review"
       },
       {
-        "title": "独立评估机构对Anthropic AI代理控制系统发出警告",
-        "summary": "一份最新的第三方评估报告指出，Anthropic在AI代理监控与控制系统方面存在局限，需要更严格的监管措施。",
+        "title": "Anthropic发布关于AI代理控制与监控系统的独立评估",
+        "summary": "最新报告详细评估了Anthropic在控制AI代理行为方面的安全性，旨在为快速发展的AI前沿领域提供监管借鉴。",
         "source": "Hacker News"
       },
       {
-        "title": "科研AI发展探讨：Adam机器人的启示与存在性风险",
-        "summary": "回溯首个自主科研机器人Adam的发展历程，专家探讨了在人工智能深度介入科学研究时需应对的五大存在性难题。",
-        "source": "MIT Tech Review"
+        "title": "微软CEO批评AI实验室制造网络安全危机并从中获利",
+        "summary": "萨提亚·纳德拉在博客中直言，AI实验室在创造网络安全隐患的同时又靠修补漏洞赚钱，此举不可持续。",
+        "source": "TechCrunch AI"
       },
       {
-        "title": "Google DeepMind研究员辞职，呼吁减缓前沿AI开发",
-        "summary": "知名可解释性研究员尼尔·南达宣布辞职，他警告现有安全机制已落后于AI进化速度，呼吁政府介入干预。",
+        "title": "Google DeepMind研究员辞职，呼吁加强AI前沿限制",
+        "summary": "研究员尼尔·南达因担忧AI技术的过度快速迭代可能导致安全机制失效，公开呼吁政府介入干预发展速度。",
         "source": "TechCrunch AI"
+      },
+      {
+        "title": "AI介入科学研发：五大存在主义问题解答",
+        "summary": "MIT分析了AI自主执行科学研究的前景，从酵母遗传学到未知科学领域，探讨了AI大脑对科学方法论的深度变革。",
+        "source": "MIT Tech Review"
       }
     ]
   },
   "en_edition": {
-    "en_editors_note": "Today’s global landscape highlights a stark paradox: while frontier technologies like SpaceX’s Starship and advanced particle accelerators expand human potential, we face growing fragility due to AI security concerns and geopolitical friction. When the velocity of technological evolution outpaces our regulatory frameworks, vulnerability ensues. Humanity stands at a critical juncture; whether these innovations serve as foundations for progress or catalysts for instability depends entirely on our ability to establish robust, proactive governance before existing safety mechanisms fail.",
+    "en_editors_note": "Today's headlines highlight a deepening friction between technological acceleration and global instability. While SpaceX and AI breakthroughs signal unprecedented progress, they simultaneously trigger environmental and geopolitical strains. From climate-driven disasters to the escalating arms race and supply chain conflicts, humanity faces a delicate pivot point. We are increasingly caught in a paradox where the pursuit of extreme computational and military power risks undermining the very security and ecological resilience required to sustain our collective future.",
     "top_10_news": [
       {
         "rank": "01",
         "category": "Tech & AI",
-        "headline": "SpaceX Achieves Historic Dual-Stage Recovery Milestone in 16th Starship Test Flight",
-        "summary": "SpaceX has achieved a monumental breakthrough in aerospace engineering by successfully recovering both the booster and the spacecraft during its 16th Starship test. This historic accomplishment marks a pivotal leap toward affordable, rapid-reusable space transport, signaling a new era for orbital exploration technology.",
+        "headline": "SpaceX Starship Achieves Historic Dual Recovery in Major Milestone for Commercial Spaceflight",
+        "summary": "In a historic sixteenth test flight, SpaceX successfully captured both stages of the Starship vehicle. This monumental achievement marks the first time a two-stage orbital rocket has been fully recovered, setting a new global standard for cost-effective and sustainable commercial space transportation.",
         "source": "BBC World"
       },
       {
         "rank": "02",
-        "category": "Tech & AI",
-        "headline": "Microsoft CEO Satya Nadella Criticizes AI Labs for Monetizing Cybersecurity Vulnerabilities",
-        "summary": "Microsoft CEO Satya Nadella has publicly rebuked major AI laboratories, alleging they exacerbate cybersecurity threats while simultaneously profiting from the sale of defensive security products. The critique highlights growing ethical concerns regarding the industry's dual role as both the architect and the remedy for digital risks.",
-        "source": "TechCrunch AI"
+        "category": "World",
+        "headline": "North Korean Leader Kim Jong Un Orders Nuclear Arsenal Expansion for the Upcoming Year",
+        "summary": "During year-end plenary meetings, North Korean leader Kim Jong Un has formally instructed the military to significantly expand the nation's nuclear arsenal. The directive is aimed at countering the increasingly complex security landscape currently surrounding the Korean Peninsula and the broader region.",
+        "source": "NPR World"
       },
       {
         "rank": "03",
-        "category": "World",
-        "headline": "Heightened Tensions in Russia-Ukraine Conflict Ahead of Proposed Christmas Ceasefire Window",
-        "summary": "Tensions have escalated sharply between Russia and Ukraine, with intensified attacks on critical infrastructure occurring just before a proposed 48-hour Christmas ceasefire. The strikes, which have claimed at least 10 lives, cast significant doubt on the feasibility of a temporary humanitarian pause in the region.",
-        "source": "BBC World"
+        "category": "Tech & AI",
+        "headline": "Surge in AI Data Center Demand Sparks Serious Environmental Concerns Regarding Methane Emissions",
+        "summary": "The rapid growth of large-scale AI data centers is fueling environmental alarm as specific gas engines utilized for power result in surging methane emissions. This trend reveals that the energy-intensive demand of artificial intelligence carries significant, unexpected ecological costs for the planet.",
+        "source": "MIT Tech Review"
       },
       {
         "rank": "04",
-        "category": "Asia-Pacific",
-        "headline": "China Successfully Completes Construction and Inspection of High-Energy Synchrotron Light Source",
-        "summary": "China has officially passed national inspection for its High-Energy Synchrotron Light Source, a major scientific infrastructure project. This state-of-the-art facility is set to provide a powerful platform for fundamental scientific research, significantly advancing the nation's capabilities in materials science and physical exploration.",
-        "source": "新华网"
+        "category": "World",
+        "headline": "Conflict Intensifies in Ukraine as Fatal Attacks Precede Anticipated Forty-Eight Hour Christmas Truce",
+        "summary": "Tensions have escalated sharply in Ukraine as fresh Russian strikes claimed ten lives just before a forty-eight-hour ceasefire was set to take effect. Both forces intensified their offensive operations, specifically targeting vital bridge infrastructure and other key strategic locations across the nation.",
+        "source": "BBC World"
       },
       {
         "rank": "05",
-        "category": "Tech & AI",
-        "headline": "AI Data Center Surge Triggers Methane Emission Concerns Amid Growing Environmental Costs",
-        "summary": "The rapid expansion of AI computing power has triggered a surge in energy demand, leading to concerns over associated methane emissions. Environmental organizations are now pressuring the industry to address the hidden climate costs of data centers as the global search for computational scale continues.",
-        "source": "MIT Tech Review"
+        "category": "Asia-Pacific",
+        "headline": "Chinese Ministry of Commerce Evaluates Potential Impacts of New U.S. Semiconductor Export Control Act",
+        "summary": "Following the recent passage of U.S. semiconductor export restrictions, Chinese officials confirm they are conducting a thorough assessment of the policy's impact. The government remains prepared to implement necessary counter-measures should the legislation significantly undermine Chinese interests in the global chip industry.",
+        "source": "ThePaper.cn"
       },
       {
         "rank": "06",
         "category": "World",
-        "headline": "Pope Francis Advocates for Prisoner Releases and Ukrainian Ceasefire in Christmas Message",
-        "summary": "Ahead of Christmas, Pope Francis has issued a strong appeal for peace, publicly supporting the release of prisoners in Cuba and calling for an urgent ceasefire in Ukraine. His address emphasized the humanitarian imperative to end conflicts and foster reconciliation during the festive season.",
-        "source": "NPR World"
+        "headline": "President Trump and Israeli Prime Minister Discuss Potential Future Military Strategies Regarding Iranian Threats",
+        "summary": "U.S. President Trump held his inaugural meeting with Israeli Prime Minister Eisenkot. During the talks, both leaders indicated that there are currently no immediate plans for aggressive military action against Iran, focusing instead on diplomatic coordination regarding regional stability and nuclear proliferation concerns.",
+        "source": "BBC World"
       },
       {
         "rank": "07",
-        "category": "World",
-        "headline": "Discovery of 3.7 Billion-Year-Old Crustal Core Challenges Traditional Plate Tectonics Theory",
-        "summary": "Geologists in Botswana have identified an ancient crustal fracture dating back 3.7 billion years, potentially overturning long-standing theories of continental formation. This significant discovery provides a unique historical perspective, suggesting that our understanding of early Earth's plate tectonics may require a major scientific revision.",
-        "source": "The Guardian"
-      },
-      {
-        "rank": "08",
         "category": "Tech & AI",
-        "headline": "Google DeepMind Researcher Resigns, Calling for Stricter Government Oversight of AI Development",
-        "summary": "Prominent AI interpretability researcher Neel Nanda has resigned from Google DeepMind, warning that current safety protocols cannot keep pace with rapid AI evolution. He is calling for immediate government intervention to regulate the development of frontier artificial intelligence before safety mechanisms are entirely bypassed.",
+        "headline": "Microsoft CEO Satya Nadella Criticizes AI Labs for Profiting from Cybersecurity Vulnerabilities",
+        "summary": "In a sharp critique, Microsoft CEO Satya Nadella accused major AI laboratories of contributing to systemic cybersecurity risks. He argued that these firms are profiting from the very vulnerabilities they helped create, labeling the current business model as unsustainable for the global digital infrastructure.",
         "source": "TechCrunch AI"
       },
       {
-        "rank": "09",
+        "rank": "08",
         "category": "World",
-        "headline": "Pakistan Launches Targeted Airstrikes in Afghanistan, Neutralizing 19 Militant Personnel",
-        "summary": "The Pakistani military has conducted targeted airstrikes in Afghanistan's Paktika province, resulting in the deaths of 19 suspected militants. The operation marks a volatile development in cross-border security dynamics, further straining the already fragile relationship between the neighboring nations and heightening regional military tensions.",
-        "source": "Al Jazeera"
+        "headline": "Chilean Authorities Initiate Criminal Proceedings Against Executives of Mining Giant Anglo American",
+        "summary": "Chilean prosecutors have filed criminal charges against two high-ranking executives from Anglo American following a severe copper mine leak that contaminated local water sources. The company's CEO has also been summoned to appear before authorities as the investigation into the ecological disaster deepens.",
+        "source": "The Guardian"
+      },
+      {
+        "rank": "09",
+        "category": "Asia-Pacific",
+        "headline": "China Successfully Completes National Evaluation of Advanced High-Energy Synchrotron Radiation Light Source",
+        "summary": "China’s cutting-edge High-Energy Synchrotron Radiation Light Source has officially passed national inspection. This state-of-the-art facility is expected to provide essential research capabilities, significantly boosting the nation's capacity for fundamental scientific discoveries and the development of breakthrough technologies in various high-tech industrial fields.",
+        "source": "新华网"
       },
       {
         "rank": "10",
-        "category": "New Zealand",
-        "headline": "Cybersecurity Breach Disrupts New Zealand Clinical Services and ACC Claims Processing",
-        "summary": "Clinical service provider BPAC has suffered a major cyberattack, forcing the temporary shutdown of critical digital healthcare systems. The disruption has significantly impacted the New Zealand Accident Compensation Corporation's claims processing capabilities, leaving many patients and administrative processes waiting for restoration of secure network services.",
-        "source": "Stuff / NZ"
+        "category": "World",
+        "headline": "Pope Francis Issues Christmas Plea for Release of Cuban Prisoners and Peace in Ukraine",
+        "summary": "During Sunday's blessing, Pope Francis voiced deep concern regarding pressing international humanitarian issues. The pontiff specifically called for the release of political prisoners in Cuba while simultaneously advocating for an urgent, peaceful resolution to the ongoing conflict currently devastating parts of Ukraine.",
+        "source": "NPR World"
       }
     ]
   }
