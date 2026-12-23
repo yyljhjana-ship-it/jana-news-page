@@ -28,7 +28,9 @@
   .card-title { font-size:15.5px; font-weight:600; color:#fff; margin-bottom:6px; }
   .num { color:#38bdf8; margin-right:8px; font-family:monospace; }
   .card-body { font-size:14px; color:#cbd5e1; margin:0 0 6px; }
-  .meta-row { display:flex; justify-content:space-between; font-size:12px; color:#64748b; }
+  .meta-row { display:flex; justify-content:space-between; align-items:center; font-size:12px; color:#64748b; }
+  .src-link { color:#7dd3fc; text-decoration:none; }
+  .src-link:hover { text-decoration:underline; }
   footer { text-align:center; font-size:12px; color:#64748b; margin-top:32px; }
 </style>
 </head>
@@ -54,6 +56,14 @@
 
   function esc(s) {
     return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  function renderSourceLink(source, url, prefix) {
+    const label = esc((prefix || '') + (source || ''));
+    if (url && /^https?:\/\//i.test(url)) {
+      return `<a class="src-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;
+    }
+    return `<span>${label}</span>`;
   }
 
   async function init() {
@@ -118,7 +128,7 @@
               <div class="card">
                 <div class="card-title"><span class="num">${String(i+1).padStart(2,'0')}</span>${esc(it.title)}</div>
                 <p class="card-body">${esc(it.summary)}</p>
-                <div class="meta-row"><span>${esc(it.source)}</span></div>
+                <div class="meta-row">${renderSourceLink(it.source, it.url, '来源：')}</div>
               </div>`).join('') + `</section>`;
         }).join('')}
       `;
@@ -138,16 +148,18 @@
           <p class="sub">${esc(currentData.display_date_en)}</p>
         </div>
         ${videoHtml}
-        <div class="note">🎙️ ${esc(currentData.greeting_en || "Good morning! Here are today's top 10 curated stories.")}</div>
+        <div class="note">🎙️ ${esc(currentData.greeting_en)}</div>
         ${editorHtml}
-        <section><h2 style="border-left:4px solid #38bdf8;">GLOBAL & TECH TOP 10</h2>` +
-        (items.length ? items.map(it => `
-          <div class="card">
-            <div class="card-title"><span class="num">${esc(it.rank)}</span>${esc(it.headline)}</div>
-            <p class="card-body">${esc(it.summary)}</p>
-            <div class="meta-row"><span>${esc(it.category)}</span><span>${esc(it.source)}</span></div>
-          </div>`).join('') : '<p style="color:#94a3b8;">No English edition available for this date.</p>') +
-        `</section>`;
+        <section>
+          <h2 style="border-left:4px solid #38bdf8;">GLOBAL &amp; TECH TOP 10</h2>
+          ${items.map((it, i) => `
+            <div class="card">
+              <div class="card-title"><span class="num">${esc(it.rank || String(i+1).padStart(2,'0'))}</span>${esc(it.headline)}</div>
+              <p class="card-body">${esc(it.summary)}</p>
+              <div class="meta-row"><span>${esc(it.category || 'World')}</span>${renderSourceLink(it.source, it.url, '')}</div>
+            </div>`).join('')}
+        </section>
+      `;
     }
   }
 

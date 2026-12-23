@@ -5,214 +5,249 @@
   "generated_at": "NZT · 晨间早报",
   "greeting_zh": "早安！今天是2026年12月24日，星期四，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
   "greeting_en": "Good morning! Today is Thursday, December 24. Here is your synced 10-story English morning briefing.",
-  "zh_editors_note": "当下全球博弈正加速向核心资源与数字安全双重领域深水区演进。从中国拟限制稀土出口并查处违规外企，到AI工具引发网络攻击激增、逼迫安全防线重构，地缘政治与技术演进交织缠绕。面对自然气候与系统信任的泛化危机，重构安全边界与规则秩序已成各国共同决择。",
+  "zh_editors_note": "大家早安。今天重点关注智能化进程与安全风险。伊拉克巴士拉附近油轮遭无人机袭击，导致原油出口暂停；特斯拉完成了首辆无方向盘 Cybercab 的交付。与此同时，AI 黑客工具引发求助激增，OpenAI 推出防守模型以协助修复漏洞。技术迭代越快，安全防线越需筑牢。",
   "zh_news": {
     "world": [
       {
-        "title": "塞尔维亚学生运动就总理人选达成一致",
-        "summary": "在前总统武契奇下台两个月后，塞尔维亚学生运动正式推举前国家银行行长德扬·肖什基奇为新任总理人选。他是少数具备大型国家机构管理经验的人士之一。",
-        "source": "BBC World"
+        "title": "塞尔维亚学生运动推选前央行行长出任过渡总理",
+        "summary": "塞尔维亚“学生名单”运动在推翻前政权两个月后达成共识，推选曾任国家银行行长的索什基奇（Dejan Soskic）出任总理候选人。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "芬兰军方击落越过东部边境的疑似无人飞行器",
-        "summary": "芬兰军方表示，一架来自俄芬边境方向的疑似无人机或导弹已被军方战机击落。官方目前正在调查该飞行器的具体来源。",
-        "source": "BBC World"
+        "title": "芬兰军方击落一架越过东部边境的疑似无人飞行物",
+        "summary": "芬兰军方在东部边境击落一架越境的可疑无人飞行物，官方正展开技术调查，尚未明确其来源。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "肯尼亚连续42天无新发病例 官方宣布埃博拉疫情结束",
-        "summary": "肯尼亚卫生部正式宣布该国埃博拉疫情结束。此前该国累计记录9例确诊病例和2例死亡病例，均与首例从刚果民主共和国入境的患者相关。",
-        "source": "BBC World"
+        "title": "肯尼亚宣布埃博拉疫情结束",
+        "summary": "肯尼亚卫生部门宣布本轮埃博拉疫情正式终结，全国已连续42天无新增病例，累计9人感染，其中2人死亡。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "特朗普确认将白宫旁历史地产出售给其图书馆基金会",
-        "summary": "特朗普确认以2500万美元的价格将白宫附近的一处历史性地产出售给其总统图书馆基金会。批评人士指责交易价格远低于市场价值，但政府强调流程完全合规。",
-        "source": "BBC World"
+        "title": "特朗普确认以2500万美元出售白宫附近地产",
+        "summary": "特朗普证实将其名下紧邻白宫的一处地产转让给其总统图书馆基金会，2500万美元的售价引发估值争议。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "秘鲁一周内再发严重泥石流灾害 致数十人死亡",
-        "summary": "受今年极端强烈的厄尔尼诺现象影响，暴雨在秘鲁引发一周内的第二次致命泥石流，造成数十人遇难。救灾工作正在紧急展开。",
-        "source": "BBC World"
+        "title": "秘鲁一周内再发致命泥石流",
+        "summary": "受极端暴雨影响，秘鲁发生一周内第二起严重泥石流灾害，已造成数十人死亡、上百人受伤。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "孟加拉国前总理哈西娜发出回国信号 地区局势持续紧张",
-        "summary": "因镇压反政府示威而流亡海外的孟加拉国前总理哈西娜承诺将在几天内回国，这一表态引发邻国印度与孟加拉国之间的外交互动与局势紧绷。",
-        "source": "BBC World"
+        "title": "孟加拉国前总理哈西娜宣布拟回国",
+        "summary": "流亡印度的孟加拉国前总理谢赫·哈西娜（Sheikh Hasina）表示拟在数日内经陆路回国，引发边境局势紧张。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "美国国土安全部要求索马里难民在明年2月中旬前离境",
-        "summary": "美国国土安全部发布通知，要求索马里籍难民在2027年2月15日前自行离开美国，否则将面临强制遣返。此举引发国际社会对难民权益的关切。",
-        "source": "The Guardian"
+        "title": "美联邦法官裁定叫停驱逐逾4400名索马里难民",
+        "summary": "波士顿联邦法官发布禁令，暂时阻止驱逐4400多名索马里难民，等待进一步法律审查。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
       },
       {
-        "title": "马拉多纳医疗团队六名成员因疏忽致死罪被判有罪",
-        "summary": "阿根廷法院对足球巨星马拉多纳逝世案作出判决，认定其医疗团队中的六名成员在护理中存在严重失职，分别裁定间接故意杀人罪和过失杀人罪成立。",
-        "source": "The Guardian"
+        "title": "博茨瓦纳发现37亿年古地核裂隙",
+        "summary": "地质学家在博茨瓦纳发现重新激活的活动断层，为大陆裂谷形成理论提供了实证。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
       },
       {
-        "title": "消息指中国正考虑禁止向美国出口稀土以实施反制",
-        "summary": "针对美国近期进一步收紧人工智能芯片出口管制的举措，据报道中国正评估对关键矿产稀土实施新的出口限制，甚至包括全面禁止出口的可能性。",
-        "source": "The Guardian"
+        "title": "美军加勒比海袭运毒船",
+        "summary": "美军在加勒比海对一艘涉嫌贩毒的船只实施打击致2人遇难，据报道自2025年以来相关行动已造成多人伤亡。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon"
       },
       {
-        "title": "强厄尔尼诺引发恶劣天气 玻利维亚与巴拉圭遭洪水袭击",
-        "summary": "强厄尔尼诺现象持续蔓延，暴雨导致玻利维亚一处金矿数十名矿工被困，邻国巴拉圭则因数万家庭被迫撤离而正式宣布进入气候灾难状态。",
-        "source": "The Guardian"
+        "title": "伊拉克巴士拉油轮遭无人机袭击",
+        "summary": "针对巴士拉港口附近三艘油轮的无人机袭击导致伊拉克海上原油出口暂停。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
       }
     ],
     "nz": [
       {
-        "title": "新西兰惩教署警告监狱面临床位短缺与系统性危机",
-        "summary": "官方报告显示，新西兰各监狱预计将在2028年初耗尽可用床位，若不采取干预措施，惩教系统可能在2030年前面临严重的系统性失灵风险。",
-        "source": "Stuff / NZ"
+        "title": "新西兰漏水学校修缮工程进入收尾",
+        "summary": "新西兰教育部推进的4亿纽币漏水学校修复工程进入冲刺阶段，预计在2028年6月前完成。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/education/3334087/400m-leaky-school-problem-entering-home-straight-school-asbestos-gets-new-quality-list"
       },
       {
-        "title": "惠灵顿医院曝光神经外科医生无有效执业证书接诊",
-        "summary": "惠灵顿一名患者发现为其诊疗的神经外科医生并未持有现行有效执业证书。卫生部门随后公开致歉，并承认内部核查与登记系统存在漏洞。",
-        "source": "RNZ"
+        "title": "惠灵顿神经外科医生被曝无有效执照行医",
+        "summary": "惠灵顿一名神经外科医生被曝在未持有有效执业证书的情况下接诊，卫生局已公开致歉并展开核查。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/health/3328894/patient-discovered-wellington-neurosurgeon-didn-t-hold-current-practising-certificate"
       },
       {
-        "title": "罗托鲁阿湖区出台严厉新规 防范入侵性淡水蛤蔓延",
-        "summary": "为阻止入侵性淡水蛤从塔拉威拉湖向外扩散，新西兰初级产业部与地方部门联合发布严厉新规，针对船只与水上活动采取严格的生物安全限制措施。",
-        "source": "NZ Herald"
+        "title": "惠灵顿蒂塔希湾搁浅巨鲸遗体起火",
+        "summary": "一头在蒂塔希湾搁浅的抹香鲸尸体意外起火，消防部门正监控现场等待潮水自然熄灭。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/environment/3335512/washed-up-whale-carcass-on-fire-to-be-extinguished-by-ocean"
       },
       {
-        "title": "极端高温干旱引发火险预警 瓦纳卡及奥塔哥禁户外用火",
-        "summary": "随着南部地区气温骤升，坎特伯雷、奥塔哥及瓦纳卡等多地发布极端野火风险预警，消防部门已实施全面户外禁火令，呼吁民众保持高度警惕。",
-        "source": "Google News NZ"
+        "title": "坎特伯雷地区连发多起火灾",
+        "summary": "坎特伯雷朗吉奥拉一处物业发生大火致两人送医，消防人员连夜扑救多起火情。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3334958/crews-working-to-extinguish-canterbury-blaze-after-four-fires-in-the-region"
       },
       {
-        "title": "奥克兰发布毒物预警 强腐蚀性化学品被伪造成冰毒贩售",
-        "summary": "新西兰毒品监测预警平台High Alert发布紧急通知，警告奥克兰市面上出现将强腐蚀性化学品N-甲基环己胺伪装成冰毒贩售的情况，误用可致致命伤害。",
-        "source": "RNZ"
+        "title": "新西兰联合政府组阁谈判推迟至节后",
+        "summary": "执政联盟各党派谈判代表已暂停谈判返乡过节，最终组阁协议将推迟至节后敲定。",
+        "source": "Stuff / NZ",
+        "url": "https://www.stuff.co.nz/politics/361074425/government-negotiators-go-home-christmas-leaving-christopher-luxon-alone"
       }
     ],
     "china": [
       {
-        "title": "商务部处罚两家违规向海外非法出口稀有金属镓的日企",
-        "summary": "中国商务部发布公告，对两家违反出口管制规定、非法出口战略性稀有金属镓的日本企业依法实施行政处罚，强调将坚决维护国家安全与出口秩序。",
-        "source": "DW.com"
+        "title": "普林斯顿中国留学生在美遭拘留后发声",
+        "summary": "普林斯顿大学博士生谢易仪（Eva Yi Xie）在遭美移民局拘留获释后，通过律师叙述了羁押经历。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379176/chinese-princeton-phd-student-eva-yi-xie-breaks-silence-after-ice-detention"
       },
       {
-        "title": "王沪宁率团对柬埔寨进行正式友好访问 深化双边关系",
-        "summary": "应柬埔寨方面邀请，中共中央政治局常委、全国政协主席王沪宁对柬埔寨进行了正式友好访问，双方就巩固中柬传统友谊及区域合作深入交换意见。",
-        "source": "中国共产党新闻网"
+        "title": "运-20与歼-35展现国际军贸潜力",
+        "summary": "分析指出，中国运-20运输机与歼-35隐形战机受到多国军方关注，有望进入国际高端军贸市场。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/military/article/3379107/can-chinas-y-20-and-j-35-warplanes-break-global-arms-market"
       },
       {
-        "title": "中国运20与歼35战机亮相防展 国际军贸市场关注度上升",
-        "summary": "分析指出，中国运-20重型运输机与歼-35隐身战斗机在近期航空展上受到多国军方关注，有望打破西方与俄罗斯长期主导的国际军售格局。",
-        "source": "SCMP"
+        "title": "香港荃湾地下水道发现人骨",
+        "summary": "香港警方在荃湾清淤时发现人类骨骼，初步怀疑属于2024年失踪的一名男子。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379169/skull-and-bones-found-hong-kong-manhole-believed-be-man-missing-2024"
       },
       {
-        "title": "香港首位载人航天员黎家盈返回地球后首次公开亮相",
-        "summary": "结束神舟载人航天飞行任务后，来自香港的载人航天员黎家盈首次公开亮相讲话，分享在太空中阅读港澳青少年来信的感人经历，展现自强不息的精神。",
-        "source": "北京日报"
+        "title": "美航飞上海航班超售补偿引发热议",
+        "summary": "美国航空一架飞往上海的航班因超售，向自愿放弃座位的旅客提供8000美元补偿，引发公众讨论。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/economy/china-economy/article/3379133/american-airlines-offers-passengers-us8000-deplane-shanghai-bound-flight"
       },
       {
-        "title": "中国一士兵因在社交媒体和网游违规泄密被降职开除",
-        "summary": "中国军方通报一起涉密违法案件，一名现役士兵因在社交平台发布涉军照片并在网络游戏平台暴露军队身份，被依法处以降职及提前退出现役的处分。",
-        "source": "SCMP"
+        "title": "黎智英就医消息传出后英方敦促放人",
+        "summary": "针对黎智英在港就医的消息，英国政界呼吁出于人道考量将其释放。",
+        "source": "BBC中文",
+        "url": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss"
       }
     ],
     "ai": [
       {
-        "title": "Cloudflare报告：12月AI黑客攻击致求助暴增3000%",
-        "summary": "网络安全巨头Cloudflare发布数据称，随着黑客普遍采用人工智能自动化工具发起了更高速、更隐蔽的攻击，12月份企业安全事件响应呼叫量同比激增3000%。",
-        "source": "TechCrunch AI"
+        "title": "Cloudflare称AI黑客攻击激增",
+        "summary": "Cloudflare报告显示，AI黑客工具普及导致12月网络应急响应求助量大幅上升。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
       },
       {
-        "title": "面对企业诉求 OpenAI放宽对网络安全人员的模型限制",
-        "summary": "为帮助安全人员更快修复系统漏洞，OpenAI宣布放宽对其AI模型在网络安全防护领域的限制，并发布专为安全防御设计的特定模型。",
-        "source": "TechCrunch AI"
+        "title": "Cognition将AI编程助手Devin引入移动端",
+        "summary": "Cognition推出Devin的iPhone与iPad客户端，支持开发者在移动端委派编程任务。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
       },
       {
-        "title": "智谱AI正式开源GLM5.4大模型权重 激发开源社区热议",
-        "summary": "智谱AI团队在Hugging Face平台正式发布了GLM-5.4大模型的开源权重，此举进一步降低了大模型研究门槛，吸引了全球开发者的广泛关注。",
-        "source": "Hacker News"
+        "title": "OpenAI推出防御模型协助修复漏洞",
+        "summary": "OpenAI推出专门协助安全人员修复漏洞的防御模型，以应对网络安全需求。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
       },
       {
-        "title": "认知公司将Devin AI编程助手正式引入iPhone与iPad",
-        "summary": "Cognition宣布将其旗下的Devin人工智能代码生成助手部署至iOS平台。开发者现已无需电脑，即可在移动设备上分派编程任务与审查代码。",
-        "source": "TechCrunch AI"
+        "title": "SpaceX证实曾限制乌克兰星链网速",
+        "summary": "SpaceX证实曾主动限制乌克兰境内部分星链网速，以防止技术被滥用于军事前线。",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
       },
       {
-        "title": "AI伴侣挂件Friend调整定位 推出每月999美元高端订阅",
-        "summary": "人工智能挂件初创公司Friend调整业务路线，在为其硬件产品增加网页浏览和代办采购功能的同时，推出了高达每月999美元的高端订阅服务。",
-        "source": "TechCrunch AI"
+        "title": "特斯拉交付首辆无方向盘Cybercab",
+        "summary": "特斯拉向首位私人买家交付了无方向盘的Cybercab，该车实现了从工厂到车主家中的自动驾驶。",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
       }
     ]
   },
   "en_edition": {
-    "en_editors_note": "Global competition is rapidly intensifying across dual frontiers: critical resources and digital infrastructure. As potential Chinese rare earth export curbs intersect with a surge in AI-driven cyberattacks, technology and geopolitical strategy are becoming inextricably linked. In an era marked by shifting natural environments and eroding systemic trust, redrawing defensive boundaries and establishing resilient rules of engagement have become paramount priorities for nations worldwide.",
+    "en_editors_note": "Good morning. Today we focus on accelerating automation alongside escalating security risks. Drone strikes on Iraqi tankers have forced a halt to crude oil exports from Basra. Meanwhile, Tesla has delivered its first steering-wheel-free Cybercab. As AI-driven cyberattacks surge, OpenAI has released a new defence model to assist in patching vulnerabilities. Rapid technological advances demand stronger digital defences.",
     "top_10_news": [
       {
         "rank": "01",
         "category": "World",
-        "headline": "China Considers Total Rare Earth Export Ban to US Over Chip Controls",
-        "summary": "In response to tightened American artificial intelligence chip export controls, reports indicate China is evaluating new restrictions on critical rare earth minerals, including the potential for a comprehensive export ban targeting the United States.",
-        "source": "The Guardian"
+        "headline": "Iraqi Crude Exports Halted Following Drone Attacks on Basra Tankers",
+        "summary": "Iraq has suspended maritime crude oil exports after drone attacks targeted three tankers near the port of Basra.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
       },
       {
         "rank": "02",
         "category": "Tech & AI",
-        "headline": "Cloudflare Reports 3000 Percent Surge in AI-Driven Cyberattack Incident Calls",
-        "summary": "Cybersecurity firm Cloudflare reports that corporate emergency incident response calls surged by 3,000 percent year-on-year in December. The dramatic increase is driven by threat actors deploying automated artificial intelligence tools to conduct faster and more elusive attacks.",
-        "source": "TechCrunch AI"
+        "headline": "Tesla Delivers First Steering Wheel-Free Cybercab",
+        "summary": "Tesla has delivered its first Cybercab without a steering wheel to a private owner, with the vehicle completing the journey autonomously.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
       },
       {
         "rank": "03",
         "category": "Tech & AI",
-        "headline": "OpenAI Relaxes Model Restrictions to Assist Cybersecurity Defenders Against Threats",
-        "summary": "To help security personnel patch system vulnerabilities more rapidly, OpenAI has announced it is relaxing restrictions on its artificial intelligence models within cybersecurity defense, alongside introducing tailored models specifically designed for enterprise infrastructure protection.",
-        "source": "TechCrunch AI"
+        "headline": "Cloudflare Reports Surge in AI-Driven Cyberattack Emergency Calls",
+        "summary": "Cybersecurity firm Cloudflare reported a significant rise in emergency response requests in December due to the proliferation of AI hacking tools.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
       },
       {
         "rank": "04",
-        "category": "Asia-Pacific",
-        "headline": "Chinese Y-20 Transports and J-35 Stealth Fighters Draw Global Defense Interest",
-        "summary": "China's Y-20 heavy transport aircraft and J-35 stealth fighters have gained substantial attention from international militaries at recent defense exhibitions. Analysts suggest these advanced platforms could potentially disrupt long-standing market dominance held by Western and Russian defense contractors.",
-        "source": "SCMP"
+        "category": "Tech & AI",
+        "headline": "SpaceX Confirms Throttling Starlink Speeds in Ukraine",
+        "summary": "SpaceX confirmed it intentionally limited Starlink speeds for mobile devices in Ukraine to prevent misuse on the battlefield.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
       },
       {
         "rank": "05",
-        "category": "Asia-Pacific",
-        "headline": "China Penalises Two Japanese Firms Over Illegal Exports of Gallium Metal",
-        "summary": "China's Ministry of Commerce has imposed administrative penalties on two Japanese companies for violating export control regulations by illegally exporting strategic gallium metal, reaffirming Beijing's commitment to safeguarding national security and strict trade enforcement.",
-        "source": "DW.com"
+        "category": "World",
+        "headline": "Finland Downs Suspected Airborne Object Crossing Eastern Border",
+        "summary": "Finnish military forces shot down a suspicious unmanned aerial vehicle that crossed their eastern border; investigations are ongoing.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
       },
       {
         "rank": "06",
-        "category": "World",
-        "headline": "Finnish Military Downs Airborne Object Crossing Eastern Border From Russia",
-        "summary": "The Finnish Defence Forces have shot down a suspected drone or missile entering their airspace from the eastern border with Russia. Official investigations are currently underway to determine the precise origin and intent of the intercepted aircraft.",
-        "source": "BBC World"
+        "category": "Asia-Pacific",
+        "headline": "China’s Y-20 and J-35 Aircraft Gain Global Arms Market Interest",
+        "summary": "Analysts report that China's Y-20 and J-35 aircraft are attracting foreign military interest, positioning them for potential international sales.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/military/article/3379107/can-chinas-y-20-and-j-35-warplanes-break-global-arms-market"
       },
       {
         "rank": "07",
-        "category": "Tech & AI",
-        "headline": "Zhipu AI Open-Sources Flagship GLM-5.4 Model Weights to Global Developers",
-        "summary": "Chinese artificial intelligence developer Zhipu AI has officially released the open-source weights for its GLM-5.4 model on Hugging Face. The move lowers research barriers and has sparked widespread discussion across the global open-source AI community.",
-        "source": "Hacker News"
+        "category": "World",
+        "headline": "Geologists Discover Active Fault Line in Botswana’s Ancient Continental Core",
+        "summary": "Geologists identified a reactivated fault line in Botswana’s 3.7-billion-year-old continental core, providing new evidence for rift formation theories.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
       },
       {
         "rank": "08",
-        "category": "World",
-        "headline": "Severe El Niño Triggers Torrential Floods Across Bolivia and Paraguay",
-        "summary": "Extremely severe El Niño conditions have unleashed torrential rainfall in South America. The weather has trapped dozens of gold miners in Bolivia and forced tens of thousands of families to evacuate in Paraguay, where a climate disaster has been declared.",
-        "source": "The Guardian"
+        "category": "Asia-Pacific",
+        "headline": "Former Bangladesh Premier Hasina Announces Plans to Return",
+        "summary": "Exiled former Bangladeshi Prime Minister Sheikh Hasina announced plans to return home, heightening border security and diplomatic tensions.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
       },
       {
         "rank": "09",
-        "category": "World",
-        "headline": "Kenya Officially Declares End of Ebola Outbreak After 42 Days Case-Free",
-        "summary": "Kenya's Ministry of Health has officially declared the end of its Ebola outbreak following 42 consecutive days without new cases. The outbreak saw nine confirmed cases and two deaths, all linked to an initial index patient from the Democratic Republic of Congo.",
-        "source": "BBC World"
+        "category": "Tech & AI",
+        "headline": "OpenAI Launches Specialised Security Defence Model",
+        "summary": "OpenAI has launched a new defence model designed to assist security professionals in patching software vulnerabilities.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
       },
       {
         "rank": "10",
         "category": "New Zealand",
-        "headline": "New Zealand Corrections Warns of Impending Prison Bed Shortage and Systemic Crisis",
-        "summary": "An official report warns that New Zealand prisons could run out of available beds by early 2028. Without significant policy interventions, the nation's correctional infrastructure faces a severe risk of systemic failure before 2030.",
-        "source": "Stuff / NZ"
+        "headline": "New Zealand Coalition Talks Postponed Until After Christmas",
+        "summary": "Negotiators have paused coalition talks for the Christmas holidays, with final agreements deferred until after the break.",
+        "source": "Stuff / NZ",
+        "url": "https://www.stuff.co.nz/politics/361074425/government-negotiators-go-home-christmas-leaving-christopher-luxon-alone"
       }
     ]
   }
