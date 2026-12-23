@@ -5,214 +5,214 @@
   "generated_at": "NZT · 晨间早报",
   "greeting_zh": "早安！今天是2026年12月23日，星期三，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
   "greeting_en": "Good morning! Today is Wednesday, December 23. Here is your synced 10-story English morning briefing.",
-  "zh_editors_note": "今日新闻折射出全球权力的重构：AI技术竞赛与地缘安全博弈已成深度绑定态势。美国对华的极致芯片围堵，与SpaceX及中国高能光源的科研突进，共同构成了“技术民族主义”的底层逻辑。当AI算力需求倒逼能源排放恶化，技术发展不再是真空中的竞赛，而是国家安全与生态伦理的负和博弈。决策层需警惕：在硬核科技迭代与安全防线收紧的夹缝中，全球协作空间正经历剧烈压缩，这对未来的国际秩序提出了更严峻的考验。",
+  "zh_editors_note": "今日新闻折射出全球权力的“内卷与外溢”：地缘冲突与贸易壁垒虽在加剧，但科技伦理的边界却因AI与算力损耗被重新审视。无论是吉利的全球扩张还是AI对流量结构的颠覆，都说明传统的增长逻辑正在向可持续性和精准合规转化。全球化已非单纯的扩张，而是如何在不确定性中建立防御性资产，这不仅考验政治智慧，更考验企业的敏捷治理能力。",
   "zh_news": {
     "world": [
       {
-        "title": "特朗普与以色列总理艾森科特首次会晤，伊朗议题居首",
-        "summary": "特朗普表示在与以色列总理艾森科特会谈后，目前没有对伊朗采取进一步军事行动的计划。",
+        "title": "特朗普与以色列新总理会晤：目前无意对伊朗采取新军事行动",
+        "summary": "美国总统特朗普在佛罗里达会见以色列总理艾森科特，双方讨论了伊朗议题，并表示目前无立即采取进一步军事行动的计划。",
         "source": "BBC World"
       },
       {
-        "title": "圣诞停火协议前夕，俄乌双方加强对桥梁的攻击",
-        "summary": "在预定的48小时停火协议开始前几小时，俄军在乌克兰的袭击造成至少10人死亡。",
+        "title": "俄乌冲突升级：圣诞停火前夕俄军空袭致乌克兰至少10人丧生",
+        "summary": "在预定的48小时停火协议生效前夕，俄乌双方加剧了对桥梁等基础设施的攻击，造成多名平民伤亡。",
         "source": "BBC World"
       },
       {
-        "title": "SpaceX实现历史性创举，成功捕获星舰火箭两级",
-        "summary": "星舰第16次飞行任务中，上级火箭的捕获标志着轨道火箭两级首次实现全部回收。",
-        "source": "BBC World"
-      },
-      {
-        "title": "风暴“黛安”席卷西班牙，沿海录得超20米巨浪",
-        "summary": "风暴黛安带来时速100英里的强风与巨浪，西班牙西部沿海地区此前处于红色预警状态。",
+        "title": "风暴“黛安”袭击西班牙：沿海地区录得超20米巨浪",
+        "summary": "风暴“黛安”带来时速超160公里的狂风，西班牙西部沿海发布红色预警，多地受极端天气影响。",
         "source": "The Guardian"
       },
       {
-        "title": "马拉多纳医疗团队六名成员被裁定罪名成立",
-        "summary": "法院裁定马拉多纳去世前的医疗团队成员存在杀人罪与过失杀人罪，因医疗护理疏忽导致其死亡。",
+        "title": "英美资源集团因矿场污水泄漏在智利面临刑事指控",
+        "summary": "智利检方对英美资源集团两名高管提起刑事指控，该矿场污水泄漏事件严重威胁了首都圣地亚哥的饮用水源。",
         "source": "The Guardian"
       },
       {
-        "title": "朝鲜指责日本军事扩张行为“鲁莽”，加剧地区紧张",
-        "summary": "朝鲜发表声明批评日本的国防预算增长与国家安全改革，警告此举可能使日本成为攻击目标。",
-        "source": "The Guardian"
-      },
-      {
-        "title": "巴基斯坦对阿富汗发动空袭，造成19名武装人员死亡",
-        "summary": "巴基斯坦军方声称打击了位于阿富汗帕克蒂卡省的两个目标，行动造成多名武装组织成员死亡。",
-        "source": "Al Jazeera"
-      },
-      {
-        "title": "好莱坞传奇导演克林特·伊斯特伍德去世，享年96岁",
-        "summary": "这位曾执导《不可饶恕》等经典作品的奥斯卡获奖导演，在加州家中自然死亡。",
-        "source": "Al Jazeera"
-      },
-      {
-        "title": "金正恩呼吁2027年进一步扩大朝鲜核力量",
-        "summary": "在年终党会上，金正恩要求扩大核武力量，以应对针对日韩导弹防御系统的测试需求。",
+        "title": "朝鲜领导人金正恩呼吁在2027年进一步扩张核武力量",
+        "summary": "在年末党会上，金正恩回顾了本年度频繁的导弹试射，要求持续提升核威慑能力以对抗美日韩联盟。",
         "source": "NPR World"
       },
       {
-        "title": "特朗普称台湾芯片“中国制造”，引发美国政策质疑",
-        "summary": "特朗普的言论引发外界关注，台湾外事部门强调“台湾制造就是台湾制造”，拒绝接受该定性。",
-        "source": "NPR World"
+        "title": "印度与孟加拉国关系紧张：前总理哈西娜暗示即将回国",
+        "summary": "在针对反政府抗议采取严厉镇压后流亡的前总理哈西娜承诺数日内回国，引发两国边境局势担忧。",
+        "source": "BBC World"
+      },
+      {
+        "title": "黎巴嫩贝鲁特局势恶化：市中心圣诞树遭抗议者焚毁",
+        "summary": "在持续的反政府抗议浪潮中，位于贝鲁特烈士广场的圣诞树被点燃，当地交通处于瘫痪状态。",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "德国逮捕两名拉脱维亚人，涉嫌策划针对乌克兰军工部件企业纵火",
+        "summary": "德国警方在一家生产乌克兰军事零部件的工厂附近发现汽油弹材料，逮捕两名嫌疑人。",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "SpaceX发射活动引发争议，墨西哥渔民指责导致渔获减少",
+        "summary": "墨西哥边境渔民投诉称，德州一侧频繁的SpaceX火箭发射活动噪音过大，严重干扰了当地渔业生存环境。",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "马拉多纳医疗团队六名成员被裁定为其死亡负刑事责任",
+        "summary": "阿根廷法院裁定马拉多纳生前医疗团队因过失导致球王离世，六名被告分别被判处刑事罪名成立。",
+        "source": "The Guardian"
       }
     ],
     "nz": [
       {
-        "title": "奥克兰市议员投票谴责市长布朗行为不当",
-        "summary": "因在近期活动中的不当表现，市议员投票通过对市长韦恩·布朗的谴责，并要求其自费接受辅导。",
+        "title": "奥克兰市议会投票通过谴责市长布朗：要求其自费参加辅导",
+        "summary": "因近期言行引发争议，奥克兰市议会投票正式谴责市长韦恩·布朗，并要求其接受行为管理辅导。",
         "source": "RNZ"
       },
       {
-        "title": "基督城发生枪击事件，男子头部中弹伤情危重",
-        "summary": "基督城发生一起疑似枪击事件，受害者头部受创，警方正针对涉案人员展开搜捕与调查。",
-        "source": "Google News NZ"
-      },
-      {
-        "title": "罗托鲁瓦发生严重车祸，一辆汽车冲入民宅致一人死亡",
-        "summary": "罗托鲁瓦发生车祸，一辆载有多名年轻人的车辆冲撞房屋，事故造成一人当场死亡。",
+        "title": "罗托鲁瓦发生严重车祸：车辆撞入民宅致一人当场死亡",
+        "summary": "一辆载有年轻人的汽车在罗托鲁瓦失控撞向民宅，造成车内一人不幸身亡，事故原因正在调查。",
         "source": "1News"
       },
       {
-        "title": "ACC遭遇网络安全事件，数字医疗服务受影响",
-        "summary": "ACC确认数字医疗服务平台BPAC Clinical Solutions遭网络攻击，正紧急评估影响范围。",
-        "source": "Stuff / NZ"
+        "title": "基督城枪击与袭击事件调查进展：两人面临严重身体伤害指控",
+        "summary": "针对基督城近期发生的涉及枪支及暴力袭击事件，警方再捕两名嫌疑人，被控蓄意伤害致重伤。",
+        "source": "RNZ"
       },
       {
-        "title": "惠灵顿区域河流发布毒藻红色预警，提醒夏季游泳安全",
-        "summary": "大惠灵顿地区在圣诞前夕对多处流行河流发布毒藻警报，建议公众避免下水以免健康受损。",
+        "title": "应对入侵物种危机：罗托鲁瓦湖区对船只实施严格新规",
+        "summary": "由于在周边水域发现入侵淡水蛤，当局对罗托鲁瓦湖及陶波湖的船只及压载舱实施了强制性严格管控。",
+        "source": "NZ Herald"
+      },
+      {
+        "title": "新西兰意外事故赔偿局（ACC）受数字医疗服务数据泄露影响",
+        "summary": "由于数字医疗平台BPAC遭受网络攻击，ACC相关数据受到波及，官方已介入评估潜在安全影响。",
         "source": "Stuff / NZ"
       }
     ],
     "china": [
       {
-        "title": "中国高能同步辐射光源通过验收，亮度超太阳万亿倍",
-        "summary": "中国高能同步辐射光源正式通过国家验收并面向全球开放，成为亚洲首个第四代同步辐射光源。",
-        "source": "新华网"
-      },
-      {
-        "title": "美国芯片出口法案引贸易格局重塑，北京扬言反制",
-        "summary": "针对美国《2026年出口管制现代化法案》，中国半导体协会提出反制建议，贸易摩擦进一步加剧。",
+        "title": "美众议院通过芯片出口管制法案，中国行业协会提出严正反制",
+        "summary": "美国通过新一轮限制对华芯片出口法案，中国半导体行业协会对此提出反制、精准制裁及关税重审诉求。",
         "source": "Google News China"
       },
       {
-        "title": "港岛宗教领袖警告：过分强调国家安全影响心理健康",
-        "summary": "香港天主教与圣公会领袖表达担忧，指出社会对国家安全的过度强调正影响市民的心理福祉。",
-        "source": "SCMP"
+        "title": "年末强寒潮席卷全国：乌鲁木齐气温骤降至零下18度",
+        "summary": "新一股强寒潮预警发布，中东部地区气温普遍下降，中国气象局已启动重大气象灾害四级应急响应。",
+        "source": "Google News China"
       },
       {
-        "title": "北京鼓励民营企业牵头，布局国家重大科技突破项目",
-        "summary": "国家发改委发布计划，允许民营资本在半导体等前沿战略领域发挥更大作用，扩大市场准入。",
-        "source": "SCMP"
+        "title": "中国国家高能同步辐射光源通过验收，科研基础设施升级",
+        "summary": "作为大科学装置，高能同步辐射光源项目正式通过国家验收，将进一步提升基础研究及前沿技术研发能力。",
+        "source": "Google News China"
       },
       {
-        "title": "美国通过史上最严AI芯片管制法案，限制中国获取先进技术",
-        "summary": "美方进一步限制中国获取先进AI芯片及制造设备，并要求盟友收紧限制，引发中美科技博弈升级。",
-        "source": "BBC中文"
+        "title": "维森特·索托获国会批准，出任菲律宾副总统",
+        "summary": "菲律宾国会正式通过任命，提名现年78岁的老将维森特·索托接任副总统职务。",
+        "source": "Google News China"
+      },
+      {
+        "title": "吉利汽车加速全球化战略：首批千台电动SUV运抵加拿大",
+        "summary": "在中加贸易协议框架下，吉利汽车通过首批千辆智能电动车出口，积极开拓北美汽车市场。",
+        "source": "SCMP"
       }
     ],
     "ai": [
       {
-        "title": "微软CEO纳德拉抨击AI实验室：制造安全危机并从中牟利",
-        "summary": "纳德拉在个人博客撰文，谴责部分AI实验室在研发过程中制造安全危机，并从中获取高额利润。",
-        "source": "TechCrunch AI"
+        "title": "AI数据中心繁荣引发环境隐忧：甲烷排放激增受关注",
+        "summary": "科技巨头为保障AI算力使用的高效能燃气发动机导致甲烷排放量大幅攀升，引发环保组织强烈质疑。",
+        "source": "MIT Tech Review"
       },
       {
-        "title": "DeepMind研究员因担忧AI发展速度过快辞职",
-        "summary": "Google DeepMind可解释性研究员辞职，呼吁政府介入干预，以减缓 frontier AI 的发展进程。",
-        "source": "TechCrunch AI"
-      },
-      {
-        "title": "美国FTC就儿童隐私与安全问题起诉Roblox",
-        "summary": "FTC联手多州起诉Roblox及其CEO，指控其欺骗家长并未能有效保护儿童及青少年的个人信息。",
+        "title": "数学界要求OpenAI与Anthropic：别空谈成果，请“展示证明过程”",
+        "summary": "科研人员批评AI实验室仅宣称解决数学难题却隐瞒核心验证过程，违反科学严谨性规则。",
         "source": "The Verge"
       },
       {
-        "title": "第三方评估揭示Anthropic的代理控制与监控系统存在风险",
-        "summary": "独立研究机构发布针对Anthropic代理控制系统的评估报告，引发行业内关于AI自主权的高度关注。",
-        "source": "Hacker News"
+        "title": "OpenAI响应企业需求：放宽网络安全模型限制",
+        "summary": "针对企业投诉网络防御功能受限，OpenAI发布新一代网络安全专用模型，旨在提升系统补丁响应速度。",
+        "source": "TechCrunch AI"
       },
       {
-        "title": "数据中心热潮导致甲烷排放激增，AI环保成本引关注",
-        "summary": "随着AI计算需求增长，大型数据中心采用的气体发动机导致温室气体甲烷排放量大幅飙升。",
-        "source": "MIT Tech Review"
+        "title": "FTC正式起诉Roblox：涉嫌误导家长及忽视儿童个人隐私保护",
+        "summary": "美国联邦贸易委员会联手两州政府，对Roblox及其CEO提起诉讼，指控其欺骗性贸易行为。",
+        "source": "The Verge"
+      },
+      {
+        "title": "Google承认AI搜索显著减少了网站的外部流量流入",
+        "summary": "谷歌内部文件承认，其AI搜索预览功能正在显著降低内容创作者和出版商网站的访问量。",
+        "source": "The Verge"
       }
     ]
   },
   "en_edition": {
-    "en_editors_note": "Today’s headlines underscore a deepening nexus between AI hegemony and geopolitical security. US semiconductor containment against China, juxtaposed with breakthroughs in space and photonics, highlights a shift toward technological nationalism. As AI’s massive power requirements exacerbate environmental risks, the narrative transcends mere innovation, becoming a volatile friction point between national security and global sustainability. With international collaborative channels narrowing, the world faces a critical inflection point where technological ambition threatens to irrevocably fracture existing global order.",
+    "en_editors_note": "Today's headlines highlight a convergence of geopolitical friction and a critical reassessment of technological growth. While traditional power plays continue to shape international relations, the escalating environmental and structural impact of AI development indicates that long-term sustainability is becoming the new competitive frontier. Global expansion strategies are shifting from raw growth to defensive agility, forcing both governments and corporations to balance urgent national interests with the demands of an increasingly resource-constrained and ethically scrutinized digital landscape.",
     "top_10_news": [
       {
         "rank": "01",
-        "category": "Tech & AI",
-        "headline": "SpaceX Achieves Historic Milestone by Capturing Both Stages of Starship Rocket",
-        "summary": "In its sixteenth flight mission, SpaceX reached a pivotal milestone as the Starship rocket’s upper stage was successfully captured. This achievement marks the first time both stages of an orbital rocket have been recovered, setting a new paradigm for cost-effective and rapid space transportation.",
-        "source": "BBC World"
+        "category": "Asia-Pacific",
+        "headline": "US Passes New Chip Export Restrictions Sparking Strong Retaliation from Chinese Industry",
+        "summary": "The US House of Representatives has passed a new round of strict export controls on semiconductor chips to China. In a swift response, the China Semiconductor Industry Association has formally requested retaliatory measures, targeted sanctions, and a comprehensive review of existing trade tariffs.",
+        "source": "Google News China"
       },
       {
         "rank": "02",
-        "category": "Asia-Pacific",
-        "headline": "US Enacts Strictest AI Chip Export Controls to Restrict Chinese Technological Access",
-        "summary": "The United States has implemented its most stringent AI chip control legislation to date, limiting China’s access to critical technology and high-end hardware. By urging allies to tighten similar restrictions, the move escalates the ongoing technological rivalry between the two global powers.",
-        "source": "BBC中文"
+        "category": "Tech & AI",
+        "headline": "Google Internal Documents Confirm AI Search Features Reduce Traffic to External Publisher Websites",
+        "summary": "Internal Google documents have surfaced acknowledging that the company’s AI-powered search preview features are causing a significant decline in traffic to third-party websites. This admission confirms long-standing concerns from content creators and digital publishers regarding the impact of AI on web ecosystems.",
+        "source": "The Verge"
       },
       {
         "rank": "03",
         "category": "World",
-        "headline": "Trump Meets Israeli PM Eisenkot with Iran Security Concerns Dominating Initial Discussions",
-        "summary": "In his first official meeting with Israeli Prime Minister Eisenkot, President Trump confirmed that there are currently no plans for further military action against Iran. The discussions emphasized diplomatic containment, though regional tensions remain a central focus for both national administrations moving forward.",
+        "headline": "Trump Meets Israeli Prime Minister Amidst Ongoing Tensions with Iran in Florida",
+        "summary": "US President Trump held discussions with Israeli Prime Minister Eisenkot in Florida regarding the escalating Iranian situation. Both leaders confirmed that there are currently no immediate plans to authorize further military actions, focusing instead on diplomatic strategies to maintain regional stability during the talks.",
         "source": "BBC World"
       },
       {
         "rank": "04",
-        "category": "Tech & AI",
-        "headline": "Surging AI Computing Demands Linked to Dramatic Spikes in Data Center Methane Emissions",
-        "summary": "As the global demand for AI computation accelerates, new research reveals a sharp rise in methane emissions from large-scale data centers. The reliance on heavy-duty gas engines for power raises significant concerns regarding the environmental cost of maintaining modern artificial intelligence infrastructure.",
-        "source": "MIT Tech Review"
+        "category": "World",
+        "headline": "North Korean Leader Kim Jong Un Calls for Further Expansion of Nuclear Arsenal",
+        "summary": "During the year-end party meetings, North Korean leader Kim Jong Un reviewed the high volume of missile tests conducted this year. He officially called for a further expansion of nuclear capabilities to effectively counter the growing military alliance between the US, Japan, and South Korea.",
+        "source": "NPR World"
       },
       {
         "rank": "05",
-        "category": "Tech & AI",
-        "headline": "China’s Advanced High-Energy Synchrotron Light Source Opens to Global Scientific Community",
-        "summary": "China’s new high-energy synchrotron light source has officially passed national inspections, boasting brightness levels a trillion times that of the sun. As Asia’s first fourth-generation light source, the facility is now open to global researchers to support major breakthroughs in material science.",
-        "source": "新华网"
+        "category": "Asia-Pacific",
+        "headline": "Geely Automotive Accelerates Global Strategy with First Batch of Electric Vehicles Arriving in Canada",
+        "summary": "Under the new China-Canada trade framework, Geely Automotive has successfully delivered its first batch of one thousand smart electric SUVs to Canada. This move marks a strategic expansion for the Chinese manufacturer as it aggressively targets the competitive North American electric vehicle market.",
+        "source": "SCMP"
       },
       {
         "rank": "06",
         "category": "Tech & AI",
-        "headline": "Microsoft CEO Nadella Criticizes AI Labs for Profiting from Manufactured Safety Crises",
-        "summary": "Microsoft CEO Satya Nadella has publicly condemned select AI laboratories, accusing them of prioritizing profit while fostering artificial security crises during development. His remarks underscore a growing internal industry divide regarding safety protocols and the long-term ethical responsibilities of leading AI research organizations.",
-        "source": "TechCrunch AI"
+        "headline": "Surge in AI Data Centers Sparks Environmental Concerns Over Rising Methane Emission Levels",
+        "summary": "Environmental organizations have raised alarms as tech giants increase their use of high-efficiency gas engines to power massive AI data centers. The reliance on these systems has led to a sharp spike in methane emissions, triggering calls for greater transparency and sustainable energy transition.",
+        "source": "MIT Tech Review"
       },
       {
         "rank": "07",
-        "category": "Asia-Pacific",
-        "headline": "North Korea Labels Japan’s Recent Military Expansion Reckless and a Regional Threat",
-        "summary": "North Korea issued a sharp critique of Japan’s recent defense budget increases and national security reforms. Pyongyang warned that Tokyo’s military expansion is reckless and risks rendering the nation a direct target, further heightening security instability across the East Asian geopolitical landscape.",
-        "source": "The Guardian"
+        "category": "World",
+        "headline": "Escalating Russia-Ukraine Conflict Results in Ten Civilian Deaths Before Planned Christmas Ceasefire",
+        "summary": "Just hours before a scheduled forty-eight-hour ceasefire was set to take effect, intense Russian airstrikes hit critical infrastructure in Ukraine. The heavy bombardment resulted in at least ten civilian deaths, casting significant doubt on the viability of the short-term peace agreement between the two nations.",
+        "source": "BBC World"
       },
       {
         "rank": "08",
         "category": "Tech & AI",
-        "headline": "US Federal Trade Commission Files Lawsuit Against Roblox Over Child Privacy Concerns",
-        "summary": "The US Federal Trade Commission, alongside several states, has sued Roblox and its CEO. The litigation alleges the platform engaged in deceptive practices, failing to implement adequate protective measures for the personal information of millions of children and teenagers using the digital service.",
+        "headline": "Federal Trade Commission Files Lawsuit Against Roblox Over Misleading Privacy and Safety Claims",
+        "summary": "The US Federal Trade Commission, in coordination with two state governments, has filed a lawsuit against Roblox and its CEO. The legal action alleges that the company engaged in deceptive trade practices while consistently failing to protect children's personal privacy and online safety.",
         "source": "The Verge"
       },
       {
         "rank": "09",
         "category": "World",
-        "headline": "Russia and Ukraine Intensify Bridge Strikes Ahead of Imminent Christmas Ceasefire Agreement",
-        "summary": "In the hours preceding a scheduled 48-hour ceasefire, both Russian and Ukrainian forces have intensified attacks on infrastructure, specifically bridges. Recent Russian strikes in Ukraine have resulted in at least 10 fatalities, casting doubt on the stability of the holiday truce period.",
-        "source": "BBC World"
+        "headline": "Anglo American Executives Face Criminal Charges Over Massive Sewage Leak at Chilean Mine",
+        "summary": "Chilean prosecutors have filed criminal charges against two high-ranking executives from Anglo American following a severe sewage leak at a local mine. The incident has caused widespread public outcry due to the significant threat posed to the drinking water supply of the capital, Santiago.",
+        "source": "The Guardian"
       },
       {
         "rank": "10",
-        "category": "World",
-        "headline": "Six Members of Diego Maradona’s Medical Team Convicted of Homicide and Negligence",
-        "summary": "A court has found six members of the late football icon Diego Maradona’s medical team guilty of homicide and negligence. The ruling concludes that fatal flaws in his post-operative care directly contributed to his death, holding the professionals accountable for their critical medical failures.",
-        "source": "The Guardian"
+        "category": "Tech & AI",
+        "headline": "OpenAI Responds to Enterprise Pressure by Loosening Restrictions on Cybersecurity Model Features",
+        "summary": "OpenAI has officially released a new, specialized cybersecurity model to address feedback from enterprise clients. The update is designed to relax previous limitations on network defense features, aiming to help companies significantly improve their response times when applying critical security patches to their digital infrastructure.",
+        "source": "TechCrunch AI"
       }
     ]
   }
