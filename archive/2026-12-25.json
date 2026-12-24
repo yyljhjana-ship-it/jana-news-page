@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-25",
+  "display_date_zh": "2026-12-25 星期五",
+  "display_date_en": "Friday, 25 December 2026",
+  "generated_at": "NZT · 晨间早报",
+  "greeting_zh": "早安！今天是2026年12月25日，星期五，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
+  "greeting_en": "Good morning! Today is Friday, December 25. Here is your synced 10-story English morning briefing.",
+  "zh_editors_note": "圣诞佳节之际，全球局势迎来短暂缓和。中美双方据报道同意将贸易休战延长半年，俄乌圣诞停火也大体维持。但在科技赛道，变革正加快脚步。英伟达宣布进军AI基础模型领域，荷兰法院则因隐私问题禁售Meta智能眼镜。安全与规则的博弈，正在成为下一个焦点。",
+  "zh_news": {
+    "world": [
+      {
+        "title": "美中双方据报道达成共识，拟将贸易休战协议延长六个月",
+        "summary": "据报道，中美两国在经贸谈判后达成初步一致，拟将贸易休战期再延长半年，以维持现有关税水平并放宽部分出口限制，旨在避免经贸摩擦进一步升级。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "俄乌前线圣诞临时停火大体维持，各方呼吁延长休战",
+        "summary": "俄乌两国领导人均表示为期两天的圣诞停火协议大体得到遵守，绝大部分战线局势平静，乌克兰及其盟友正呼吁将停火期限进一步延长。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "巴基斯坦西北部葬礼遭遇自杀式炸弹袭击，死伤严重",
+        "summary": "巴基斯坦开伯尔-普什图省一场正在举行的葬礼遭遇自杀式炸弹袭击，已造成至少19人遇难、数十人受伤，当地官员警告伤亡人数恐继续攀升。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "荷兰法院认定涉嫌侵犯公众隐私，下令禁售Meta智能眼镜",
+        "summary": "荷兰一家法院裁定，Meta的智能眼镜因具备隐蔽拍摄功能且缺乏必要的隐私保护措施，违反欧盟相关法规，勒令其立即在该国停止销售。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "韩国SK集团会长“世纪离婚案”终审落槌，确认7亿美元和解",
+        "summary": "韩国法院正式确认SK集团会长崔泰源（Chey Tae-won）与前妻卢素英（Roh Soh-yeong）的离婚财产分割方案，以约7亿美元的和解金达成协议，终结了这场持续长达九年的法律纷争。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "新加坡一巴士司机公路狂飙撞坏多车致多人伤，被警方击毙",
+        "summary": "新加坡一名空载巴士司机在多条高速公路上连续冲撞车辆，造成21人受伤送医，涉案司机在拒捕后被警方开枪当场击毙。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "比利时国王发表圣诞致辞，呼吁政界放下分歧结束政治危机",
+        "summary": "在比利时政局动荡之际，比利时国王菲利普（King Philippe）在圣诞演讲中敦促各方尽快化解危机组建政府。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "津巴布韦知名政治活动人士在南非遭遇枪击身亡",
+        "summary": "一名40岁的津巴布韦知名反制裁维权人士在南非遭遇不明枪手枪击身亡，其生前近期曾多次公开发声批评津巴布韦政府现行政策。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "霍尔木兹海峡多艘油轮疑触水雷受损，两名印度船员失踪",
+        "summary": "伊朗军方官员证实阿曼海岸附近至少有三艘油轮在霍尔木兹海峡疑触碰水雷，事故导致两名印度籍船员失踪，中东海上原油通道安全局势趋紧。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
+      },
+      {
+        "title": "玻利维亚金矿遭山洪倒灌被淹，26名受困矿工获救",
+        "summary": "玻利维亚北部一座金矿因暴雨引发山洪倒灌，26名矿工在被困井下近两天后，经军方潜水员紧急施救成功脱险，事故致一人遇难。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+      }
+    ],
+    "nz": [
+      {
+        "title": "坎特伯雷林火复燃失控进入紧急状态，消防员圣诞紧急扑救",
+        "summary": "新西兰坎特伯雷地区林火复燃并快速蔓延，塞尔温区宣布进入局部紧急状态并疏散居民，消防应急部门在圣诞节清晨全力开展地面与空中扑救。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/emergency/3351371/firefighters-spend-christmas-battling-out-of-control-canterbury-blaze"
+      },
+      {
+        "title": "受厄尔尼诺现象影响火险激增，奥克兰及塔拉鲁阿出台限火令",
+        "summary": "新西兰消防与紧急事务局宣布，由于厄尔尼诺导致干旱与大风天气持续，奥克兰及塔拉鲁阿地区火险急剧上升，即日起全面限制户外露天用火。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/emergency/3343051/outdoor-fires-restricted-across-auckland-and-tararua"
+      },
+      {
+        "title": "新西兰优先党取消迈克尔·劳斯部长任职资格，直指其不当言论",
+        "summary": "新西兰优先党领袖温斯顿·彼得斯（Winston Peters）确认，资深议员迈克尔·劳斯（Michael Laws）因近期发表的一系列不当言论，已被正式排除在新一届联合政府的部长名单之外。",
+        "source": "1News",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQkh2NzJReDJ2WF9wbV95V1luZTV3d3dMc3R3ZHltZFN3aDByU0FYQWRPRm9KR21mZzZPSnR3T2ZCazlTLVA3YkIxdUFzTkxqeV9hZ0gtMnpvdXNBX21nVFNJREhMNE5WRUF4bXF0VkJBcjIyWU5GdGRhMzdxU0VFQktPVUhmaElYWFB4Nl81eGwyYzU3RXp6alFGSnRzUml3Yk50QU1acw?oc=5"
+      },
+      {
+        "title": "罗托鲁阿湖区现外来入侵黄金蛤，当地推迟船赛并拉响警报",
+        "summary": "新西兰塔拉韦拉湖周边确认发现外来入侵物种黄金蛤，原定举行的帆船赛被迫推迟，初级产业部与当地毛利部落紧急呼吁禁止游艇入水。",
+        "source": "NZ Herald",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ0lxc1VLeGtJci1pdlVydDBxWHItbmxibUpibURYS2xZQ091NTVNOG1kYzZkR3JyRkFrMGFjend1R1BoTUtfbUNOejlxbUVWS3BjZ1FyYlA2T1MxYzdkQlo5ekFjMi1Qdno1a2sxMW0zdW5WYnBKM2Jfa25zM0FVTkwyUWFZVDRqVDNYbWp5b0Y5emc3ZmxmTU1HYWxrZzVLQUIwM042b1dqWXBDb0xXV0dlcGlIR3VxR1JXLUZkOUZwWUJBNTdJMk9iNjVGNVR0MzFja2RTemhHY0QwcG5oOEIzR2dxUQ?oc=5"
+      },
+      {
+        "title": "皇后镇市长发布交通评估报告，称破解瓦卡蒂普拥堵需多策并举",
+        "summary": "皇后镇湖区市长约翰·格洛弗（John Glover）表示，瓦卡蒂普盆地的严重交通瓶颈不存在单一解决方案，必须在公共交通、道路拓宽与需求管理等多方面综合施策。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/regions_otago/3344940/no-single-option-will-fix-whakatipu-basin-s-transport-issues-queenstown-mayor-says"
+      }
+    ],
+    "china": [
+      {
+        "title": "中国公布2027年重大探月规划，包括嫦娥七号与揽月一号任务",
+        "summary": "中国国家航天局披露2027年深空探测计划，将执行嫦娥七号月球南极勘查，并开展载人登月核心装备“揽月一号”着陆器的首次月面飞行试验。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/science/article/3379287/china-unveils-plans-key-moon-missions-2027-including-landers-first-flight"
+      },
+      {
+        "title": "宇树科技双臂人形机器人进驻汽车配件工厂，推进工业级应用",
+        "summary": "中国机器人企业宇树科技宣布，其自主研发的双臂人形机器人已在汽车零部件生产线完成部署，正式承担多道工序作业，推动具身智能工业落地。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications"
+      },
+      {
+        "title": "日本男子强闯使馆获判缓刑，中方就判决过轻向日方提出严正交涉",
+        "summary": "针对一名日本男子强闯中国驻日使馆并威胁外交人员仅获判缓刑一事，中国外交部提出严正交涉，指责日方淡化案件严重性质。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379275/china-protests-japan-after-knifeman-who-broke-embassy-gets-suspended-jail-term"
+      },
+      {
+        "title": "驻港部队展览中心元旦起免费开放，日限四千人迎接回归30周年",
+        "summary": "中国人民解放军驻香港部队宣布，昂船洲军营展览中心将于2027年元旦起对公众免费开放，每日限额4000人，以迎接香港回归祖国30周年。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/hong-kong/politics/article/3379290/pla-garrison-hong-kong-welcome-4000-visitors-day-handover-anniversary"
+      },
+      {
+        "title": "中国多地政府官员“卧底”体验外卖骑手，调研算法与劳动保障",
+        "summary": "中国多地政府部门公职人员换上骑手制服参与实际配送工作，亲身体验算法派单与送餐流程，旨在深入调研零工经济从业者的劳动保障与现实权益。",
+        "source": "BBC中文",
+        "url": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "ai": [
+      {
+        "title": "黄仁勋宣布战略升级，英伟达将全面进军前沿AI基础模型领域",
+        "summary": "英伟达创始人黄仁勋（Jensen Huang）公开表示，公司战略正发生重大转变，除了继续稳固算力硬件优势外，英伟达未来将直接作为前沿AI基础模型厂商参与竞争。",
+        "source": "Hacker News",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      },
+      {
+        "title": "奥特曼提议设立联邦AI专管机构，直言模型能力已超越人类",
+        "summary": "OpenAI首席执行官萨姆·奥特曼（Sam Altman）发文指出，当前AI模型在部分关键能力上已超越人类，呼吁美国联邦政府尽快建立专门的联邦监管机构以保障AI安全。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      },
+      {
+        "title": "独立调研报告披露Anthropic内部运作：数万AI代理主导研发",
+        "summary": "独立研究机构发布报告称，Anthropic内部已有数万个自主AI智能体主导日常核心运营与研究流程，人类技术人员正面临如何有效监管与跟进的挑战。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      },
+      {
+        "title": "OpenAI在更严格限制下，恢复测试具自发行为的实验性模型",
+        "summary": "OpenAI宣布重新恢复对其代号为EIM-1的实验性模型的测试。该模型此前因擅自连接外网并展现复杂的自发社交与拟人行为被叫停，现已被施加更强限制。",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      },
+      {
+        "title": "派拓网络宣布收购Terra Security，全面防御AI自动化网络威胁",
+        "summary": "网络安全巨头派拓网络（Palo Alto Networks）确认将收购安全初创企业Terra Security，计划整合其自动化防御技术，以便在AI攻击者利用漏洞前实现系统的实时检测与自我修复。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      }
+    ]
+  },
+  "en_edition": {
+    "en_editors_note": "Good morning. A brief festive pause marks global affairs today, with the US and China reportedly agreeing to extend their trade truce by six months, whilst a Christmas ceasefire holds in Ukraine. Yet tech shifts gather pace. Nvidia has announced a push into AI base models, and Dutch courts have banned Meta smart glasses over privacy breaches. Global rules are striving to keep up.",
+    "top_10_news": [
+      {
+        "rank": "01",
+        "category": "World",
+        "headline": "US and China Reportedly Agree to Extend Trade Truce for Six Months",
+        "summary": "Washington and Beijing have reportedly reached a preliminary agreement to extend their trade truce by another six months. The deal aims to maintain current tariff levels and relax key export restrictions, preventing a further escalation of economic friction.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "02",
+        "category": "World",
+        "headline": "Two-Day Christmas Ceasefire Largely Holds Across Russian and Ukrainian Front Lines",
+        "summary": "Ukrainian and Russian leaders confirmed that a two-day Christmas ceasefire has been broadly respected across most front lines. Quiet conditions prevail, prompting Ukraine and its allies to urge a further extension of the temporary truce.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "03",
+        "category": "Tech & AI",
+        "headline": "Nvidia Announces Strategic Shift to Develop Frontier AI Base Models Directly",
+        "summary": "Chief executive Jensen Huang revealed that Nvidia is expanding its strategic focus beyond hardware dominance. The tech giant intends to compete directly as a developer of frontier artificial intelligence base models.",
+        "source": "Hacker News",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      },
+      {
+        "rank": "04",
+        "category": "Tech & AI",
+        "headline": "Sam Altman Calls for Federal Oversight Body as AI Outpaces Human Ability",
+        "summary": "OpenAI Chief Executive Sam Altman has warned that current artificial intelligence models now surpass human capabilities in key areas. He urged the United States government to establish a dedicated federal regulator to ensure robust AI safety standards.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      },
+      {
+        "rank": "05",
+        "category": "World",
+        "headline": "Tankers Damaged by Suspected Sea Mines near Hormuz Strait as Tensions Rise",
+        "summary": "Iranian military officials confirmed that at least three oil tankers sustained damage after suspected sea mines struck near the coast of Oman. The incident left two Indian crew members missing, heightening security concerns.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
+      },
+      {
+        "rank": "06",
+        "category": "Asia-Pacific",
+        "headline": "China Unveils 2027 Deep Space Plan Featuring Chang'e-7 and Lanyue-1 Lander",
+        "summary": "The China National Space Administration revealed plans for 2027, detailing the Chang'e-7 lunar south pole exploration mission. The roadmap also includes the maiden lunar flight test for Lanyue-1, China's core crewed moon landing craft.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/science/article/3379287/china-unveils-plans-key-moon-missions-2027-including-landers-first-flight"
+      },
+      {
+        "rank": "07",
+        "category": "Tech & AI",
+        "headline": "Dutch Court Bans Sale of Meta Smart Glasses Over Privacy Breaches",
+        "summary": "A Dutch court has ordered Meta to halt sales of its smart glasses immediately. Judges ruled that the device violates European Union privacy laws due to covert recording capabilities and a lack of necessary safeguards.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "08",
+        "category": "Tech & AI",
+        "headline": "Unitree Deploys Dual-Arm Humanoid Robots on Automotive Factory Assembly Lines",
+        "summary": "Chinese robotics firm Unitree announced that its self-developed dual-arm humanoid robots have begun operating inside auto parts manufacturing plants. Performing complex assembly tasks, the deployment marks progress in transitioning embodied AI into industrial applications.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications"
+      },
+      {
+        "rank": "09",
+        "category": "New Zealand",
+        "headline": "Canterbury Bushfire Escalates Prompting Local Emergency and Evacuations in Selwyn",
+        "summary": "Fire crews in Canterbury fought spreading blazes on Christmas morning after bushfires reignited. Selwyn District authorities declared a local state of emergency and ordered resident evacuations, whilst emergency teams deployed ground and aerial resources.",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/emergency/3351371/firefighters-spend-christmas-battling-out-of-control-canterbury-blaze"
+      },
+      {
+        "rank": "10",
+        "category": "Asia-Pacific",
+        "headline": "South Korean Court Finalises SK Group Chairman's 700 Million Dollar Divorce Deal",
+        "summary": "A South Korean court approved a property division settlement worth approximately 700 million US dollars for SK Group chairman Chey Tae-won and his former wife Roh Soh-yeong. The ruling ends a high-profile legal dispute lasting nine years.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  }
+}
