@@ -4,250 +4,250 @@
   "display_date_en": "Saturday, 26 December 2026",
   "generated_at": "NZT · 晨间早报",
   "greeting_zh": "早安！今天是2026年12月26日，星期六，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
-  "greeting_en": "Good morning! Today is Saturday, December 26. Here is your synced 10-story English morning briefing.",
-  "zh_editors_note": "早安。地缘博弈正从芯片硬件转向数据层，美资训练数据商撤离中国，合规战线持续拉长。AI安全防线也面临实战考验：韩国数十万旅客信息疑遭AI攻击泄露，多家主流实验室则收紧了密码分析限制。技术扩散与防护壁垒的较量，正在岁末加速演变。",
+  "greeting_en": "Good morning! Today is Saturday, 26 December. Here is your synced 10-story English morning briefing.",
+  "zh_editors_note": "大家早上好。今天的焦点在于科技与安全。美中人工智能博弈延伸至数据领域，多家美资服务商退出中国；伊朗警告若战事重开将打击美方在海湾的AI设施。同时，加拿大与新西兰相继遭遇网络安全威胁与断网预警。面对技术快速迭代，全球安全防线正迎来严峻考验。",
   "zh_news": {
     "world": [
       {
-        "title": "冬季风暴袭击美国导致逾20万人断电及大量航班延误",
-        "summary": "美国东北部遭遇强风暴重创，圣诞节当天超20万人断电，全美已有超1800架次航班延误、360余架次取消。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "教皇方济各（Pope Francis）发表圣诞文告为战乱地区儿童祈祷",
-        "summary": "教皇方济各在传统圣诞祝福中为乌克兰、加沙及苏丹饱受冲突与严寒之苦的儿童祈祷，并呼吁唤醒国际社会良知。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "加拿大发布网络攻击预警引发公众提现需求",
-        "summary": "加拿大官方建议民众备好现金以防网络攻击瘫痪线上银行后，多地出现提现需求激增现象。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "刚果民主共和国首都暴雨引发洪灾致至少115人死亡",
-        "summary": "刚果（金）首都金沙萨本周遭遇严重洪涝与山体滑坡，造成至少115人丧生。",
+        "title": "刚果民主共和国首都暴雨成灾，引发洪水导致至少115人遇难",
+        "summary": "刚果（金）首都金沙萨本周遭遇致命暴雨袭击，引发严重洪灾及建筑物坍塌与触电事故，官方确认已造成至少115人不幸丧生。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "国际空间站因氨管接头故障中止平安夜紧急太空行走",
-        "summary": "两名宇航员出舱抢修冷却泵，但因无法拆除四根氨管管线中的一根关键接头，被迫提前结束任务。",
+        "title": "联合国任命凯瑟琳·波拉德（Catherine Pollard）为临时副秘书长",
+        "summary": "联合国宣布由凯瑟琳·波拉德（Catherine Pollard）担任临时管理事务副秘书长，负责处理过渡期事务，并非担任秘书长一职。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily"
+      },
+      {
+        "title": "俄乌圣诞临时停火协议期满，俄军随即对基辅发动导弹袭击",
+        "summary": "为期短暂的圣诞停火结束后，乌克兰首都基辅随即遭遇新一轮导弹袭击并传出爆炸声，基辅市长敦促全体市民立即前往掩体避难。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "强冬季风暴在圣诞节席卷全美，数千航班延误且大面积断电",
+        "summary": "恶劣暴风雪天气致使美国东北部遭遇重创，圣诞节当天已造成逾2700架次航班延误、400余架次取消，并导致数千用电客户断电。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "巴基斯坦突击关停半岛电视台分社，引发国际新闻界强烈谴责",
+        "summary": "巴基斯坦安全部门对半岛电视台位于伊斯兰堡的分社采取关停行动，半岛电视台随后发表声明对此举表达强烈谴责。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+      },
+      {
+        "title": "阿富汗塔利班下令撤换女性接种员，仅允许男性提供脊灰疫苗",
+        "summary": "阿富汗塔利班发布最新政令，禁止女性继续参与脊髓灰质炎疫苗入户接种工作，引发人道主义组织对儿童健康免疫体系的严重担忧。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban"
+      },
+      {
+        "title": "国际空间站圣诞夜太空行走受阻，冷却泵氨管连接器卡滞",
+        "summary": "两名宇航员在平安夜执行紧急出舱行走任务时，因故障冷却泵上的四根氨管之一无法顺利断开，导致维修作业被迫中断。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "肯尼亚政府要求埃塞俄比亚难民腾退学校营地",
-        "summary": "因当地政府拟重启因冲突关闭的学校，数千名逃往肯尼亚北部的埃塞俄比亚难民被要求离开校园临时避难所。",
-        "source": "The Guardian",
-        "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
+        "title": "加拿大政府发布网络攻击断网预警，部分地区出现取现需求",
+        "summary": "在官方提示居民常备部分纸币以防范网络攻击导致线上银行瘫痪后，加拿大居民现金需求有所增加，部分网点出现取现排队现象。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "巴拿马警方就两名美国女性遭枪杀案逮捕六人",
-        "summary": "针对两名美国女性在巴拿马一处农场中弹身亡案件，当地警方已逮捕六名涉案嫌疑人，案件正在调查中。",
-        "source": "The Guardian",
-        "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama"
-      },
-      {
-        "title": "韩国发生疑似AI网络攻击致86万入境旅客信息泄露",
-        "summary": "韩国有关部门正就一起重大数据泄露事件展开调查，疑似涉及AI黑客攻击，导致约86万名入境旅客的姓名与护照信息泄露。",
+        "title": "极端热浪在圣诞节席卷巴西，里约热内卢拉响最高级别警报",
+        "summary": "巴西多地在圣诞当天遭遇罕见高温酷暑，里约热内卢发布最高级别高温警报，人口第一大城圣保罗也创下近三年最高气温纪录。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss"
+        "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss"
       },
       {
-        "title": "苏丹军方指责快速支援部队从埃塞俄比亚境内发动袭击",
-        "summary": "苏丹政府军发布声明指控，苏丹快速支援部队武装人员穿越埃塞俄比亚边界，向苏丹东部加达里夫地区发动越境袭击。",
+        "title": "伊朗警告若美军重开战火，将重点打击海湾美方AI基础设施",
+        "summary": "伊朗政府发言人公开警告称，若针对伊朗的战事重新爆发，伊朗将把美国在海湾地区部署的AI算力及基础设施列为合法打击目标。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
-      },
-      {
-        "title": "联合国任命凯瑟琳·波拉德（Catherine Pollard）为代理副秘书长",
-        "summary": "联合国任命凯瑟琳·波拉德（Catherine Pollard）担任管理事务副秘书长，负责相关行政职能，并非担任联合国秘书长。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily"
+        "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
       }
     ],
     "nz": [
       {
-        "title": "坎特伯雷山火失控，基督城与塞尔温进入紧急状态",
-        "summary": "坎特伯雷西梅尔顿林火持续处于失控状态，基督城与塞尔温区联合宣布进入紧急状态，消防部门正全力防护建筑。",
-        "source": "RNZ",
-        "url": "https://www.rnz.co.nz/news/emergency/3351371/christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled"
+        "title": "新西兰多家大型超市系统遭黑客攻击，在线订单受到波及",
+        "summary": "针对零售巨头 Foodstuffs 系统的网络攻击企图，导致旗下 New World 和 PAK'nSAVE 超市的部分在线杂货订单受阻，目前系统正紧急处置。",
+        "source": "Stuff / NZ",
+        "url": "https://www.stuff.co.nz/nz-news/361074186/live-metlifecare-confirm-data-breach-latest-round-cyberattacks"
       },
       {
-        "title": "加拿大航空客机在温哥华机场停机坪擦碰纽航飞机",
-        "summary": "加拿大航空一架客机在温哥华国际机场停机坪与新西兰航空客机发生碰撞摩擦，事故未造成人员受伤。",
-        "source": "RNZ",
-        "url": "https://www.rnz.co.nz/news/business/3357611/air-canada-jet-hits-air-new-zealand-plane-on-tarmac-at-vancouver-international-airport"
-      },
-      {
-        "title": "强厄尔尼诺推移气旋路径，新西兰1月初或迎气旋威胁",
-        "summary": "受强厄尔尼诺现象影响，南太平洋热带气旋路径偏东，气象专家警告新西兰本土可能在1月初遭遇气旋威胁。",
+        "title": "强厄尔尼诺改变热带气旋路径，新西兰面临一月初风暴考验",
+        "summary": "气象专家指出强厄尔尼诺正将南太平洋气旋路径向东推移，虽已重创库克群岛，但新西兰仍可能在明年1月初迎来本季首个气旋袭击。",
         "source": "Stuff / NZ",
         "url": "https://www.stuff.co.nz/nz-news/361073363/el-nino-pushing-cyclones-east-does-make-new-zealand-safer"
       },
       {
-        "title": "奥克兰德文波特居民抵制八层高楼快速审批",
-        "summary": "奥克兰德文波特居民发起抗议，反对开发商利用快速审批机制修建八层公寓楼，担忧其破坏历史风貌。",
+        "title": "医疗界呼吁免除年轻人牙科诊疗费，破解因费用昂贵看牙难",
+        "summary": "最新调查显示由于高昂就医费用，大批新西兰人拖延或回避牙科治疗，公共卫生专家与专业人士呼吁政府尽快为年轻人提供免费牙科。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/health/3361813/call-to-give-free-dental-care-to-young-kiwis"
+      },
+      {
+        "title": "奥克兰德文波特居民集体抗议八层高楼，拒绝适用快速审批",
+        "summary": "奥克兰历史海滨街区德文波特居民发起抗议，反对当地建设八层高层住宅项目，指责开发商借快速审批通道规避社区审查破坏历史风貌。",
         "source": "Stuff / NZ",
         "url": "https://www.stuff.co.nz/home-property/361064878/no-fast-track-historic-seaside-suburb-fighting-protect-its-views"
       },
       {
-        "title": "奥克兰东区马拉埃泰海滩发生溺水事故",
-        "summary": "圣诞节期间奥克兰东区马拉埃泰海滩发生涉水悲剧，一名落水者送医后不幸身亡。",
-        "source": "RNZ",
-        "url": "https://www.rnz.co.nz/news/regional/3357899/person-pulled-from-water-at-maraetai-beach-dies"
+        "title": "节礼日全国天气大部转晴，南岛多地周末气温预计飙至三十度",
+        "summary": "伴随节礼日各地多云转晴及风力减弱，南岛部分区域气温将在周日重返30摄氏度，为民众假期出行与户外活动带来适宜条件。",
+        "source": "Stuff / NZ",
+        "url": "https://www.stuff.co.nz/nz-news/361074822/cloudy-boxing-day-gives-way-sunshine-temperatures-set-climb-again"
       }
     ],
     "china": [
       {
-        "title": "中美AI博弈蔓延至数据领域，美资训练数据供应商撤离",
-        "summary": "在政治与合规压力下，多家美国AI训练数据供应商正撤出中国市场，中美科技竞争已从先进芯片延伸至数据与专业标注领域。",
+        "title": "中美AI博弈延伸至数据要素，美资训练数据供应商陆续退场",
+        "summary": "随着华盛顿加大监管压力，美中AI竞争正从芯片扩展至算法训练所需的数据专家与要素领域，多家美资AI数据供应商正加速撤出中国。",
         "source": "SCMP",
         "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market"
       },
       {
-        "title": "中国税务监管部门加码追查富豪离岸信托合规纳税",
-        "summary": "中国税务与金融监管部门近期强化对境内高净值人士离岸信托资产的清查力度，严密防范资产外流与跨境偷逃税行为。",
+        "title": "中国税务部门加强富豪离岸信托监管，防范跨境资产逃避税",
+        "summary": "中国税务机关正加大对高净值人群海外离岸信托资产及相关收益的核查追查力度，持续收紧富豪跨境财富转移与避税的合规通道。",
         "source": "BBC中文",
         "url": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "上海修订出租车新规，严查无证网约车",
-        "summary": "上海公布修订后的出租汽车管理法规，严查平台违规派单并清退无牌网约车，引发各方热议。",
+        "title": "上海施行出租车与网约车新规，严惩无资质运营与违规派单",
+        "summary": "上海市发布新修订的出租车行业管理规定，重点清退无营运资质的网约车并重罚平台违规派单行为，引发公众对合规化与司机的热烈讨论。",
         "source": "BBC中文",
         "url": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "中共中央政治局召开民主生活会",
-        "summary": "中共中央政治局于岁末召开民主生活会，分析党风廉政建设与当前形势，国家主席习近平主持会议并发表讲话。",
-        "source": "Google News China",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbzhkbFpEcE8ycU01M3hKbGVmVVBMYkMtbnNhaDBQdTFzNU55dW9weE5SeGsxRkt6b0FwY0VnUDVGNWNUV09Ed1RwRER5SkZLekZCd0tiS0RnM3lEVU1HNDJibjd3NldSLS1UX3JET0NEcC1NeV9tRndON3JjZi1OZFpTNA?oc=5"
+        "title": "香港餐饮业圣诞双节预计入账逾六亿，寒潮难挡节日消费热",
+        "summary": "香港餐饮联业协会预测，平安夜与圣诞节两天全港餐饮业营收可达6.7亿港元，尽管遭遇降温寒潮，大批市民仍涌入商圈热点消费庆祝。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/hong-kong/society/article/3379364/hong-kongs-catering-sector-set-earn-hk670m-over-christmas-eve-christmas-day"
       },
       {
-        "title": "京津冀首条跨省域轨交22号线等重要交通基建通车",
-        "summary": "连接北京与河北三河的跨省轨交22号线、青岛地铁2号线二期及济滨高铁等多项骨干交通工程于12月26日开通试运营。",
-        "source": "Google News China",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93UjFYWElQTklWeFFQUnU0Q0hweVg1QmZYdjFyTkNNcWJLdjE0R01HX05INFRzazk5TWZrTTRTQUJKclotQ29GOE15Z00?oc=5"
+        "title": "逾五十位外国元首年内访华，外交互动深入中国制造业重镇",
+        "summary": "盘点显示2026年有超过50位外国领导人访问中国，其行程不仅局限于北京，更密集深入走访沿海与内陆高端制造工业中心寻求经贸合作。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026"
       }
     ],
     "ai": [
       {
-        "title": "知名待办应用Things正式接入ChatGPT与Claude助手",
-        "summary": "生产力工具Things宣布整合AI大模型，用户可直接通过自然语言管理日程、创建项目并规划任务。",
-        "source": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+        "title": "诉讼解密文件披露Meta内部认知，承认AI问答分流媒体流量",
+        "summary": "媒体版权诉讼的解密文件显示，Meta员工在内部讨论中曾明确承认，其AI模型在未经实质收益分享的情况下使用了出版商内容并导致网站流量流失。",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
       },
       {
-        "title": "AI伴侣Friend推出跑腿功能并调整订阅模式",
-        "summary": "AI硬件初创公司Friend为其智能挂件上线自动网络代购与跑腿功能，并调整订阅模式。",
+        "title": "担忧技术发展脱离安全监管，顶尖研究人员掀起配速辞职潮",
+        "summary": "盘点指出2026年成为AI领域的“配速辞职”之年，多位顶尖前沿实验室研究员因担忧模型迭代节奏超越安全护栏而主动辞职抗议。",
         "source": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
       },
       {
-        "title": "主流AI实验室收紧密码分析限制引发争论",
-        "summary": "多家前沿AI大模型实验室针对密码破译分析实施严格提示词拦截，引发美国密码学界的争议。",
-        "source": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-      },
-      {
-        "title": "Rabbit为R1硬件推送OS3代理操作系统",
-        "summary": "Rabbit宣布为旗下首款AI硬件R1推送基于智能代理架构的全新OS3操作系统。",
+        "title": "硬件创企Rabbit推送OS3系统，为R1设备打造代理化底座",
+        "summary": "伴侣硬件创企 Rabbit 为曾遭遇口碑挫折的 R1 硬件推送了名为 OS3 的重大系统更新，将其全面定位为代理化操作系统以重塑体验。",
         "source": "The Verge",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
       },
       {
-        "title": "版权诉讼披露Meta内部早知AI搜索将影响媒体流量",
-        "summary": "版权诉讼文件曝光Meta内部邮件，显示管理层曾讨论AI生成的直接摘要对内容源头媒体网页流量的影响。",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        "title": "知名待办应用Things接入ChatGPT与Claude支持智能规划",
+        "summary": "老牌效率任务工具 Things 正式完成与 ChatGPT 及 Claude 的生态接入，用户如今可直接通过两款主流大模型自动创建任务并梳理项目日程。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      },
+      {
+        "title": "穿戴硬件Friend推出高价订阅，支持自动网络浏览与跑腿购物",
+        "summary": "伴侣硬件初创公司 Friend 宣布转向高端订阅模式，为其AI挂坠推出每月高达999美元的进阶服务，新增自主网页搜索与代购跑腿功能。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
       }
     ]
   },
   "en_edition": {
-    "en_editors_note": "Good morning. The technological rivalry between Washington and Beijing is shifting from advanced microchips directly to training data. Meanwhile, real-world cyber defence faces acute tests. Suspected AI-driven attacks have hit border systems, whilst frontier research laboratories are rushing to tighten cryptographic safeguards. Building trustworthy systems remains the defining challenge.",
+    "en_editors_note": "Good morning. Today we focus on technology and national security. The tech rivalry between Washington and Beijing is expanding into AI training data, while Iran has threatened to target US artificial intelligence hubs in the Gulf. Meanwhile, cyber threats in Canada and New Zealand highlight the vulnerability of critical digital systems. As technology advances rapidly, global security infrastructure faces unprecedented tests.",
     "top_10_news": [
       {
         "rank": "01",
-        "category": "Tech & AI",
-        "headline": "US AI Training Data Providers Pull Out of China Amid Geopolitical Tension",
-        "summary": "American AI training data vendors are withdrawing from China due to escalating political and compliance pressures. The technology contest between the superpowers has now broadened from advanced semiconductors to encompass proprietary training datasets and specialised labelling expertise.",
-        "source": "SCMP",
-        "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market"
-      },
-      {
-        "rank": "02",
-        "category": "Tech & AI",
-        "headline": "Suspected AI Cyber Attack Exposes Details of 860,000 Travellers to South Korea",
-        "summary": "South Korean authorities have launched an urgent inquiry following a serious data breach. The suspected AI-driven cyber attack exposed the names and passport details of roughly 860,000 inbound passengers, raising alarms over automated threats to border security.",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss"
-      },
-      {
-        "rank": "03",
-        "category": "Tech & AI",
-        "headline": "Leading AI Laboratories Tighten Cryptanalysis Rules Sparking Intense Scientific Debate",
-        "summary": "Frontier AI research laboratories have implemented strict prompt-level restrictions on cryptographic analysis. The sudden clamping down has triggered significant friction within the international cryptography community, igniting arguments over academic access, safety boundaries, and computational monopolies.",
-        "source": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-      },
-      {
-        "rank": "04",
         "category": "World",
-        "headline": "Catherine Pollard Appointed as UN Under-Secretary-General for Management Strategy",
-        "summary": "The United Nations has appointed Catherine Pollard as Under-Secretary-General for Management Strategy, Policy and Compliance. She is a senior official within the UN system.",
+        "headline": "UN Appoints Catherine Pollard as Interim Under-Secretary-General",
+        "summary": "The United Nations has announced that Catherine Pollard will serve as interim Under-Secretary-General for Management Strategy, Policy and Compliance, not as Secretary-General.",
         "source": "NPR World",
         "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily"
       },
       {
-        "rank": "05",
+        "rank": "02",
         "category": "World",
-        "headline": "International Space Station Astronauts Abort Emergency Spacewalk Over Pipe Fitting",
-        "summary": "Two astronauts were forced to end an emergency Christmas Eve spacewalk prematurely outside the International Space Station. The duo failed to disconnect a stubborn connector on one of four ammonia lines whilst repairing a faulty cooling pump.",
+        "headline": "Russia Resumes Kyiv Missile Strikes Immediately Following Christmas Truce Expiry",
+        "summary": "Fresh explosions rocked the Ukrainian capital of Kyiv as Russian forces launched missile strikes immediately after the short Christmas truce expired. City officials urged all residents to seek shelter in bomb refuges without delay.",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "03",
+        "category": "Asia-Pacific",
+        "headline": "US AI Data Suppliers Exit China as Technological Competition Escalates",
+        "summary": "American AI data suppliers are accelerating their exit from China as regulatory pressure from Washington intensifies. The rivalry between the two superpowers has now expanded from microchips into algorithm training data and specialised human expertise.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market"
+      },
+      {
+        "rank": "04",
+        "category": "World",
+        "headline": "Iran Warns of Strikes on US AI Infrastructure if Hostilities Resume",
+        "summary": "Tehran has issued a stark warning that any renewed military conflict with the United States will result in strikes on American AI compute hubs deployed across the Gulf region, declaring them legitimate military targets.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
+      },
+      {
+        "rank": "05",
+        "category": "Tech & AI",
+        "headline": "Wave of Resignations Hits AI Safety Labs over Rapid Model Iterations",
+        "summary": "A growing number of leading researchers have resigned from prominent AI frontier laboratories throughout 2026. The departures stem from rising concerns that rapid model deployment is outstripping established safety guardrails and regulatory oversight.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
       },
       {
         "rank": "06",
         "category": "Tech & AI",
-        "headline": "Meta Documents Reveal Leadership Knew AI Summaries Would Cannibalise Web Traffic",
-        "summary": "Internal correspondence disclosed in ongoing copyright litigation reveals Meta leadership discussed how direct AI-generated summaries might impact visitor traffic to publisher websites.",
+        "headline": "Unsealed Meta Court Documents Confirm AI Features Divert Publisher Web Traffic",
+        "summary": "Unsealed internal documents from copyright litigation reveal Meta executives acknowledged that the company's AI tools reduced web traffic to news publishers. The internal discussions showed awareness that publisher content was used without revenue-sharing agreements.",
         "source": "The Verge",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
       },
       {
         "rank": "07",
         "category": "World",
-        "headline": "Brutal Winter Storm Knocks Out Power for 200,000 Across United States",
-        "summary": "A ferocious winter storm has battered the northeastern United States, leaving over 200,000 residents without electricity on Christmas Day. Severe weather also grounded holiday travel, delaying more than 1,800 flights and cancelling over 360 nationwide.",
+        "headline": "Torrential Rains and Floods Kill at Least 115 in Kinshasa",
+        "summary": "Severe torrential rainfall in Kinshasa has triggered widespread flooding, structural collapses, and fatal electrocutions. Official records confirm at least 115 people have died as emergency crews scramble to navigate damaged infrastructure in the Democratic Republic of Congo.",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
       },
       {
         "rank": "08",
-        "category": "New Zealand",
-        "headline": "State of Emergency Declared in Canterbury as Out-of-Control Bushfire Spreads",
-        "summary": "Christchurch and the Selwyn District have declared a joint state of emergency as a major fire burns out of control near West Melton. Overnight, fire crews mobilised extensive resources to protect threatened homes and infrastructure across Canterbury.",
-        "source": "RNZ",
-        "url": "https://www.rnz.co.nz/news/emergency/3351371/christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled"
+        "category": "Asia-Pacific",
+        "headline": "Over 50 World Leaders Visited China in 2026 to Target Industrial Hubs",
+        "summary": "More than 50 foreign heads of state visited China during 2026, extending their itineraries beyond Beijing. Delegations travelled extensively across coastal and inland manufacturing hubs to secure strategic industrial and commercial partnerships.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026"
       },
       {
         "rank": "09",
-        "category": "World",
-        "headline": "Canadian Cyber Attack Warning Prompts Widespread Rush on Cash Withdrawals",
-        "summary": "Cash shortages and bank queues were reported across Canada after official guidance urged citizens to keep physical money in reserve against potential cyber attacks on digital banking. The advice triggered an immediate surge in automated cash-point withdrawals.",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+        "category": "New Zealand",
+        "headline": "Cyber Attack Hits Major New Zealand Supermarket Chain Online Orders",
+        "summary": "A cyber attack targeting retail giant Foodstuffs disrupted online grocery orders at New World and PAK'nSAVE supermarkets across New Zealand. IT teams are working urgently to contain the security incident and restore normal operations.",
+        "source": "Stuff / NZ",
+        "url": "https://www.stuff.co.nz/nz-news/361074186/live-metlifecare-confirm-data-breach-latest-round-cyberattacks"
       },
       {
         "rank": "10",
-        "category": "Asia-Pacific",
-        "headline": "Chinese Tax Authorities Step Up Scrutiny of Offshore Trusts Held by Wealthy",
-        "summary": "Chinese tax and financial regulators have intensified audits of offshore trusts owned by high-net-worth individuals. The co-ordinated campaign aims to crack down on cross-border tax avoidance and curb illicit capital flight as domestic fiscal oversight tightens.",
-        "source": "BBC中文",
-        "url": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss"
+        "category": "World",
+        "headline": "Canadian Cash Demands Surge Following Official Cyber Attack Warning",
+        "summary": "Canadian residents increased cash withdrawals after officials warned citizens to keep paper currency in case cyber attacks disrupt digital banking. Some bank branches experienced increased demand as public anxiety over digital infrastructure vulnerabilities grew.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
