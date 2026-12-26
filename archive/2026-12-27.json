@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-27",
+  "display_date_zh": "2026-12-27 星期日",
+  "display_date_en": "Sunday, 27 December 2026",
+  "generated_at": "NZT · 晨间早报",
+  "greeting_zh": "早安！今天是2026年12月27日，星期日，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
+  "greeting_en": "Good morning! Today is Sunday, 27 December. Here is your synced 10-story English morning briefing.",
+  "zh_editors_note": "大家早上好。今天重点关注科技与地缘动态。美国总统特朗普确认将签署新的芯片出口管制法案，但保留具体销售裁量权。另一方面，AI模型演进迅猛，最新研究表明前沿模型能力在11个月内就能下放至个人电脑。全球从硬件管控到端侧智能的竞争正在全面升级。",
+  "zh_news": {
+    "world": [
+      {
+        "title": "博科圣地袭击乍得军方巡逻队致56名士兵阵亡",
+        "summary": "极端组织“博科圣地”在乍得湖地区对乍得军方巡逻队发起袭击，造成至少56名士兵死亡、145人受伤，西非多国面临极端暴力活动复苏威胁。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "巴西一养老院圣诞节突发火灾致至少14人遇难",
+        "summary": "巴西南部圣卡塔琳娜州的一处养老院在圣诞节晚间发生火灾，造成至少14名老人死亡、8人受伤，当地消防部门已展开原因调查。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "尼日利亚再发踩踏惨剧致20人死亡",
+        "summary": "尼日利亚包奇州一活动现场发生人群拥挤冲卡，造成至少20人死亡，这是该国连续两天发生的第二起严重人群踩踏事件。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
+      },
+      {
+        "title": "真主党支持者封锁贝鲁特机场道路长达数小时",
+        "summary": "黎巴嫩真主党支持者在贝鲁特国际机场周边展开长时间静坐抗议并封锁主要干道，大量旅客被迫徒步拖行李前往航站楼。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss"
+      },
+      {
+        "title": "特朗普确认将签署芯片出口管制法案",
+        "summary": "美国总统特朗普表示将签署限制向中国出口先进计算芯片的立法，但同时强调保留总统裁量权，以决定具体允许销售的芯片型号。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+      },
+      {
+        "title": "美军机舰集结佛州与古巴海域引发军备担忧",
+        "summary": "据报道，多架美军机与舰艇向佛罗里达及古巴附近海域集结，美国国会议员纷纷发出警示，警告特朗普切勿对古巴采取军事行动。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+      },
+      {
+        "title": "朝鲜揭幕靠近中朝边境的新滑雪胜地",
+        "summary": "朝鲜领导人金正恩出席了靠近中国边境的新滑雪胜地竣工仪式，旨在通过发展旅游业提振国家经济。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss"
+      },
+      {
+        "title": "日本防卫大臣就训练期间士兵死亡承认管理失职",
+        "summary": "日本一名年轻士兵在训练期间遭殴打致死案引发社会震动，日本防卫大臣公开承认防卫省在监管与管理上存在严重失职。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "南非知名网红斯巴勒·姆皮萨内遇刺身亡",
+        "summary": "南非年仅33岁的著名健身网红兼真人秀明星斯巴勒·姆皮萨内（Sbahle Mpisane）在约翰内斯堡被发现身中数刀遇害，警方已展开调查。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "耶路撒冷传统芝麻面包获列入世界非物质文化遗产",
+        "summary": "联合国教科文组织（UNESCO）正式将耶路撒冷具有标志性历史意义的传统芝麻面包（Ka'ak al-Quds）列入人类非物质文化遗产名录。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list"
+      }
+    ],
+    "nz": [
+      {
+        "title": "警方在沃克沃斯1号国道击毙一名枪击逃犯",
+        "summary": "新西兰警方在奥克兰北郊沃克沃斯附近的1号国道追捕过程中遭遇交火，随后当场击毙涉案逃犯，现场没有公众或警员受伤。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3364239/police-shoot-fugitive-dead-in-exchange-of-fire-near-warkworth"
+      },
+      {
+        "title": "新西兰航空客机在温哥华停机坪遭撞受损",
+        "summary": "新西兰航空一架客机在加拿大温哥华国际机场停机坪上遭遇加拿大航空客机刮蹭，导致涉事航班受阻并引发连锁延误。",
+        "source": "1News",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdUxMX21ubVhxMjRqbGJtOW0tT0NUWktkOUZEbnlGQjJWX0ZlMnkwbWZKcmRIMkQtb1JxdDR4VGZkd3RMNWwwVlN0ZWNpZWV0OHgyVnFVSWxZYTFZLWl6eENzZ3BQRkJhRDRKakpiRGt3YVF1Tk50V2czSVB2UDFodXBZTDlIRmFYa3RzSk5Ua3BHZw?oc=5"
+      },
+      {
+        "title": "坎特伯雷林火已毁16栋房屋，看守总理直升机视察",
+        "summary": "坎特伯雷地区复燃的林火已造成至少16栋房屋受损或摧毁，看守总理拉克森周六晚间搭乘直升机视察灾情并慰问受灾民众。",
+        "source": "1News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnFJaWQwNFFNS3Z2VnFsM25GZGVFRTI0VGc5ZEZCQXhzOTlCQTVoTDMtMkpVTlBZVDZYQ2F1ZjlMYnpNY0VDZGpQODRkcWdyeXhaZUtQeGtHTFJKc21GN1RpU0d1bDNQb2xob2hfZndqRVludGxJcTNQSkhGdm1ZaTZOX3hQMllNOFd0aGVkdXMzbWZrVXVuX0FLYnpSWW0xRnpKV2Mtc0g?oc=5"
+      },
+      {
+        "title": "圣诞假期丰盛湾与罗托鲁阿接连发生溺水悲剧",
+        "summary": "罗托鲁阿及丰盛湾地区在圣诞假期期间发生多起水上事故，导致三人死亡，其中包括一名在住宅附近溺水不治的幼童。",
+        "source": "ODT",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakphV1d1WURMSkpKVGtuSmVCaWp6eGFtNGVQNlBadnpaMG1waENTTnc3Sy1UODdWdkdTeVJoZWhwaHRsMWp2OTJBdy1wOEphbGFJWWFuQmcxVUQ3TWFCbklrMVpPNzZ0QUY2SE9jdVhhc29taDR1czVfR0RlS2FlZDBtWjRjcWdUSDdkT3VESVgyZ2p2MEM1dU8wQS14elRuVGxQdkJ3SkZqVk5Ib0s0R2lSaDlHTTdjOV9xX1NKWXk?oc=5"
+      },
+      {
+        "title": "新西兰Z世代掀起无酒精社交新风尚",
+        "summary": "新一代青年群体（Gen Z）社交习惯发生显著转变，无酒精饮品与无酒精社交活动在全国范围内迎来爆发式增长。",
+        "source": "RNZ",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUVQ4YlRQdjJvZ2pxU1RBZVJBbWVuU1MtVzVZbnppZTJ3ZGptcVRRU2RmcTNsNHRJTi1TcC1EMDU1Zl84WFY2djBtcm03OWo5NTEzUHlWbDRHN3FVcm1ScjFGRnZuY1pfVVQ0Q19IM1QwQ3FsaDRoOUc3NVBHeWcwQUVHekxNSHRQMGlmWW45OHJuWlNGZU9ZZTZ3b0lKbHJYQkNEcmVEV2gwbkFnYkNCbkVvbw?oc=5"
+      }
+    ],
+    "china": [
+      {
+        "title": "中国据报采购俄制伊尔-78MK-90A加油机拓展空军航程",
+        "summary": "据外媒报道，中国空军已向俄罗斯订购升级版伊尔-78MK-90A空中加油机，旨在提升远海巡航能力并拓展战机作战半径。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range"
+      },
+      {
+        "title": "四川泸州市泸县发生4.5级地震，成渝震感明显",
+        "summary": "四川省泸州市泸县发生4.5级地震，震源深度10千米，成都、重庆等多地居民表示震感强烈，暂无重大人员伤亡报告。",
+        "source": "余姚新闻网",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4XzE1LU9tVHBwbnlEUDNnMUlBalgzR1daX01ZNnFMSUNlS0FGbnFpOU5lb2FLVWFzdVp3TVItRG5lRzJ6VWkzbTlIRWVTdU9hSU91NGN3eDNYX2tMbmxjVDd0WkN0ZDFzUVZR?oc=5"
+      },
+      {
+        "title": "“中文电脑之父”、仓颉输入法发明人朱邦复逝世",
+        "summary": "发明仓颉输入法并免费供公众使用的“中文电脑之父”朱邦复先生辞世，享年89岁，文化与科技界纷纷表达哀悼。",
+        "source": "早晨报",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtNjE3VnY0eVhzdjNwMk9oZ0ptSFAzRXFlQVFmZ2NtMkJPdFcyY0FWNElpQ01SUnBIdkw4MTIxaU1NU0sxZVZRYjNOSmMtTmYzaERpUFlYWXptM0Fnelk4bkNERG5CZVpo?oc=5"
+      },
+      {
+        "title": "广东规划至2030年新增100万个普通高中学位",
+        "summary": "广东省印发《教育发展“十五五”规划》，明确提出到2030年将新增普通高中学位100万个，推动普高录取比例提升至70%以上。",
+        "source": "经济观察网",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hTFU3ZHFlQ3RJRXVNN09oWVNJSHMyNTFRVzF3WmpuNTY3VFNaQ1Y4SUxfeUU1T0lBUXY4eUVkVWpDU05tSzIxTkk0LXc0Wk83MkZ2ekpJb2U?oc=5"
+      },
+      {
+        "title": "日本强降雪致上百航班取消，港澳及内地游客受阻",
+        "summary": "日本遭遇“十年一遇”的极端强降雪，导致过百架次航班取消或备降，大批赴日旅游的香港及内地游客假期行程受严重影响。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan"
+      }
+    ],
+    "ai": [
+      {
+        "title": "研究显示前沿AI能力11个月内即可下放至端侧开源模型",
+        "summary": "Epoch AI最新研究报告披露，前沿AI实验室发布顶尖模型能力后，平均仅需约11个月即可被压缩并移植至便携笔记本电脑可运行的开源模型中。",
+        "source": "Hacker News",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      },
+      {
+        "title": "自主AI智能体引发科学研究范式与科研危机讨论",
+        "summary": "《麻省理工科技评论》深度探讨AI对科研的深刻变革，自主AI智能体已开始接手实验设计与数据分析，引发对科学研究本质的讨论。",
+        "source": "MIT Tech Review",
+        "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+      },
+      {
+        "title": "AI自主组织千人学术会议，加速迭代带来“未来冲击”",
+        "summary": "随着AI系统无需人类介入即可自主筹备超过1600人规模的学术会议，前沿AI的高速进化正在给各行业学者与从业者带来强烈的“未来冲击”。",
+        "source": "MIT Tech Review",
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+      },
+      {
+        "title": "Meta构想智能体间对齐协作的未来社交体验",
+        "summary": "Meta展示了其对未来社交网络的构想，计划让用户各自的AI代理（Muse）互相通信与协商，自主协助完成日程规划与社交预约。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+      },
+      {
+        "title": "开源社区发布72.9M参数小体积推理模型",
+        "summary": "开源AI社区发布拥有72.9M参数的Superintelligence-1前沿推理模型，在极小参数量下实现了高水平的端侧逻辑推理能力。",
+        "source": "Hacker News",
+        "url": "https://github.com/CyberTofue/Superintelligence-1"
+      }
+    ]
+  },
+  "en_edition": {
+    "en_editors_note": "Good morning. Today’s lead story centres on technology and geopolitical strategy. US President Donald Trump has confirmed he will sign a bill restricting advanced computing chip exports to China, whilst retaining executive discretion. Meanwhile, fresh research reveals frontier AI capabilities are being compressed to run on laptops in under eleven months. Global tech hardware rules and software accessibility are evolving side by side.",
+    "top_10_news": [
+      {
+        "rank": "01",
+        "category": "Tech & AI",
+        "headline": "Donald Trump Confirms Plan to Sign Strict Advanced Chip Export Restrictions",
+        "summary": "US President Donald Trump has announced that he will sign legislation restricting advanced computing chip exports to China. However, he emphasised that he retains executive discretion to determine which specific chip models may still be sold.",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+      },
+      {
+        "rank": "02",
+        "category": "Tech & AI",
+        "headline": "Frontier AI Models Can Be Compressed for Laptops Within 11 Months",
+        "summary": "A report from Epoch AI reveals that top-tier artificial intelligence capabilities can be compressed and ported to open-source models running on portable laptops in an average of just 11 months after their initial release.",
+        "source": "Hacker News",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      },
+      {
+        "rank": "03",
+        "category": "World",
+        "headline": "Boko Haram Attack Kills 56 Soldiers on Military Patrol in Chad",
+        "summary": "At least 56 soldiers have been killed and 145 injured after militant group Boko Haram attacked a military patrol in the Lake Chad region, signalling a revival of extreme violence across West Africa.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "04",
+        "category": "Asia-Pacific",
+        "headline": "China Orders Upgraded Russian Tanker Aircraft to Expand Air Force Patrols",
+        "summary": "The Chinese Air Force has reportedly ordered upgraded Ilyushin Il-78MK-90A aerial refuelling tankers from Russia. The procurement aims to enhance long-range oceanic patrol capabilities and extend the operational radius of fighter jets.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range"
+      },
+      {
+        "rank": "05",
+        "category": "Tech & AI",
+        "headline": "Autonomous AI System Organises Academic Conference for Over 1,600 Attendees",
+        "summary": "An artificial intelligence system has autonomously organised an academic conference for more than 1,600 participants without human intervention. The rapid evolution of AI tools is creating a sense of future shock across academia.",
+        "source": "MIT Tech Review",
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+      },
+      {
+        "rank": "06",
+        "category": "New Zealand",
+        "headline": "Canterbury Bushfire Destroys 16 Homes as Caretaker Prime Minister Visits",
+        "summary": "A flared-up bushfire in Canterbury has destroyed or damaged at least 16 homes. Caretaker Prime Minister Christopher Luxon conducted an aerial inspection by helicopter on Saturday evening to survey the destruction and meet affected residents.",
+        "source": "1News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnFJaWQwNFFNS3Z2VnFsM25GZGVFRTI0VGc5ZEZCQXhzOTlCQTVoTDMtMkpVTlBZVDZYQ2F1ZjlMYnpNY0VDZGpQODRkcWdyeXhaZUtQeGtHTFJKc21GN1RpU0d1bDNQb2xob2hfZndqRVludGxJcTNQSkhGdm1ZaTZOX3hQMllNOFd0aGVkdXMzbWZrVXVuX0FLYnpSWW0xRnpKV2Mtc0g?oc=5"
+      },
+      {
+        "rank": "07",
+        "category": "World",
+        "headline": "US Military Buildup Near Florida and Cuba Triggers Congressional Warnings",
+        "summary": "Multiple US military aircraft and naval vessels have reportedly gathered near Florida and Cuba. The movement has prompted American lawmakers to issue urgent warnings advising President Donald Trump against initiating military action targeting Cuba.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+      },
+      {
+        "rank": "08",
+        "category": "Tech & AI",
+        "headline": "Meta Unveils Vision for AI Agent Networks to Handle Personal Socialising",
+        "summary": "Meta has revealed a concept for future social networking where personal AI agents, named Muse, communicate with each other. These digital assistants will autonomously negotiate schedules and handle social bookings on behalf of users.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+      },
+      {
+        "rank": "09",
+        "category": "World",
+        "headline": "Christmas Fire at Brazilian Care Home Leaves at Least 14 Dead",
+        "summary": "A fire broke out at a care home in Santa Catarina, southern Brazil, on Christmas night, leaving at least 14 elderly residents dead and 8 injured. Local fire authorities have launched an investigation into the cause.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "10",
+        "category": "World",
+        "headline": "Traditional Jerusalem Sesame Bread Added to UNESCO Intangible Cultural Heritage List",
+        "summary": "UNESCO has officially inscribed Jerusalem's iconic historic sesame bread, known as Ka'ak al-Quds, on the Representative List of the Intangible Cultural Heritage of Humanity, celebrating its enduring cultural and culinary significance.",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list"
+      }
+    ]
+  }
+}
