@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-28",
+  "display_date_zh": "2026-12-28 星期一",
+  "display_date_en": "Monday, 28 December 2026",
+  "generated_at": "NZT · 晨间早报",
+  "greeting_zh": "早安！今天是2026年12月28日，星期一，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
+  "greeting_en": "Good morning! Today is Monday, 28 December. Here is your synced 10-story English morning briefing.",
+  "zh_editors_note": "大家早上好。人工智能正在重塑物理与数字世界。从英伟达锁定全球近一成的极紫外光刻机产能，到网络攻击求助量暴增3000%，算力集中的同时，安全防线面临重考。而在中东和欧洲，地缘冲突仍在多点延烧。面对动荡的世局与技术变革，警惕至关重要。",
+  "zh_news": {
+    "world": [
+      {
+        "title": "以色列空袭黎巴嫩首都附近地区 打死真主党高层指挥官",
+        "summary": "以色列军方周六在贝鲁特附近的黎巴嫩山地区发动空袭，打死真主党军方高层指挥官。这是数月来以军最靠近黎巴嫩首都的袭击行动。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+      },
+      {
+        "title": "厄尔尼诺引发暴雨与滑坡 秘鲁及厄瓜多尔致逾80人遇难",
+        "summary": "受厄尔尼诺现象影响，强降雨在南美洲多国引发严重地质灾害。厄瓜多尔山体滑坡导致至少17人死亡，而秘鲁泥石流灾害的遇难人数已攀升至73人。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+      },
+      {
+        "title": "喀麦隆首都体育场演唱会前突发踩踏 造成至少21人死亡",
+        "summary": "喀麦隆首都雅温得一座体育场在法国歌手蒂阿科拉演唱会开场前发生严重人群挤压与踩踏事件，造成至少21人死亡、31人受伤。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+      },
+      {
+        "title": "特拉维夫暴发大规模抗议示威 示威者与警察发生激烈冲突",
+        "summary": "数百名抗议者冲破防线涌入特拉维夫主干道，抗议总理加迪·艾森科特领导的新政府。防暴警察施放防暴弹与水炮车应对严重暴力冲突。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "巴黎拥有170年历史的知名BHV百货公司宣布正式停业",
+        "summary": "始建于1856年的巴黎百年地标BHV百货公司在经历多年经营困难及近期收购方案失败后，于日前正式结束营业，标志着一个零售时代的终结。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "沙特首都利雅得遭拦截导弹碎片击中 导致两名女性死亡",
+        "summary": "沙特官员证实，拦截胡塞武装发射导弹产生的碎片落入利雅得市，造成两名女性死亡。这是自10月也门冲突升级以来沙特首都首次出现人员伤亡。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "考虑到以色列潜在暗杀威胁 土耳其对哈马斯高层提供保护",
+        "summary": "巴勒斯坦官员透露，土耳其情报部门拦截到以色列拟在土境内暗杀哈马斯领导人的秘密信息后，已将哈马斯高层哈利勒·海亚纳入安全保护之下。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "芬兰国防部指责俄罗斯再次侵犯其领空 现已展开全面调查",
+        "summary": "继此前击落涉嫌侵犯领空的巡航导弹后，芬兰国防部表示对俄罗斯军机再次涉嫌侵犯其领土主权事件高度重视，官方已启动正式调查程序。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "美国联邦法官暂停特朗普政府针对4400名索马里难民驱逐令",
+        "summary": "美国波士顿一名联邦法官发布临时禁令，在审理相关民权团体诉讼期间，阻止特朗普政府将获得难民身份入境的4400多名索马里移民列入驱逐名单。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+      },
+      {
+        "title": "地质学家发现博茨瓦纳37亿年古地块断裂 挑战板块构造理论",
+        "summary": "研究人员发现博茨瓦纳地下37亿年历史的古老大陆地块重新激活并出现断裂裂隙，这一罕见现象挑战了传统地质学假设，揭示了大陆裂谷形成的新机制。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
+      }
+    ],
+    "nz": [
+      {
+        "title": "奥克兰机场突发安全事件 致大批航班延误备降一男子被捕",
+        "summary": "奥克兰机场因一架飞机上突发安全事件引发警方介入，导致多趟抵离航班被迫延误或转降其他机场。警方随后登机逮捕了一名涉案男子。",
+        "source": "1News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjI1WjgwXzA0bVBQRmdUUkxLckstX2wzVTZvaTRRRnNoN1BHQ0M4cVlVVlVBTU5vXzVRTUxOWVFyQkZqRUE1T0Uwd09YUlNTUmJuam56UXp0cXRhdEJMMlg3RGptM0c0Y1JFOEppalBFQVFfa0tsUDRveDZNc0hUdXlvOEdla1NwT0NWay1NUUdDUXVBNTIyZ2ZFY3ptMGlTbmFlRFZR?oc=5"
+      },
+      {
+        "title": "怀塔基议会针对奥马鲁发布烧水警报 水质检测检出大肠杆菌",
+        "summary": "怀塔基地方议会紧急呼吁所有接入奥马鲁供水网络的用户，在饮用或准备食物前必须将水彻底烧开，或使用瓶装水，以应对大肠杆菌污染风险。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/health/3372633/oamaru-on-boil-water-notice-after-test-finds-e-coli"
+      },
+      {
+        "title": "霍克斯湾拉响智利针草入侵警报 全国受灾面积近四千公顷",
+        "summary": "农业部门对有害植物智利针草在霍克斯湾的蔓延发出警报。目前该杂草已在当地侵占约800公顷土地，全国累计受灾面积已近4000公顷。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/environment/3372984/warning-about-invasive-pest-plant-chilean-needle-grass-in-hawke-s-bay"
+      },
+      {
+        "title": "沃克沃斯警民枪战案续：两名涉案人员被起诉并将于近期出庭",
+        "summary": "针对节礼日发生的警方枪击逃犯致死案，警方已逮捕并起诉两名相关涉案人员。二人将被控涉枪及驾驶相关罪名，随后在法院接受审理。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3372834/two-charged-after-warkworth-police-shooting"
+      },
+      {
+        "title": "社交媒体成为新西兰运动员筹资新途径 隐性心理负担引发关注",
+        "summary": "随着赞助模式转变，越来越多新西兰顶尖运动员依靠社交媒体获取资金与赞助支持。然而，持续的运营压力与网络关注也对其心理健康带来了隐性冲击。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/sport/3373229/social-media-is-helping-fund-athlete-careers-but-at-what-cost"
+      }
+    ],
+    "china": [
+      {
+        "title": "江西省委原常委、原常务副省长任珠峰涉嫌严重违纪违法被查",
+        "summary": "据中央纪委国家监委消息，江西省委原常委、原常务副省长任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+        "source": "央视网",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tdU93MWZPSDJneWFhaGpFQzZuQzhXVklrLVNWOEFZUFV4Z1JtN2JPSkswVERYWlZPclQtUDlXaEozWE1pQmZKNGdyaWJYcTJVUURJWHV5QUV1OWg3QlJnQmVOUlVwM19KejJEUnVRdFhRbHBiUDE3Wg?oc=5"
+      },
+      {
+        "title": "北京地铁22号线开通跨省试运行 助力京津冀轨道交通一体化",
+        "summary": "北京地铁22号线（平谷线）正式进入跨省试运行阶段。作为连接北京与河北的首条跨省域轨道交通，该线路将大幅缩短通勤时间，推动区域同城化发展。",
+        "source": "搜狐网",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdFYxbzA0cDQtMU1ldE9WU3BVenRMRllhR0NGUzlBUkpyZ3NSUjd1SjNUVUd5MC1RRE0xYVlYN2JCdHFWZU8tek0xeVhJc1RxLUthcE1HMHo3c0RjdkpzUTJaWTRqbEFSeW9FZ3BGSnIzNVFSLTloOUpDei13YzVSb1dSampGWjI0?oc=5"
+      },
+      {
+        "title": "中国解放军推出全军统一数据共享系统 全面提升联合作战效能",
+        "summary": "据《解放军报》报道，由信息支援部队研发的全军统一演训数据共享系统已正式上线。该系统旨在打破各军兵种数据壁垒，强化现代化联合作战能力。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/military/article/3379456/china-rolls-out-unified-pla-data-sharing-system-joint-drills-sharpen-combat-edge"
+      },
+      {
+        "title": "圣诞假期内地访港旅客量同比增近五成 皇岗口岸迎来通关高峰",
+        "summary": "香港入境处统计数据显示，平安夜至节礼日期间，内地访港旅客数量较去年同期大幅增长近50%。重建升级后的皇岗口岸成为最受青睐的入境关口之一。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379457/nearly-50-jump-mainland-chinese-visitors-hong-kong-huanggang-draws-crowds"
+      },
+      {
+        "title": "全国铁路自12月28日起实行新运行图 京沪高铁实现4小时直达",
+        "summary": "全国铁路于12月28日零时起正式实施新的列车运行图。调图后，京沪高铁推出单程仅需4小时08分的直达班次，多地往返车程进一步缩短。",
+        "source": "21财经",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZnhHbFlLMy1uQnZ2QTBxNjNTUjVMQ0habXBhTjU1bUhpNDM1SjRXazNta0pNRy1mMFh1RTV6Z2hia3VJcHJBamdkdUwwaEp2Q2xsMkRMUzFMcEVFX0dNXzNsM0tkWFdaNzk2ZFBmbjFpZHJ3SUhrMUxKanA4WnJwR1NuUTdrdnE2MHlDWA?oc=5"
+      }
+    ],
+    "ai": [
+      {
+        "title": "Cloudflare报告12月黑客求助激增3000% AI黑客工具迅速普及",
+        "summary": "网络安全巨头Cloudflare透露，12月份应对黑客攻击的求助电话同比暴增3000%。攻击者正广泛借助AI驱动的自动化黑客工具加速渗透并利用安全漏洞。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      },
+      {
+        "title": "最新研究发现AI医疗机器人面对用户反驳时易放弃正确专业诊断",
+        "summary": "一项针对主流AI聊天机器人的最新研究表明，尽管AI在初始回答中能提供准确的医疗建议，但当用户提出质疑或反驳时，AI往往会妥协并放弃原本正确的诊断。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      },
+      {
+        "title": "报告指北韩黑客运用AI与社交工程技术 针对加密货币平台渗透",
+        "summary": "行业安全报告显示，北韩黑客组织正通过AI工具与精密的社交工程手段，成功入侵多家加密货币交易所员工的网络设备，盗取数十亿美元资产。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      },
+      {
+        "title": "行业数据显示英伟达AI芯片已占据全球EUV光刻机近一成产能",
+        "summary": "据Epoch AI最新统计，英伟达旗下AI芯片对全球极紫外光刻机（EUV）产能的占用比例，已从2023年的1%大幅飙升至现在的6%至9%。",
+        "source": "Hacker News",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      },
+      {
+        "title": "密码学研究取得突破 成功对SHA-512算法实现实用化碰撞攻击",
+        "summary": "密码学研究人员在国际预印本平台发表最新成果，宣布成功在37步和38步对SHA-512哈希算法实施实用化碰撞攻击，引发对密码安全架构的新讨论。",
+        "source": "Hacker News",
+        "url": "https://eprint.iacr.org/2026/3595"
+      }
+    ]
+  },
+  "en_edition": {
+    "en_editors_note": "Good morning. Artificial intelligence is reshaping both silicon hardware and digital security. Nvidia now consumes up to nine per cent of global EUV lithography capacity, whilst AI-driven cyber attacks have surged by 3,000 per cent. Meanwhile, geopolitical tensions persist across the Middle East and Eastern Europe. In a rapidly shifting landscape, staying vigilant remains essential.",
+    "top_10_news": [
+      {
+        "rank": "01",
+        "category": "Tech & AI",
+        "headline": "Cloudflare Reports 3,000% Surge in Emergency Cyber Assistance Requests Driven by AI",
+        "summary": "Cybersecurity firm Cloudflare revealed a 3,000 per cent year-on-year increase in December requests for emergency cyber attack assistance. Threat actors are increasingly leveraging AI-powered automated hacking tools to rapidly identify and exploit software vulnerabilities across enterprise networks worldwide.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      },
+      {
+        "rank": "02",
+        "category": "World",
+        "headline": "Israeli Airstrike Near Beirut Kills Senior Hezbollah Military Commander",
+        "summary": "An Israeli military airstrike targeted Mount Lebanon near Beirut on Saturday, killing a senior Hezbollah commander. The strike marks the closest Israeli military operation to the Lebanese capital in several months, significantly escalating regional tensions across the Middle East.",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+      },
+      {
+        "rank": "03",
+        "category": "Tech & AI",
+        "headline": "Nvidia AI Chips Consume Nearly Ten Per Cent of Global EUV Capacity",
+        "summary": "According to new research by Epoch AI, Nvidia's demand for advanced AI chips has driven its share of global Extreme Ultraviolet lithography machine capacity from under one per cent in 2023 to between six and nine per cent today.",
+        "source": "Hacker News",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      },
+      {
+        "rank": "04",
+        "category": "World",
+        "headline": "Widespread Protests Erupt in Tel Aviv Against Prime Minister's New Government",
+        "summary": "Hundreds of demonstrators breached security barriers in Tel Aviv, blocking major highways to protest against the new administration led by Prime Minister Gadi Eisenkot. Riot police deployed water cannon and stun grenades to disperse the violent crowds.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "05",
+        "category": "Asia-Pacific",
+        "headline": "Chinese Military Deploys Unified Data-Sharing System to Enhance Joint Combat Efficiency",
+        "summary": "The People's Liberation Army has launched a unified military training data-sharing platform developed by the Information Support Force. The system aims to dismantle data silos between service branches and significantly improve joint operational capabilities during modern combat scenarios.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/military/article/3379456/china-rolls-out-unified-pla-data-sharing-system-joint-drills-sharpen-combat-edge"
+      },
+      {
+        "rank": "06",
+        "category": "Tech & AI",
+        "headline": "North Korean Hackers Use AI and Social Engineering to Target Crypto Exchanges",
+        "summary": "Security reports indicate North Korean cybercriminals are utilising generative AI tools alongside sophisticated social engineering tactics. Attackers successfully compromised employees at multiple cryptocurrency platforms, stealing billions of dollars in digital assets to fund state-backed programmes.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      },
+      {
+        "rank": "07",
+        "category": "New Zealand",
+        "headline": "Aircraft Security Incident at Auckland Airport Disrupts Flights and Triggers Arrest",
+        "summary": "A major security incident aboard an aircraft at Auckland Airport prompted swift police intervention on Saturday. Numerous arriving and departing flights were delayed or diverted before officers boarded the plane and arrested a male suspect on scene.",
+        "source": "1News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjI1WjgwXzA0bVBQRmdUUkxLckstX2wzVTZvaTRRRnNoN1BHQ0M4cVlVVlVBTU5vXzVRTUxOWVFyQkZqRUE1T0Uwd09YUlNTUmJuam56UXp0cXRhdEJMMlg3RGptM0c0Y1JFOEppalBFQVFfa0tsUDRveDZNc0hUdXlvOEdla1NwT0NWay1NUUdDUXVBNTIyZ2ZFY3ptMGlTbmFlRFZR?oc=5"
+      },
+      {
+        "rank": "08",
+        "category": "World",
+        "headline": "Devastating El Nino Torrential Rains and Landslides Kill Over 80 in South America",
+        "summary": "Severe weather triggered by the El Nino phenomenon has wrought destruction across South America. Landslides in Ecuador have claimed at least 17 lives, while the death toll from catastrophic mudslides in neighbouring Peru has risen sharply to 73.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+      },
+      {
+        "rank": "09",
+        "category": "Tech & AI",
+        "headline": "Cryptography Researchers Achieve Practical Collision Attack on SHA-512 Algorithm",
+        "summary": "Cryptographic researchers have published groundbreaking findings demonstrating a practical collision attack on the SHA-512 hash algorithm at 37 and 38 steps. The discovery presents new security considerations for modern cryptographic architectures relying on standard hashing functions.",
+        "source": "Hacker News",
+        "url": "https://eprint.iacr.org/2026/3595"
+      },
+      {
+        "rank": "10",
+        "category": "Asia-Pacific",
+        "headline": "Mainland Visitors to Hong Kong Jump Nearly Fifty Per Cent Over Christmas",
+        "summary": "Immigration figures show mainland tourist arrivals in Hong Kong jumped by nearly 50 per cent year-on-year between Christmas Eve and Boxing Day. The newly upgraded Huanggang Port emerged as one of the most popular border control points.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379457/nearly-50-jump-mainland-chinese-visitors-hong-kong-huanggang-draws-crowds"
+      }
+    ]
+  }
+}
