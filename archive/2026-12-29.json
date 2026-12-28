@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-29",
+  "display_date_zh": "2026-12-29 星期二",
+  "display_date_en": "Tuesday, 29 December 2026",
+  "generated_at": "NZT · 晨间早报",
+  "greeting_zh": "早安！今天是2026年12月29日，星期二，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
+  "greeting_en": "Good morning! Today is Tuesday, 29 December. Here is your synced 10-story English morning briefing.",
+  "zh_editors_note": "大家早上好！今天科技与安全双重博弈加剧。美国一方面收紧芯片管制与维保限制，另一方面，OpenAI首席执行官奥特曼呼吁成立专门联邦机构监管前沿AI。而在地缘政治上，美军空袭古巴港口，乌克兰则首次投入自研导弹。我们将持续追踪技术走势与国际局势。",
+  "zh_news": {
+    "world": [
+      {
+        "title": "美军空袭古巴军事设施，特朗普称不排除采取进一步行动",
+        "summary": "美国对古巴哈瓦那港的造船厂等设施发动精准空袭，总统特朗普称行动旨在消除无人机与导弹威胁，并表示不排除采取进一步军事行动。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+      },
+      {
+        "title": "特朗普改口称不会签署芯片管制法案，但允许其自动生效",
+        "summary": "美国总统特朗普表示，限制向中国出口人工智能芯片的新法案将损害中美关系，因此他拒绝签署该法案，但仍允许其在无签名情况下自动生效。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "英伟达芯片走私案最新进展：新加坡起诉 Megaspeed 公司",
+        "summary": "新加坡检方正式起诉涉事公司 Megaspeed，指控其涉嫌通过虚假交易走私包含英伟达 AI 芯片的服务器，前高管亦面临调查。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "乌克兰首次使用国产巡航与弹道导弹成功袭击俄境内目标",
+        "summary": "乌克兰总统泽连斯基表示，乌军已实现年底前将自主研发的弹道导弹与巡航导弹投入实战的既定目标，并在最新袭击中成功命中目标。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "塞尔维亚总统选举初步结果揭晓，学生运动候选人塞伊奇获胜",
+        "summary": "根据民调机构初步统计数据，塞尔维亚学生运动领袖候选人拉多米尔·塞伊奇在总统选举中斩获 83.7% 的选票，宣布赢得大选。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "孟加拉国前总理哈西娜发声：称将再次尝试结束流亡返回国内",
+        "summary": "尽管在国内面临法院判处死刑，79 岁的孟加拉国前总理谢赫·哈西娜仍在流亡地表示，她计划再次尝试返回国内。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "日本对相模原残疾人福利院凶杀案主犯等两人执行死刑",
+        "summary": "日本司法部门对两名死刑犯执行死刑，其中包括 2016 年在神奈川县相模原市残疾人福利院刺死 19 人的重大凶杀案主犯。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "喜马拉雅及克什米尔地区遭遇极端降雪，引发雪崩致至少 9 人遇难",
+        "summary": "克什米尔地区近日降雪量高达 2 米，引发多起雪崩与落石灾害，已造成至少 9 人死亡；日本北部地区亦因强降雪面临交通瘫痪。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan"
+      },
+      {
+        "title": "苏丹指责邻国埃塞俄比亚介入其内战，警告防范非洲之角危机",
+        "summary": "苏丹政府公开指责埃塞俄比亚深度干预其国内武装冲突，警告此举将严重威胁非洲之角地区的和平与整体稳定。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability"
+      },
+      {
+        "title": "刚果民主共和国埃博拉疫情恶化，累计确诊逾 1.4 万例致超 7 千死",
+        "summary": "刚果民主共和国卫生部证实，自今年 5 月暴发埃博拉疫情以来，全国累计确诊病例已达 14001 例，其中包含 7066 例死亡病例。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+      }
+    ],
+    "nz": [
+      {
+        "title": "塔拉纳基绿氢项目迎来关键进展，206 米巨型风力发电机组抵港",
+        "summary": "新西兰塔拉纳基卡普尼绿氢项目正式启动设备组装，4 台高达 206 米、单叶片长 80 米重 32 吨的巨型风力发电机组已陆续运抵场地。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/environment/3372758/giant-turbines-signal-ramping-up-of-kapuni-green-hydrogen-project"
+      },
+      {
+        "title": "新西兰验尸官呼吁改进道路安全，指出全国多条公路隔离栏不合格",
+        "summary": "在多起致命车祸调查后，验尸官再次呼吁交通部门改进公路安全设施，强调全国多条主要高速公路的中央防护隔离栏仍存在安全隐患。",
+        "source": "NZ Herald",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ0V1ZlI1OHBISnptSWJKd3lpNW1FOEprZUxna3VhQVdlUzZqMUdFVTg1TE9nNzFhUzdObllwSlhZcEVvYm9ZbGYwb0ttQ29mXzQ3QmtILVl2T2wxeHdVWHItUWpTZFZvcUFuRGcwcmRjVlplbGU4UDNIdnJPNDdoNjQ2d0xhcEZKZVVhSGhqRnZfQnhTUGs4NV9YeUdNNjBqTUdSRWlIdEFnTkdFejQxdXRybVBpS1VXblFqdC10cHJwcGdJQlRRcmxkWEF3d3NLaVZsTFJaZ1U?oc=5"
+      },
+      {
+        "title": "气象部门预警新西兰将面临极端天气考验，强降雨与干旱交替袭来",
+        "summary": "经历打破纪录的极端天气年份后，气象专家预测新西兰未来一段时间将迎来更剧烈的强降雨与局部干旱交替的天气模式。",
+        "source": "NZ Herald",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeGFmeExPaWpkWkhkTVBOQzFxVjZOYWRpT2FpZWNXenVhaEVwT2NSVUswTmJWZ1RNa04tWEhubG1GUWVXRXJMOTZWTTlIUy1JUFFqdy1qbFBnTnVpZ0FOZEdpTkpVTk50VWlIbjFpNENvXzRvMVE2UmE0QkFUYlBXTl9kY193enZiMnMyRm4zQ0Q5VzFkSlNmZVE1REJaRkdMcEZOekt0Szk2dFdRQmNuZDhxV01pMWpOSXFGcHIxcU9MdEUweHFSb1l2MmRjVU0?oc=5"
+      },
+      {
+        "title": "科罗曼德尔哈黑地区突发污水外溢，官方发布禁止游泳与捕鱼警报",
+        "summary": "由于电力故障导致未经处理的污水泄漏至 Kotare 保护区，地方议会对科罗曼德尔哈黑地区发布了水域禁游与禁捕安全警告。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/regional/3377597/sewage-overflow-prompts-swimming-fishing-warning-in-coromandel"
+      },
+      {
+        "title": "新西兰猎人发起公益捐赠行动，贡献 25 吨鹿肉协助破解社区食安",
+        "summary": "新西兰猎人团体发起公益供餐计划，已累计筹集并捐赠 25 吨鹿肉，转化为 16.1 万份肉类餐食，协助全国多地低收入社区缓解食品短缺。",
+        "source": "NZ Herald",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTnRfUnFGaHpLNHB2ZnVGcVgtRHdSdlVfamQ0UGtTVUw2M0JTMHNQZGhjbGNwSF9Hdl9BWmwzT0V3ZE9EWFBYcDlhUmUwTWFPYW9ROEZBX0tXb3ZTM0k5NEhlS0cxek5qLUN5TjV2SjBmZl9rU05zd0tSal9fWXgwS3RDY1RVX3cyeENJRHdSSURoWHJVR1ZvajVyNkJ5SEZhM3hkLXJhRlBoRTd3SDUzSFE1eXpwNlZVMEJVdHFvMjVhQllfT0R6RlFoTElvX25qLUxDNWhjV0kxdUFscXdOaW5aVG5WMmFNaGRXb0hjOXJ0dw?oc=5"
+      }
+    ],
+    "china": [
+      {
+        "title": "澜湄合作第五次领导人会议达成多项共识，签署九份文件打击电诈",
+        "summary": "澜沧江－湄公河合作第五次领导人会议在桂林举行，六国领导人共同通过九份合作文件，重点深化跨境电信诈骗打击与生态环境治理。",
+        "source": "联合早报",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oZHRSbGxPZXBIbDRvcjF5RXVTbzItQW8tVXk3QzVWTWhMeG1lUkc1elRPTm5wR2huZXZPamktUFE4OUdKWGRXTFRpbGw1Z0VWMmR4OEMyTDBJaVpFdG93NlJhYUZvQk51?oc=5"
+      },
+      {
+        "title": "十四届全国人大常委会审议刑事诉讼法修正草案与国有资产法草案",
+        "summary": "十四届全国人大常委会第二十六次会议在北京举行，会议对刑事诉讼法修正草案二审稿及国有资产法草案进行审议，进一步完善司法程序。",
+        "source": "法治网",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDk0NEtzWkFDS3NPdWZUd2cyZUY5blQ0RjBPSkpIbzYyMnNHUkVEM1l5UDFVeEdyNDlYTThGUjF6ZmlyejRVakJDV0wwbnlhXzFvT3Z6VnpJX1dqbmdSWjZYekhMbHM2TFk5UXltNElyajVXc1UxOFhmSWhINTlsTi1ENWZJWWVDMmc?oc=5"
+      },
+      {
+        "title": "美对华芯片法案限制升级，专家指设备维修禁令构成直接威胁",
+        "summary": "分析人士指出，美国最新芯片法案除限制出口先进光刻机外，禁止为已有设备提供维保服务的条款将对中国晶圆厂构成更直接的挑战。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban"
+      },
+      {
+        "title": "香港网络资料外泄事故激增，专家警告 AI 攻势威胁金融安全",
+        "summary": "香港个人资料私隐专员公署警示近期资料外泄事件激增，网络安全专家指出人工智能工具正被黑客用于实施更为精准和复杂的分阶段攻击。",
+        "source": "BBC中文",
+        "url": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "中国游客在社交平台讨论海参崴历史归属，遭俄法院处罚款",
+        "summary": "一名中国游客因在微信平台发表涉及海参崴历史领土归属的言论，被俄罗斯法院认定构成“煽动仇恨”，依法对其处以行政罚款。",
+        "source": "BBC中文",
+        "url": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "ai": [
+      {
+        "title": "Sam Altman 呼吁美国设立专门联邦机构，严格监管前沿 AI 安全",
+        "summary": "OpenAI 首席执行官 Sam Altman 在社交平台发文，主张美国成立专门的联邦机构监管人工智能，强调前沿 AI 的安全风险需要政府介入。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      },
+      {
+        "title": "独立报告披露 Anthropic 内部细节：数万 AI 智能体协同运转",
+        "summary": "独立研究人员的嵌入式报告显示，已上市 AI 企业 Anthropic 内部正由数以万计的 AI 智能体自主协作运行，人类员工正艰难适应这一全新节奏。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      },
+      {
+        "title": "Google 宣布为 Gemini 添加防护护栏，阻止其攻击破坏加密体系",
+        "summary": "针对生成式模型可能被滥用于密码学攻防的隐患，Google 声明已为 Gemini 模型部署针对性安全护栏，防止其削弱现代加密算法安全性。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      },
+      {
+        "title": "亚太地区拉响高等级网络安全警报，疑似 AI 辅助黑客攻击蔓延",
+        "summary": "2026 年底亚太地区网络安全威胁上升，中国支付领域遭疑似 AI 辅助的定向黑客攻击，多国企业与机构面临大规模数据泄漏风险。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      },
+      {
+        "title": "网络安全公司 Palo Alto Networks 收购 Terra Security 抵御 AI 攻击",
+        "summary": "面对日益严峻的 AI 驱动型网络安全威胁，Palo Alto Networks 宣布收购 Terra Security，旨在帮助企业在黑客利用前修补系统漏洞。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      }
+    ]
+  },
+  "en_edition": {
+    "en_editors_note": "Good morning. Today we focus on escalating geopolitical friction and tightening technology controls. The United States has launched air strikes on Cuban military facilities while allowing new chip export restrictions to take effect. Meanwhile, OpenAI chief Sam Altman is urging Washington to establish a dedicated federal regulator to oversee frontier artificial intelligence safety. Here is your morning briefing.",
+    "top_10_news": [
+      {
+        "rank": "01",
+        "category": "World",
+        "headline": "US Air Strikes Target Cuban Military Facilities in Havana Harbour",
+        "summary": "American forces have launched precision air strikes on military facilities, including a shipyard in Havana. President Donald Trump stated the action aims to eliminate drone and missile threats, warning that further military operations remain possible.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+      },
+      {
+        "rank": "02",
+        "category": "Tech & AI",
+        "headline": "Trump Refuses to Sign AI Chip Control Law but Allows Enactment",
+        "summary": "US President Donald Trump declined to sign a new law restricting artificial intelligence chip exports to China, arguing it harms bilateral relations. However, he allowed the legislation to take effect automatically without his presidential signature.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "03",
+        "category": "World",
+        "headline": "Ukraine Strikes Russian Targets with Fully Domestically Produced Missiles",
+        "summary": "President Volodymyr Zelensky confirmed Ukrainian forces deployed domestically developed ballistic and cruise missiles in combat for the first time. The strikes successfully hit targets inside Russia, fulfilling Ukraine's year-end technological milestone.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "04",
+        "category": "Tech & AI",
+        "headline": "Sam Altman Urges US Government to Create Dedicated AI Safety Agency",
+        "summary": "OpenAI Chief Executive Sam Altman has called for a new US federal agency to oversee artificial intelligence. He emphasised that frontier AI models present significant risks that require direct government oversight and regulatory guardrails.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      },
+      {
+        "rank": "05",
+        "category": "Tech & AI",
+        "headline": "Singapore Prosecutors Charge Megaspeed Over Illegal Nvidia Chip Shipments",
+        "summary": "Singapore authorities have formally charged tech company Megaspeed for alleged involvement in smuggling servers packed with advanced Nvidia artificial intelligence chips through fraudulent transactions. Former senior executives are also undergoing regulatory investigation.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "06",
+        "category": "Asia-Pacific",
+        "headline": "US Chip Controls Ban Maintenance Services for Existing Chinese Fabs",
+        "summary": "Analysts warn that new American regulations prohibiting maintenance services for existing semiconductor equipment pose an immediate threat to Chinese wafer foundries, going beyond previous restrictions on exporting advanced photolithography machinery.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban"
+      },
+      {
+        "rank": "07",
+        "category": "Tech & AI",
+        "headline": "Anthropic Operates Tens of Thousands of Autonomous AI Agents Internally",
+        "summary": "An independent report reveals artificial intelligence firm Anthropic relies on tens of thousands of autonomous AI agents working collaboratively across its operations, forcing human staff to adapt quickly to an unprecedented pace of automated workflow.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      },
+      {
+        "rank": "08",
+        "category": "World",
+        "headline": "Ebola Outbreak in Democratic Republic of Congo Exceeds 7,000 Deaths",
+        "summary": "Health authorities in the Democratic Republic of Congo confirmed that an Ebola outbreak starting in May has infected 14,001 people nationwide. The virus has so far claimed 7,066 lives as medical teams struggle to stem transmission.",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+      },
+      {
+        "rank": "09",
+        "category": "World",
+        "headline": "Student Movement Leader Radomir Sejic Wins Serbian Presidential Election",
+        "summary": "Preliminary polling data indicates Serbian student movement candidate Radomir Sejic secured 83.7% of the vote in the presidential election. Sejic declared victory following the decisive result, marking a major political transformation in the Balkan nation.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "10",
+        "category": "New Zealand",
+        "headline": "Giant 206-Metre Wind Turbines Arrive for Taranaki Green Hydrogen Project",
+        "summary": "Equipment assembly has begun for New Zealand's Kapuni green hydrogen project in Taranaki. Four massive wind turbine units, standing 206 metres tall with 80-metre blades weighing 32 tonnes each, have arrived at the site.",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/environment/3372758/giant-turbines-signal-ramping-up-of-kapuni-green-hydrogen-project"
+      }
+    ]
+  }
+}
