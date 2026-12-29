@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-30",
+  "display_date_zh": "2026-12-30 星期三",
+  "display_date_en": "Wednesday, 30 December 2026",
+  "generated_at": "NZT · 晨间早报",
+  "greeting_zh": "早安！今天是2026年12月30日，星期三，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
+  "greeting_en": "Good morning! Today is Wednesday, 30 December. Here is your synced 10-story English morning briefing.",
+  "zh_editors_note": "地缘风暴与技术监管正在同步收紧。美军空袭古巴引发安理会激烈交锋，预测市场更曝出涉嫌内幕交易的押注。另一边，白宫私下担忧芯片硬脱钩波及亚太，美国国会则定于明年二月传唤奥特曼与马斯克。前沿技术与国家安全，正被推向同一场考量。",
+  "zh_news": {
+    "world": [
+      {
+        "title": "美在安理会为袭击古巴辩护 遭中俄等多方批评",
+        "summary": "联合国安理会召开紧急会议，联合国秘书长指责美方空袭违反国际法，美方代表则坚称此举旨在消除防御威胁。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "美民主党议员拟推战争权力决议 限制对古军事行动",
+        "summary": "美国国会民主党高层对白宫空袭古巴的理由表示不满，计划在掌控参众两院后推动战争权力决议以限制相关军事拨款。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "蒙古国为十一岁灵童举行藏传佛教最高领袖坐床礼",
+        "summary": "达赖喇嘛此前公开认定的第十世哲布尊丹巴灵童正式成为蒙古国藏传佛教最高领袖，引发地缘宗教与政治讨论。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "暴风雨席卷美国东北部致四人死亡 西海岸将迎恶劣天气",
+        "summary": "美国东部地区遭遇新一轮暴风雨袭击，导致多地道路被淹、大面积停电并有4人遇难，气象部门预警西海岸暴雨将至。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "尼日利亚机场附近一架飞机失事致包括乌籍飞行员四人死亡",
+        "summary": "尼日利亚一座机场附近发生坠机事故，目前已确认4人遇难，其中包括一名乌克兰籍飞行员，搜救人员救出一名幸存者。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "联合国对苏丹边境战事发警报 担忧冲突外溢引发区域危机",
+        "summary": "联合国人道主义官员对苏丹靠近埃塞俄比亚边境地区的激烈冲突敲响警钟，已有数千平民因战火流离失所。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "美加宇航员完成第三次太空行走 修复国际空间站冷却系统",
+        "summary": "美国与加拿大宇航员完成长达六个半小时的太空作业，成功更换外部冷却泵，恢复了国际空间站关键冷却回路的全部功能。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+      },
+      {
+        "title": "预测市场数十账户在美袭古巴前下注 引发内幕交易担忧",
+        "summary": "分析机构披露约61个新建账户在美军空袭古巴数小时前下注1.7万美元押中美军行动，分析人士质疑存在敏感情报泄密。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
+      },
+      {
+        "title": "援助组织称2026年逾5700名难民在试图前往西班牙途中遇难",
+        "summary": "大西洋偷渡通道持续成为极危险移民路线，援助机构发布年度统计指出，今年已有超过5700人在试图入境西班牙时丧生。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss"
+      },
+      {
+        "title": "阿根廷上调黄金护照投资门槛至50万美元并加码居留要求",
+        "summary": "阿根廷政府正式调整投资移民政策，将获取公民身份的投资门槛从35万美元大幅提高至50万美元，并强化了居留规定。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss"
+      }
+    ],
+    "nz": [
+      {
+        "title": "坎特伯雷西梅尔顿林火重创社区 当局出台全面禁火令",
+        "summary": "坎特伯雷大区西梅尔顿山火造成多栋房屋损毁，消防部门紧急实施全面户外用火与烟花禁令，严阵以待高危风干天气。",
+        "source": "The Press",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaU9meF85dllfMnAyOEt5dFhoVkJZVWRwQ0J0NWpRUzhESUZuU0tSeEZKTWZsVTZkWXVHdVE2YXQ5YWJvWGNlcXRZYlJOZDdYOXh2YUFSRFRyS1FEN1lYc0sxSmcySXNoYlN6Z3N3SDhMTHp2Mk84dUhCVm5hZWFqUDJ2RWU5T2w2cFhGQ3d1VWVJQVdjT0pRVDlSQW9LN25GYl9TQlV5WDlIRUpxb2VacQ?oc=5"
+      },
+      {
+        "title": "MetService发布跨年天气监测 雷暴与晴热高温交替出现",
+        "summary": "气象局针对新年前夕多地发布雷暴监测，科罗曼德尔等地最高气温逼近30摄氏度，部分度假胜地将迎来晴热与阵雨相伴的跨年。",
+        "source": "Stuff / NZ",
+        "url": "https://www.stuff.co.nz/nz-news/361075538/metservice-names-top-new-year-holiday-spots-thunderstorm-watch-issued"
+      },
+      {
+        "title": "北岛塔拉威拉湖黄金蛤阻击战持续 巡查人员遭种族辱骂",
+        "summary": "旨在阻击外来高危入侵物种黄金蛤蔓延的毛利部族巡查人员在作业中遭受语言攻击，地方各界呼吁尊重生物安全防护工作。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/environment/3382809/iwi-trying-to-stop-spread-of-gold-clams-shaken-by-racist-abuse"
+      },
+      {
+        "title": "跨国贩毒集团渗透太平洋岛国 新西兰强化缉毒防控网络",
+        "summary": "有组织犯罪集团正日益将太平洋岛屿开辟为毒品转运走廊，新西兰执法部门正联合区域伙伴重拳切断海上走私通道。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3373089/the-pacific-highway-the-global-fight-against-the-cartels"
+      },
+      {
+        "title": "新西兰创下5600万纽币豪宅成交纪录 揭秘高端地产交易",
+        "summary": "新西兰一处顶级物业以创纪录的5600万纽币完成交割，成为全国有史以来成交价格最高的单套独立住宅。",
+        "source": "Stuff / NZ",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTJhaEZvdkdydnVOeEdNSFZmVl9XNElXbXFYOTRPSDhydEpEQlpFLWdJNXBTTHRoYjhwR2g1aTl2aVJIZkZ3ZU16TG1LTDFGYkRoakdtQW5UdmxxQWVGZGpEb0lKa0JfUjZpOF9KUzU1cFFndWhZMUROSDdMbWlvTzVMd1UzTDNMYkg1OVp3REZjSy1kNGNVLXlRbHpKQ2xDblE3bnF0cms2WDhieVcta1BoYVRVMEhLX2NhVGlIazB6ZDBKTU1sdTc3TGY?oc=5"
+      }
+    ],
+    "china": [
+      {
+        "title": "中方在联合国安理会严厉谴责美军打击古巴 敦促尊重主权",
+        "summary": "中国常驻联合国代表在安理会紧急会议上明确表态，强烈谴责美国对古巴发动的军事打击，指责其肆意破坏地区安全稳定。",
+        "source": "新华网",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wQ2g1N3k5aER5LXd3OE1XV2dJM3AtYlBhdjdCQnNiWU9lZGNRZUZOOGxlTzZxME5OcWFVU1Y3eFJfY1R2ZWpxSmc4aWcwZlZDZDFBQmZ4c3Y1ZFlJWHRXSWtGRVp5V29ZYUxJVTFsenZCSmczQWpfX1lhaFc0QQ?oc=5"
+      },
+      {
+        "title": "广州白云国际机场年旅客吞吐量历史上首次突破9000万人次",
+        "summary": "广州白云国际机场年度客运量迈上全新台阶，成为国内又一家突破9000万人次大关的全球超级航空综合枢纽。",
+        "source": "新快网",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04NzVvS3JKaFNXYi15X3FRYk9yNHFzZlBzLS1pazhPNTMzZ2ctUWlkVldpUUxBWl9YaWFwYXpsRmdmLVp0Z0s0ZUNhTlVnSXJteEI0UFln?oc=5"
+      },
+      {
+        "title": "国务院关税税则委员会公布2027年关税调整方案 促发展惠民生",
+        "summary": "官方解读2027年关税方案，明年起我国将调整部分关键商品关税税目税率，并持续扩大对最不发达国家的零关税待遇。",
+        "source": "水母网",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTHZEOVJGWjdZNW0xeHd4VU9SRTNFVk1zalNDVmpMU3pBQ2pUYzhubnl2Q3FmcTU3S2pwbHdleUtRWFNORFBJTXo2bEtyVXpmMUxyYmtFOVlacEhxSFdyOWVYNUs?oc=5"
+      },
+      {
+        "title": "中央广播电视总台公布2027年羊年春晚四地分会场布局",
+        "summary": "中央广播电视总台正式官宣《2027年春节联欢晚会》四地分会场，南昌、广州等城市入选，各项筹办工作全面启动。",
+        "source": "新华网客户端",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVFwRTVlV0VDSjIzb2tlY2gzNC1tWXd4ZTZDNm1paDYtT3R5WGxNSXFfRFB0UlZ4VElLNnpZbkxXdVNVRW85R29nUXNBQUcxUnZLSU5DSmotQVpWSXlFZGVaZjZSS25jRTdtVmQxNWNNZXpTRnVRWWZOS25YSHFsemdNdGViTDNqbmNpNzh3bUNCN0YzNmpIZEVn?oc=5"
+      },
+      {
+        "title": "受美军袭击古巴领空风险影响 国航取消北京直飞哈瓦那航班",
+        "summary": "因美军空袭古巴后相关空域出现高安全风险，中国国际航空取消了北京飞往哈瓦那的定期客运航班CA865次航程。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379728/air-chinas-cuba-flight-will-not-take-after-all-following-us-strikes-havana"
+      }
+    ],
+    "ai": [
+      {
+        "title": "特朗普警告共和党议员 称强化芯片出口管制法案恐酿冲突",
+        "summary": "美国总统特朗普在私下传达的信息中警告共和党议员，若强推严苛的芯片出口管制法案，可能导致亚太局势走向不可收拾。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      },
+      {
+        "title": "美国国会下月将传唤马斯克与奥特曼等顶级AI巨头高管出席听证",
+        "summary": "美国众议院下属委员会宣布将于2027年2月举行听证会，传唤包括马斯克、扎克伯格及奥特曼在内的领军企业CEO就AI安全作证。",
+        "source": "SCMP",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      },
+      {
+        "title": "小鹏汽车CEO称人形机器人业务利润未来三至四年内或超整车",
+        "summary": "何小鹏在接受采访时预计，随着智能化与硬件架构成熟，旗下人形机器人业务有望在三至四年内创造超越整车制造的利润。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      },
+      {
+        "title": "Anthropic在引发强烈争议后下线扫描设备文件的Claude组件",
+        "summary": "开发者曝光Claude桌面应用包含名为Umber Finch的设备隐秘检测模块，Anthropic在面临间谍软件指控抗议后紧急将其移除。",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      },
+      {
+        "title": "索尼PlayStation被指已动用用户个人账户数据训练AI系统数月",
+        "summary": "索尼近日更新条款被发现已连续数月利用PlayStation主机用户的个人使用数据训练AI模型，引发海量玩家对隐私知情权的抗议。",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      }
+    ]
+  },
+  "en_edition": {
+    "en_editors_note": "Good morning. Geopolitics and technology are colliding head-on today. While Washington faces severe diplomatic backlash at the UN Security Council over air strikes on Cuba, prediction markets face scrutiny over alleged insider trading. In the tech arena, Capitol Hill plans to summon Sam Altman and Elon Musk in February, as chip export restrictions draw sharp debate. Here are today's top stories.",
+    "top_10_news": [
+      {
+        "rank": "01",
+        "category": "World",
+        "headline": "United States Defends Cuba Air Strikes at United Nations Security Council",
+        "summary": "Washington has defended its military strikes against Cuba at an emergency UN Security Council meeting, claiming self-defence. However, the UN Secretary-General, alongside envoys from Beijing and Moscow, condemned the operation as a blatant breach of international law.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "02",
+        "category": "World",
+        "headline": "Prediction Market Bets Ahead of Cuba Strikes Trigger Serious Insider Trading Concerns",
+        "summary": "Analytics firms revealed that dozens of newly created accounts placed seventeen thousand dollars in bets anticipating US strikes on Cuba hours before the attack. The timely wagers have prompted urgent calls to investigate potential leaks of classified intelligence.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
+      },
+      {
+        "rank": "03",
+        "category": "Tech & AI",
+        "headline": "Donald Trump Cautions Lawmakers Over Drastic Expansion of Semiconductor Export Controls",
+        "summary": "President Donald Trump privately cautioned Republican lawmakers against passing sweeping semiconductor export controls. Trump warned that overly aggressive statutory restrictions on microchip trade could escalate geopolitical friction across the Asia-Pacific region beyond repair.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      },
+      {
+        "rank": "04",
+        "category": "Tech & AI",
+        "headline": "United States Congress Summons Sam Altman and Elon Musk for Artificial Intelligence Hearings",
+        "summary": "A United States House committee announced plans to summon tech leaders including Sam Altman, Elon Musk, and Mark Zuckerberg to testify in February 2027. Lawmakers intend to question executives rigorously regarding safety frameworks and catastrophic model risks.",
+        "source": "SCMP",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      },
+      {
+        "rank": "05",
+        "category": "World",
+        "headline": "Democratic Lawmakers Move to Restrict Military Action on Cuba Through War Powers",
+        "summary": "Senior Democrats in Congress expressed profound frustration over the White House bombing campaign in Cuba. Party leadership pledged to introduce a war powers resolution once taking control of both chambers to curb executive military spending in the Caribbean.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "06",
+        "category": "Tech & AI",
+        "headline": "Anthropic Pulls Local File Scanner from Claude Desktop Application After Developer Outcry",
+        "summary": "Anthropic abruptly disabled a background inspection module known as Umber Finch from its Claude desktop client. The developer community discovered the tool scanning local system files without clear consent, triggering severe backlash and allegations of spyware-like surveillance.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      },
+      {
+        "rank": "07",
+        "category": "Tech & AI",
+        "headline": "Sony PlayStation Faces Privacy Backlash Over Undisclosed Artificial Intelligence Account Training",
+        "summary": "Gamers have voiced outrage after an update revealed Sony quietly used personal PlayStation account data to train artificial intelligence models over several months. Privacy advocates argue users were denied proper disclosure and straightforward mechanisms to opt out.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      },
+      {
+        "rank": "08",
+        "category": "World",
+        "headline": "American and Canadian Astronauts Complete Six-Hour Spacewalk to Restore Station Cooling",
+        "summary": "Astronauts from the United States and Canada successfully completed a six-and-a-half-hour spacewalk outside the International Space Station. The crew replaced an external pump assembly, fully restoring a critical cooling loop essential for orbiting laboratory systems.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+      },
+      {
+        "rank": "09",
+        "category": "New Zealand",
+        "headline": "New Zealand Bolsters Pacific Maritime Network Against Infiltrating International Drug Cartels",
+        "summary": "Organised crime syndicates are increasingly converting Pacific island nations into maritime transshipment hubs for illicit narcotics. In response, New Zealand authorities are deepening coordination with regional partners to intercept high-seas trafficking routes before shipments reach domestic shores.",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3373089/the-pacific-highway-the-global-fight-against-the-cartels"
+      },
+      {
+        "rank": "10",
+        "category": "World",
+        "headline": "Over Five Thousand Seven Hundred Migrants Perished Along Atlantic Route in 2026",
+        "summary": "A humanitarian monitoring organisation reported that more than five thousand seven hundred migrants died during 2026 attempting to reach Spain via perilous Atlantic maritime corridors, highlighting the relentless toll of regional border enforcement and perilous sea crossings.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss"
+      }
+    ]
+  }
+}
