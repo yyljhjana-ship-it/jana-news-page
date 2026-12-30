@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-31",
+  "display_date_zh": "2026-12-31 星期四",
+  "display_date_en": "Thursday, 31 December 2026",
+  "generated_at": "NZT · 晨间早报",
+  "greeting_zh": "早安！今天是2026年12月31日，星期四，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
+  "greeting_en": "Good morning! Today is Thursday, 31 December. Here is your synced 10-story English morning briefing.",
+  "zh_editors_note": "大家早上好。今天是2026年最后一天。美军空袭古巴引发多国关注，拉美局势急剧升级；与此同时，网络安全领域也拉响警报，谷歌Gemini源代码遭窃引发FBI介入调查。从实体冲突到人工智能领域的暗战，安全与规则正在成为全球瞩目的焦点。祝您新年快乐！",
+  "zh_news": {
+    "world": [
+      {
+        "title": "古巴总统强硬回应美军袭击：决不在帝国面前屈膝",
+        "summary": "古巴总统迪亚斯-卡内尔在美军空袭哈瓦那造船厂两天后发表讲话，表示古巴不会屈服于压力。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "俄乌冲突持续：双方在新年停火前发动致命空袭",
+        "summary": "尽管计划进行大规模战俘交换，俄乌双方仍于停火前夕在境内互相对目标发动致命打击。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "莫桑比克发生暴力袭击：主教称逾30名基督徒遭斩首",
+        "summary": "莫桑比克近期发生的暴力袭击造成严重伤亡，引发了国际社会的强烈谴责。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Snapchat所有方达成5亿美元儿童安全和解协议",
+        "summary": "Snapchat公司同意实施包括每日屏幕时间限制在内的多项安全功能，以解决儿童安全诉讼。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "德国建筑坍塌致8人死亡，警方正调查起火原因",
+        "summary": "德国发生一起建筑坍塌事故导致8人遇难，其中包括一名7岁女童，警方正在调取监控录像调查起火细节。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "博科圣地袭击乍得军队：56名士兵牺牲",
+        "summary": "乍得军方表示，博科圣地武装分子在乍得湖地区发动袭击，造成56名士兵死亡、145人受伤。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+      },
+      {
+        "title": "厄尔尼诺现象肆虐：全球气温升幅再次突破2度",
+        "summary": "受破纪录的厄尔尼诺气候影响，全球气温再次回升至工业化前水平的2度以上，多地遭遇洪水与干旱。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific"
+      },
+      {
+        "title": "德国公开质疑美国对古巴军事袭击的合法性",
+        "summary": "德国政府表示，美国此前对古巴目标的军事打击缺乏国际法依据，立场受到多国关注。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss"
+      },
+      {
+        "title": "特朗普会见盟友承诺推动古巴“实现自由”",
+        "summary": "在美军空袭古巴次日，特朗普在会见拉美盟友时誓言要将共产主义驱逐出西半球。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+      },
+      {
+        "title": "蒙古国确立11岁男童为最高藏传佛教领袖",
+        "summary": "蒙古国为一名11岁男童举行坐床礼，认定其为藏传佛教精神领袖，此举遭到中国方面不满与批评。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+      }
+    ],
+    "nz": [
+      {
+        "title": "2027年新年授勋名单公布：七人获封爵士与女爵",
+        "summary": "共有182名新西兰人在2027年新年授勋中受表彰，包括著名体育界人士及商业领袖。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/community/3386728/2027-new-year-honours-seven-new-zealanders-named-knights-and-dames"
+      },
+      {
+        "title": "南坎特伯雷发生严重车祸：一人在医院不治身亡",
+        "summary": "圣诞节期间在奥拉里发生的一起迎面相撞车祸导致一人伤重不治，另有三人伤势严重。",
+        "source": "Stuff / NZ",
+        "url": "https://www.stuff.co.nz/nz-news/361075776/man-dies-after-boxing-day-head-crash-south-canterbury"
+      },
+      {
+        "title": "跨年倒计时预警：新西兰多地迎来大风天气",
+        "summary": "气象部门针对新年夜发布大风预警，提醒民众在户外庆祝活动时关注极端天气变化。",
+        "source": "Stuff / NZ",
+        "url": "https://www.stuff.co.nz/nz-news/361075768/new-years-eve-wind-watch-issued-kiwis-prepare-welcome-2027"
+      },
+      {
+        "title": "西梅尔顿山火蔓延：超过52栋建筑被标记为危房",
+        "summary": "西梅尔顿发生严重山火，紧急服务部门正调查起火点，目前已有52处受灾建筑被禁止进入。",
+        "source": "Google News NZ",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0xDWDVRY0NLMDM5R19Rek55cDREVHdXV1ZmQU9LU0dpSEFDWUdNNTZPeUdMYVpHejAwT1JLZW1OajBxTkxTYThRUl92b1ZBbWJwc0N1V2lNRWQ1T3RhMTlDLVl4aGk4SThjckhYOC1Jb3FZRXJmT1V4TnY2VGhvOFpQYjVxVW9OYVhYZVhkRURYaFFRMUlCQ2tOUXowRHlPNUxOZXJrN3pFaUhIMFVPbXh3?oc=5"
+      },
+      {
+        "title": "新普利茅斯发生武装抢劫未遂案，警方逮捕一名男子",
+        "summary": "新普利茅斯发生一起持械抢劫未遂事件，警方随后控制了该名受伤嫌疑人，现场道路一度封锁。",
+        "source": "Google News NZ",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZzgyZWZJbTl6VFRSalpPSXRsV19STDRVbmxKMmpSZmNKZzJxUzN5LWI2bHdfWVh5WHhmMERoM2hOdU5uNUVXXzBMVUdfaHpvNGU1UDRlTGVMNGljQ3NITlNWLW16TVY0S1ZYbDhsTkp2VmVlZzhfOUcxR0paX1VXVEJZZzY1UHRDS050elNMdnA0MzdZWXJLbE16OEtsUTVwWnZrWmZ2R1BhLWtBTnRqb1FFZnlDQkk?oc=5"
+      }
+    ],
+    "china": [
+      {
+        "title": "国务院公布反间谍法实施条例，明年2月1日起施行",
+        "summary": "中国国务院公布《中华人民共和国反间谍法实施条例》，将细化间谍行为认定，并于2027年2月1日起施行。",
+        "source": "观察者网",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jb05vUm5LN3RtRUxpd3ZGTjhrMHUzMzNjTl9WdGNFS1UxZTFub21vVktLNEx1UEgtM3dwY3hCTGRWcW9wY1NVOWd4ME0tTWNQTGhXTUJkdEZGNDNBTWs3a1EwYzc2Zw?oc=5"
+      },
+      {
+        "title": "元旦消费回暖：入境游升温带动冬日经济增长",
+        "summary": "随着元旦假期到来，年宵花市场与入境旅游消费升温，展现出中国冬日经济的蓬勃活力。",
+        "source": "央视网",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iM0Y5WXc1b0FNZW5lWVRaazViY2NmM09jLU81bjBQbDVyczFEX282WW5QVlFIVUJPNTlfQWxRbHRoMUp5eHQwUXBwRXo1VWtLQThzaXRXZjYwT3VSR2Jib1p3ZG5leEtzYXZ6aUJzXzJweTRscm9UNQ?oc=5"
+      },
+      {
+        "title": "气象局发布寒潮预警，中东部局地降温超12度",
+        "summary": "中国气象局预警元旦期间将有冷空气南下，全国中东部地区将出现大风降温，部分地区降幅可达12℃以上。",
+        "source": "中国新闻网",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zMHBpc3FONzR3LWdKY0Y0V0pQMTNaTFdKSHdPcVBDYVZYUzBrQ0VCMWtLdWlPSHFrUEcza0xVbDBKbWhqYnhnRlRrRExYcW5hM01UUkRBVmtOcWVHMEgySzdxcEJzNXZDb0dPNDNBel9RSDZ6NVRuZUxWamM0QQ?oc=5"
+      },
+      {
+        "title": "元旦假期铁路运输开启，深圳预计发送超170万人次",
+        "summary": "铁路部门进入元旦假期运输高峰，各地纷纷增开列车以保障旅客出行需求，深圳铁路客流预计大幅增长。",
+        "source": "21财经",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRFBqZE1hU0pLMHpYWnV2LUpnZG5BRnRMajdyVzBiZUVEb3JJSGowLTR3d01DYnBmZll3aU5sbEZEeHFqeWRUYVFwTkRYaDhKcFNGa1Y1THlJeXFCeExzbVpkNHBlOXViNjYwZzh0WGlyQ0RDUkhPSWI4ZzdWcjliOURnV01TTEFyQ3lPdw?oc=5"
+      },
+      {
+        "title": "特朗普与普京通话，谈论俄乌战事及战俘交换",
+        "summary": "特朗普表示与普京就俄乌局势通话，双方均表达了寻求持久与和平解决该冲突的意愿。",
+        "source": "8world",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjBCM2hwSkxyZFRWSG1BZlpiS25Ibk1ZMFp3cmE3bkl4QVBmby03Rmx3dVFKc0JaSm9fSHFJRzVRUno1Q1QzeVlxZkxTbTZuU0hDUDBWbFhkWjNZdTZxMlBTQzhLZUhPVWdMS18ybEU1Q3d6STJRRnVVMkdsRURFWGtiTUJNekppVWo4TFVrcjRZNURjQVZkSEhWZG5kQmZsR3NPXzdkcGlvMUF3aHBYNA?oc=5"
+      }
+    ],
+    "ai": [
+      {
+        "title": "小鹏汽车CEO：人形机器人业务利润未来将超整车",
+        "summary": "小鹏汽车创始人何小鹏表示，预计人形机器人业务在未来三至四年内，其盈利能力将超过汽车制造业务。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      },
+      {
+        "title": "谷歌为Gemini设置围栏，防止其削弱加密体系",
+        "summary": "谷歌正为旗下AI模型增加防护措施，旨在限制其在处理加密相关任务时可能造成的安全隐患。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      },
+      {
+        "title": "亚太地区拉响网络安全警报，疑似AI辅助黑客攻击蔓延",
+        "summary": "亚太地区年末遭遇高等级网络安全威胁，包括中国支付领域在内的多起AI辅助攻击导致个人信息泄露。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      },
+      {
+        "title": "FBI介入调查谷歌Gemini AI代码遭窃案件",
+        "summary": "据报道，FBI正在调查一起针对谷歌的黑客攻击，该事件导致部分Gemini AI模型源代码被窃。",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      },
+      {
+        "title": "加州立法保障消费者权利，赋予民众对话真人权",
+        "summary": "加州即将推行新法，保障用户在面对自动化客服系统时，拥有要求转接至人类职员的合法权利。",
+        "source": "Hacker News",
+        "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+      }
+    ]
+  },
+  "en_edition": {
+    "en_editors_note": "Good morning. As 2026 draws to a close, geopolitical tensions are surging following US military strikes on targets in Cuba, drawing international criticism. Meanwhile, cybersecurity takes centre stage after the FBI launched an investigation into the theft of Google's Gemini AI source code. From military conflict to artificial intelligence, security and governance remain the world's top concerns as we head into the new year.",
+    "top_10_news": [
+      {
+        "rank": "01",
+        "category": "Tech & AI",
+        "headline": "FBI Launches Investigation into Theft of Google Gemini AI Source Code",
+        "summary": "Federal investigators in the United States have opened an inquiry into a high-profile cyber attack against Google. The breach reportedly resulted in the theft of proprietary source code powering the company's flagship Gemini artificial intelligence models.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      },
+      {
+        "rank": "02",
+        "category": "World",
+        "headline": "Cuban President Defiantly Rejects US Pressure Following Havana Military Airstrikes",
+        "summary": "Cuban President Miguel Díaz-Canel has delivered a resolute address following American airstrikes on a Havana shipyard. He declared that Cuba will never bow to imperialist pressure, as diplomatic tensions across the Western Hemisphere escalate sharply.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "03",
+        "category": "World",
+        "headline": "Global Temperatures Exceed Two Degrees Threshold Amid Record El Niño Event",
+        "summary": "Driven by an unprecedented El Niño weather pattern, global average temperatures have once again surged more than two degrees Celsius above pre-industrial levels. Severe floods and intense droughts continue to devastate communities worldwide.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific"
+      },
+      {
+        "rank": "04",
+        "category": "World",
+        "headline": "Deadly Airstrikes Escalate Across Ukraine and Russia Before New Year Ceasefire",
+        "summary": "Both Ukrainian and Russian forces launched lethal strikes against targets within each other's territory on the eve of a planned New Year ceasefire. The exchange of fire comes despite preparations for a major prisoner swap.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "05",
+        "category": "Tech & AI",
+        "headline": "Google Implements Safeguards to Prevent Gemini AI Securing Cyber Attack Capabilities",
+        "summary": "Google is introducing stringent new guardrails to its Gemini artificial intelligence system. The security measures aim to prevent the AI model from being manipulated to compromise modern cryptographic protocols or undermine critical data security frameworks.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      },
+      {
+        "rank": "06",
+        "category": "World",
+        "headline": "Germany Questions Legality of US Military Airstrikes Targeted at Cuba",
+        "summary": "The German government has publicly questioned the legal justification under international law for recent American strikes against Cuban targets. Berlin's official statement highlights growing concern among Western allies regarding Washington's unilateral military action in the region.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss"
+      },
+      {
+        "rank": "07",
+        "category": "New Zealand",
+        "headline": "Seven Knighted as 2027 New Year Honours List Recognises 182 New Zealanders",
+        "summary": "A total of 182 New Zealanders have been honoured in the 2027 New Year Honours list. Seven prominent figures received knighthoods and damehoods in recognition of outstanding contributions to sport, business, and community service.",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/community/3386728/2027-new-year-honours-seven-new-zealanders-named-knights-and-dames"
+      },
+      {
+        "rank": "08",
+        "category": "Tech & AI",
+        "headline": "XPeng Chief Expects Humanoid Robotics Profit to Surpass Automotive Business",
+        "summary": "XPeng founder He Xiaopeng forecasts that the electric vehicle manufacturer's humanoid robotics division will outperform its core automotive manufacturing business in profitability within three to four years, signalling a strategic shift towards advanced AI hardware.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      },
+      {
+        "rank": "09",
+        "category": "World",
+        "headline": "Snapchat Owner Agrees 500 Million Dollar Settlement Over Child Safety Lawsuits",
+        "summary": "Snap Inc has agreed to pay 500 million US dollars and implement mandatory daily screen-time limits to resolve legal claims. The historic settlement addresses allegations that the platform failed to adequately protect underage users.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "10",
+        "category": "Tech & AI",
+        "headline": "California Law Guarantees Right to Speak with Human Customer Support Staff",
+        "summary": "New legislation in California grants consumers the legal right to bypass automated customer service systems and request direct transfer to human representatives. The law aims to curb frustration caused by AI-driven automated response platforms.",
+        "source": "Hacker News",
+        "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+      }
+    ]
+  }
+}
