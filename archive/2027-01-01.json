@@ -1,0 +1,254 @@
+{
+  "date": "2027-01-01",
+  "display_date_zh": "2027-01-01 星期五",
+  "display_date_en": "Friday, 01 January 2027",
+  "generated_at": "NZT · 晨间早报",
+  "greeting_zh": "早安！今天是2027年1月1日，星期五，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
+  "greeting_en": "Good morning! Today is Friday, 01 January. Here is your synced 10-story English morning briefing.",
+  "zh_editors_note": "新的一年从地缘与技术的双重震荡开局。美伊局势骤紧推升油价，美国对中国汽车筑起新禁令；而在人工智能领域，OpenAI巨额亏损与算力租赁洗牌，让狂热资本直面商业化现实。安全底线与真实收益，正成为全球各界的新考量。",
+  "zh_news": {
+    "world": [
+      {
+        "title": "美伊紧张局势再度骤然升温 伊朗警告全副武装国际油价跳涨逾6%",
+        "summary": "据报道特朗普正在权衡对伊朗采取重大打击行动，伊朗军方表态已做好全面迎击准备，国际原油价格受局势冲击大幅跳涨逾6%。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "特朗普正式签署新立法 禁止中国制造汽车进入美国本土市场",
+        "summary": "特朗普签署华盛顿数十年来针对汽车产业的最重大举措，出于国家安全与本土就业考量，全面禁止中国汽车进入美国市场。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "新墨西哥州公布特别调查报告 揭露爱泼斯坦牧场贩运英国女性恶行",
+        "summary": "新墨西哥州立法调查委员会公布首份州级特别报告，严厉抨击过往执法漏洞，披露爱泼斯坦曾利用性犯罪登记漏洞贩运一名英国女性。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "土耳其一辆载客跨年旅游大巴翻落山坡 酿23人死亡25人受伤",
+        "summary": "一辆原定开往格鲁吉亚参加新年庆祝活动的旅游大巴在土耳其境内失控，坠入50米深的斜坡，造成至少23人遇难、25人受伤。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "半岛电视台摄像师在苏丹遭无人机空袭身亡 媒体安全引发严正抗议",
+        "summary": "半岛电视台摄像师哈桑在苏丹加达里夫市一家酒店遭遇的无人机空袭中丧生，当地随后发生多起爆炸，引发国际新闻界高度关注与抗议。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "澳大利亚超市巨头Woolworths披露网络攻击损失达6.47亿美元",
+        "summary": "澳大利亚零售巨头Woolworths表示，黑客近期侵入其内部系统后关闭网站，该起严重网络攻击已给公司造成高达6.47亿美元的巨额损失。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "利比里亚加大对可卡因走私打击力道 前副总统因涉毒被勒令还押入狱",
+        "summary": "随着利比里亚在2026年查获多批重特大走私毒品并加大整肃力度，该国前副总统因面临毒品走私指控已被司法部门正式下令收监入狱。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "尼日尔军政府下达限期驱逐令 数万阿拉伯游牧少数民族被迫流亡出逃",
+        "summary": "尼日尔军政府以指控涉恐为由要求特定阿拉伯游牧族群限期离境，数万马哈米德阿拉伯人赶在最后期限前逃离，人权组织警告或引发无国籍危机。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+      },
+      {
+        "title": "喀麦隆演唱会入场通道突发严重踩踏惨剧 致至少21人死亡31人受伤",
+        "summary": "法国知名说唱歌手在喀麦隆首都雅温得举行演唱会前，数千名等待入场的歌迷涌向狭小检票通道引发踩踏，造成至少21人死亡、31人受伤。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+      },
+      {
+        "title": "巴拿马前总统马蒂内利因受贿洗钱罪名成立 被正式判处10年监禁",
+        "summary": "巴拿马前总统马蒂内利因在2009至2014年执政期间收受巴西建筑巨头贿赂并进行洗钱犯罪，被当地法院正式判处10年监禁。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss"
+      }
+    ],
+    "nz": [
+      {
+        "title": "经历连续两年下行低迷 新西兰各界展望2027年宏观经济能否迎来转机",
+        "summary": "新西兰经济历经2025与2026年艰难调整后步入2027年，市场与经济学界普遍聚焦央行降息效应释放，评估通胀受控后经济复苏的时间节点。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/business/3377595/is-2027-the-year-the-economy-gets-better"
+      },
+      {
+        "title": "奥马鲁正式解除大肠杆菌饮用水煮沸警报 怀塔基市议会排查系统失误",
+        "summary": "因水样检测异常而在奥马鲁持续近一周的饮水限制已被解除，怀塔基市议会确认水中余氯保持在正常范围，正对自身检测系统的准确性展开审查。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/regions_otago/3394932/waitaki-district-council-questions-reliability-of-own-water-testing-system-after-e-coli-readings"
+      },
+      {
+        "title": "强降雨伴随大风席卷北岛南部地区 塔拉鲁阿山脉降雨量或达140毫米",
+        "summary": "气象部门对新西兰南部及北岛南部发布恶劣天气监测，首都惠灵顿迎来狂风暴雨跨年，塔拉鲁阿山脉在元旦当天的累积降雨量预计可达140毫米。",
+        "source": "Stuff / NZ",
+        "url": "https://www.stuff.co.nz/nz-news/361075977/windy-wet-welcome-new-year-wellington"
+      },
+      {
+        "title": "奥克兰迎完美夜空燃放半吨烟花跨年 基督城出于火灾安全取消汇演",
+        "summary": "新西兰各地迎接2027新年，奥克兰天空塔在绝佳天气下燃放半吨烟花庆祝，而基督城则因近期山火灾害及严峻火险隐患全面取消跨年烟火秀。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/community/3390739/auckland-to-ring-in-2027-with-half-a-tonne-of-fireworks-christchurch-cancels-nye26-display"
+      },
+      {
+        "title": "新西兰最年长二战老兵休·鲍威尔逝世 享年108岁高龄",
+        "summary": "曾参与第二次世界大战的新西兰最长寿男性老兵休·布鲁斯·鲍威尔与世长辞，享年108岁，老人直到两年前才正式停止独自驾车。",
+        "source": "Stuff / NZ",
+        "url": "https://www.stuff.co.nz/nz-news/361075979/new-zealands-oldest-man-dies-aged-108"
+      }
+    ],
+    "china": [
+      {
+        "title": "国家主席习近平发表2027年新年贺词 强调经济韧性并聚焦党代会目标",
+        "summary": "中共中央总书记、国家主席习近平发表二〇二七年新年贺词，肯定中国经济强劲韧性，强调全军向世界一流军队迈进，并展望即将召开的中共全国代表大会。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/politics/article/3379986/new-years-speech-xi-focuses-china-key-communist-party-congress"
+      },
+      {
+        "title": "中华人民共和国国家消防救援人员法公布 2027年元旦起正式施行",
+        "summary": "全国人大常委会正式公布国家消防救援人员法，自2027年1月1日起施行，通过国家立法全面强化消防救援人员的职业保障、优抚待遇与正规化建设。",
+        "source": "新华网",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZdlJteVVvaXFFVl93eTA5YjlCVDZHTXhDa05ubXNpc091YkM1TkdIWGdMR1Fyd003c2ROYlhsX2xEMS1VZFMxOUhqdnBicTliUno5TTJzUndFMmdpRVhvSzZIWEl2cFJGM3ZsVUhDZC1aNWRfZkwwN3gtMHJqekE?oc=5"
+      },
+      {
+        "title": "香港港安医院电脑系统遭入侵受损超预期 逾160万份就诊资料受波及",
+        "summary": "香港港安医院披露上月网络入侵事故波及范围远超此前预期，两家分院分别有64.6万与96.5万份个人资料被泄露，特区医务卫生局对此高度关切。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/hong-kong/society/article/3379990/adventist-hospital-breach-larger-thought-646000-and-965000-records-hit"
+      },
+      {
+        "title": "上海交通执法部门集中约谈十家重点网约车平台 严查接驾超时保障运力",
+        "summary": "上海市交通主管部门对滴滴等10家重点网约车和聚合平台进行集中约谈，要求在元旦假期严格压降派单等待与接驾时间，强化节日大客流交通运力保障。",
+        "source": "新华网",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pRE5nbE85dmpBc2VPTm5qWldQQUZXdFgwTWhxSFZ0N19DN3ZQOENLVUdhcERNVDdyLW43TncxelZIN0xQOERjclFxc3dzYzRiM0Z3UnNab1ZSN0dTalU3TTF6YjVyaXVUYVV4MWNPTEtya0VhS3dmclpmTEpoRlk?oc=5"
+      },
+      {
+        "title": "鸿茅药酒旧案当事医生谭秦东因病去世 跨省抓捕争议再度引发舆论反思",
+        "summary": "曾因发文质疑鸿茅药酒而遭跨省抓捕并引发全网关注的广州医生谭秦东因病逝世，中国社交网络涌入大量悼念，并重新引发对法治与监管的深刻讨论。",
+        "source": "BBC中文",
+        "url": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "ai": [
+      {
+        "title": "技术研究指ChatGPT桌面端绕过隐私保护 关闭状态下仍上传本地代码",
+        "summary": "独立安全测试揭示ChatGPT桌面客户端存在隐私机制漏洞，即使在用户明确关闭模型训练与数据分析权限的情况下，系统依然向云端静默上传本地代码。",
+        "source": "Hacker News",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      },
+      {
+        "title": "Meta首席AI主管私下贬低人类录音遭曝光 迅速公开发文致歉澄清",
+        "summary": "Meta首席AI主管汪滔在私下讨论中称人类“愚蠢”的录音遭泄露，引发行业震动，随后其公开致歉并澄清该言论被断章取义，原意是在探讨AI挑衅性情景。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+      },
+      {
+        "title": "英伟达扶持的新型算力租赁商急剧扩张 2027年或迎残酷流动性大考",
+        "summary": "依赖英伟达资金与GPU支持发展壮大的新型云算力租赁企业在2026年激增，但随着前沿基础设施整合与融资收紧，业界预测2027年该领域将迎艰难洗牌。",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      },
+      {
+        "title": "OpenAI单季度亏损超竞对历史总和 顶住巨额资金压力推进公开上市",
+        "summary": "财务分析报告显示OpenAI在短短3个月内的亏损额已超过Anthropic创立以来的历史总亏损，但在庞大基建开支重压下，公司仍计划积极推进首次公开募股。",
+        "source": "Hacker News",
+        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+      },
+      {
+        "title": "特朗普正式签署联邦法案 禁止预测市场设立涉战争伤亡与恐怖主义投注",
+        "summary": "美国白宫宣布总统已签署新立法，授权商品期货交易委员会进一步收紧监管，严禁Kalshi与Polymarket等预测市场平台提供涉及战争、死亡与恐怖袭击的合约。",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+      }
+    ]
+  },
+  "en_edition": {
+    "en_editors_note": "The new year opens with twin shocks across global politics and artificial intelligence. Mounting US-Iran friction has sent oil prices soaring, while Washington bars Chinese vehicles. Meanwhile, OpenAI’s surging losses and a looming shakeout among GPU cloud providers remind markets of harsh commercial realities. Across boardrooms and capitals, national security and fiscal discipline are taking centre stage.",
+    "top_10_news": [
+      {
+        "rank": "01",
+        "category": "World",
+        "headline": "US-Iran Tensions Escalate Sharply as Crude Oil Surges Over 6%",
+        "summary": "Donald Trump is weighing decisive strikes against Iran, prompting Tehran’s armed forces to declare full combat readiness. The sudden escalation sent global crude oil prices jumping by more than 6% as energy markets braced for immediate disruptions.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "02",
+        "category": "World",
+        "headline": "Trump Signs Legislation Imposing Sweeping Ban on Chinese Vehicles in US",
+        "summary": "President Donald Trump has formally signed a landmark bill banning all Chinese-made motor vehicles from entering the American domestic market. The White House cited critical national security risks and the urgent protection of domestic manufacturing jobs for the ban.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "03",
+        "category": "Tech & AI",
+        "headline": "OpenAI Pushes for IPO Despite Single-Quarter Losses Eclipsing Anthropic Total",
+        "summary": "Fresh financial disclosures reveal OpenAI lost more money in just three months than rival Anthropic has burnt throughout its entire history. Despite spiralling infrastructure expenditures, the artificial intelligence firm is pressing forward with plans for a stock market flotation.",
+        "source": "Hacker News",
+        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+      },
+      {
+        "rank": "04",
+        "category": "Asia-Pacific",
+        "headline": "Xi Jinping Emphasises Economic Resilience and Party Goals in New Year Address",
+        "summary": "Chinese President Xi Jinping delivered his 2027 New Year address, praising the nation's economic resilience amidst external headwinds. Xi reaffirmed Beijing’s commitment to modernising the armed forces and looked ahead to the key targets of the upcoming Communist Party congress.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/politics/article/3379986/new-years-speech-xi-focuses-china-key-communist-party-congress"
+      },
+      {
+        "rank": "05",
+        "category": "Tech & AI",
+        "headline": "Security Flaw Allows ChatGPT Desktop Client to Upload Code Without Permission",
+        "summary": "Independent cyber researchers have discovered that the ChatGPT desktop app continues to upload users' local code to cloud servers. The silent data transmissions occur even when individuals explicitly disable model training and data analysis within their client privacy settings.",
+        "source": "Hacker News",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      },
+      {
+        "rank": "06",
+        "category": "World",
+        "headline": "Australian Retailer Woolworths Discloses $647 Million Loss from Major Cyberattack",
+        "summary": "Australian supermarket group Woolworths has revealed that a severe cyberattack caused an estimated $647 million in total damage. Hackers infiltrated internal corporate systems and forced the retail giant to pull down its core websites, severely disrupting regional retail operations.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "07",
+        "category": "Tech & AI",
+        "headline": "Trump Bans Prediction Markets from Offering Contracts on War and Terror",
+        "summary": "The White House has enacted federal legislation barring prediction platforms such as Kalshi and Polymarket from hosting contracts tied to military casualties or acts of terrorism. The measure expands regulatory oversight to prevent public wagering on violent geopolitical catastrophes.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+      },
+      {
+        "rank": "08",
+        "category": "New Zealand",
+        "headline": "New Zealand Seeks Economic Turning Point Following Two Years of Downturn",
+        "summary": "After weathering a protracted economic slump throughout 2025 and 2026, New Zealand enters 2027 hoping for an overdue recovery. Economists and businesses are closely monitoring whether central bank interest rate cuts will successfully stimulate domestic demand as inflation moderates.",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/business/3377595/is-2027-the-year-the-economy-gets-better"
+      },
+      {
+        "rank": "09",
+        "category": "Asia-Pacific",
+        "headline": "Hong Kong Adventist Hospital Hack Exposes Over 1.6 Million Patient Records",
+        "summary": "Hong Kong Adventist Hospital announced that a recent cyber intrusion breached 1.6 million patient files across two medical campuses. Health authorities have expressed grave concern over the incident, which exposed sensitive personal data far beyond initial containment estimates.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/hong-kong/society/article/3379990/adventist-hospital-breach-larger-thought-646000-and-965000-records-hit"
+      },
+      {
+        "rank": "10",
+        "category": "Tech & AI",
+        "headline": "Nvidia-Backed Cloud Compute Renters Face Crucial Liquidity Test in 2027",
+        "summary": "Emerging cloud providers that expanded rapidly by leasing Nvidia processors now face a severe liquidity squeeze in 2027. Slower funding rounds and rising infrastructure consolidation threaten to trigger an intense shakeout among specialised artificial intelligence compute startups.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      }
+    ]
+  }
+}
