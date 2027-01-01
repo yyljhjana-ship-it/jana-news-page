@@ -1,0 +1,254 @@
+{
+  "date": "2027-01-02",
+  "display_date_zh": "2027-01-02 星期六",
+  "display_date_en": "Saturday, 02 January 2027",
+  "generated_at": "NZT · 晨间早报",
+  "greeting_zh": "早安！今天是2027年1月2日，星期六，为您播报今日全球、新西兰、中国及AI科技新闻早报。",
+  "greeting_en": "Good morning! Today is Saturday, 02 January. Here is your synced 10-story English morning briefing.",
+  "zh_editors_note": "新年伊始，全球秩序与技术治理同步收紧。特朗普对加拿大汽车开征百分之三十五关税，并在伊朗问题上暂缓动武。与此同时，全美多州强力监管AI深度伪造，Anthropic亦曝出数据外泄。从地缘贸易摩擦到算法合规壁垒，实体与数字层面的安全边界正在被全面重塑。",
+  "zh_news": {
+    "world": [
+      {
+        "title": "特朗普宣布对加拿大汽车征税35% 重燃双边贸易争端",
+        "summary": "美国将加拿大客车及零部件关税由25%上调至35%，此举再度激化美加贸易争端，但低于此前关税翻倍的威胁。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+      },
+      {
+        "title": "俄乌新年停火期间再次交换战俘 停火协议总体维持",
+        "summary": "俄乌两国在为期48小时的新年停火期间继续交换战俘。尽管双方均指控对方有违规行为，停火协议目前总体上仍得到维持。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "劳尔·卡斯特罗发表新年讲话 坚信古巴能战胜一切难关",
+        "summary": "古巴前领导人劳尔·卡斯特罗在美军空袭哈瓦那后首次公开发声，坚信古巴人民能克服一切障碍；此前特朗普预测其家族将离开古巴。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+      },
+      {
+        "title": "特朗普改口称近期无意对伊动武 伊朗警告已全副武装",
+        "summary": "在德黑兰警告已全副武装应对侵略后，特朗普表示目前没有针对伊朗的迫降军事打击计划，但指责伊朗行径不当。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "刚果民主共和国政府与叛军达成停火 协助遏制埃博拉疫情",
+        "summary": "刚果（金）政府与东部叛乱组织达成一项为期一个月的“人道主义”停火协议，以便在冲突地区应对致命的埃博拉疫情蔓延。",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+      },
+      {
+        "title": "印控克什米尔偏远村庄遭遇严重雪崩 致至少65人遇难",
+        "summary": "印度官员证实，印控克什米尔古雷兹山谷偏远村庄遭遇特大雪崩掩埋，通信中断数日后才传出灾情，已致至少65人死亡。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+      },
+      {
+        "title": "印度尼西亚多省元旦暴发洪涝与滑坡 至少5人遇难",
+        "summary": "印度尼西亚至少六个省份在新年元旦遭遇严重暴雨引发的洪涝和滑坡灾害，官方确认目前已有至少5人不幸遇难。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss"
+      },
+      {
+        "title": "以色列坦克在2027年首日挺进叙利亚南部瓦迪拉卡德",
+        "summary": "据半岛电视台报道，以色列地面装甲部队在2027年元旦当天挺进叙利亚南部德拉省的瓦迪拉卡德地区展开军事行动。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss"
+      },
+      {
+        "title": "荷兰首迎新年烟花禁令引发多地骚乱 鹿特丹数十人被捕",
+        "summary": "荷兰在推行首个全面跨年烟花禁令期间发生多起街头冲突，鹿特丹有人使用烟花袭击巡警，警方随后逮捕数十名涉案人员。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss"
+      },
+      {
+        "title": "黎巴嫩贝鲁特爆发抗议冲突 24名军警人员受伤两人被捕",
+        "summary": "黎巴嫩军方通报，贝鲁特发生与真主党支持者有关的街头抗议活动并演变为暴力冲突，导致24名士兵和安全人员受伤，2人被捕。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss"
+      }
+    ],
+    "nz": [
+      {
+        "title": "新西兰警方服务器检测到可疑活动 多项应用紧急下线",
+        "summary": "新西兰警方服务器近期监测到异常网络入侵迹象，技术部门已紧急将多个关联警务应用系统脱网下线排查防范。",
+        "source": "Stuff",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekVib0cya1UtcEc0OHUtWllxSWlQalNjUUFIUzhOUDZadnA5NDV4ejd3WFRFTGtPTjQzRlFXekFuMDdRbEpKZzdjZFpBNGdHbHFveEsyNnNueGE3TnhURnBobU12RVdPSkRfNkdSSXB4T0c2N0pKc09vVE5SQmtWX05XVkpfY2piQVI2bTAwMjZCRU1OTHcxVGJMcnJaelR3eGFOdUt3WmIxYWU0V2Z4ZkpKUGZXdw?oc=5"
+      },
+      {
+        "title": "哈特河发现中度毒藻蔓延 大惠灵顿地区升级红色预警",
+        "summary": "由于在大惠灵顿哈特河水域发现中等水平的毒藻及脱落藻垫，地方环境监测部门已将水域安全警报由琥珀色紧急升级为最高红色预警。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/environment/3397747/red-alert-for-hutt-river-after-toxic-algae-found"
+      },
+      {
+        "title": "新西兰司法部通报每年超收数百万纽币罚款并办理退款",
+        "summary": "新西兰司法部最新统计披露，官方每年均多收取数百万纽币的超额交通与法庭罚款，目前正持续推进向受影响公众退款程序。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3397172/overpaid-fines-in-the-millions-of-dollars"
+      },
+      {
+        "title": "新西兰2026年道路死亡人数升至311人 警方警示反弹",
+        "summary": "新西兰警方公布临时统计数据，2026年全纽道路交通事故死亡人数达311人，比2025年增加40人，打破了近年交通伤亡改善势头。",
+        "source": "RNZ",
+        "url": "https://www.rnz.co.nz/news/emergency/3397077/annual-increase-in-road-deaths-a-reversal-of-progress-police-say"
+      },
+      {
+        "title": "新西兰公费轮椅申领面临邮编抽奖 等候期最长达两年",
+        "summary": "新西兰卫生局披露的运行数据显示，各地患者申请全额资助电动轮椅的等候时间极不均衡，平均等待期从六周至两年不等。",
+        "source": "Stuff / NZ",
+        "url": "https://www.stuff.co.nz/nz-news/361070813/postcode-lottery-leaves-some-waiting-years-electric-wheelchairs"
+      }
+    ],
+    "china": [
+      {
+        "title": "习近平新年刊文警示腐败危害 强调反腐关乎执政根基",
+        "summary": "中共中央总书记、国家主席习近平元旦首次公开发表的重要讲话强调，不坚决反腐败将动摇经济与社会稳定，甚至危及执政根基。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns"
+      },
+      {
+        "title": "广州中院依法正式宣告恒大地产破产 清算工作全面展开",
+        "summary": "继许家印一审获无期徒刑后，广州市中级人民法院正式依法宣告恒大地产集团破产，标志着这家房产巨头资产出清进入终局清算阶段。",
+        "source": "BBC中文",
+        "url": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "国铁广州局元旦客发量达296.7万人次 创同期历史新高",
+        "summary": "广铁集团通报2027年元旦假期首日客流迎来峰值，单日预计发送旅客达296.7万人次，打破该铁路局元旦单日客运历史最高纪录。",
+        "source": "南方网",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JdkY4ZTg0MlI0WVd5TjB0MFdzQTA1YWFQNjMtUUhnRnJWUUJNR3hNRUxyUGRoYUpoVFZMRklJWkFVRmtQT20tMzBxRUxpLTlmZGhhWEs0ejNQWG82c20wcHZGLU1iUVFI?oc=5"
+      },
+      {
+        "title": "中国驻古巴大使谴责美军空袭 承诺持续提供电力与人道援助",
+        "summary": "针对美军空袭古巴事件，中国驻古巴大使华新发表声明严厉谴责美方侵略行为，并重申中方将继续协助古巴应对能源危机并提供人道援助。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes"
+      },
+      {
+        "title": "中企出海逆势突围 中国消费品牌在美门店增至1165家",
+        "summary": "最新市场调研显示，尽管中美贸易争端持续，安踏、冰雪时光等中国餐饮与零售消费品牌加速拓展美国市场，直营与加盟门店总数已达1165家。",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/economy/china-economy/article/3380058/anta-bingxue-chinese-brands-rapidly-expand-us-despite-tensions"
+      }
+    ],
+    "ai": [
+      {
+        "title": "Anthropic承认误将Claude聊天与位置数据传给第三方",
+        "summary": "AI初创公司Anthropic证实，过去两年中非故意地将Claude用户的对话标题和地理位置信息上传到了第三方反欺诈平台Sift。",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      },
+      {
+        "title": "全美多州2027年科技新规生效 强监管AI深度伪造与算法",
+        "summary": "2027年元旦起，美国多个州关于前沿AI模型透明度要求、未成年人社交算法推荐禁令以及未披露AI深度伪造标识的新法案正式实施。",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+      },
+      {
+        "title": "前沿AI模型推导怪异新型数学 突破人类专家认知边界",
+        "summary": "科技研究显示，前沿AI系统在逻辑与抽象推理领域展现出自创思维雏形，已开始提出让顶尖数学家感到匪夷所思的全新数学规律。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      },
+      {
+        "title": "行业报告指2027年AI调用成本下探但大模型研发成本暴涨",
+        "summary": "业内投资人与初创团队预测，2027年AI算力使用成本将明显下降，但尖端基座模型的研发门槛与算力资本开支将急剧飙升。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+      },
+      {
+        "title": "OpenAI与Anthropic业务扩张 行业总结初创企业生存法则",
+        "summary": "针对头部大模型实验室频繁挤压上下游软件生态的现状，硅谷投资人与多位技术高管为2027年AI垂直创业团队提出五大差异化生存策略。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+      }
+    ]
+  },
+  "en_edition": {
+    "en_editors_note": "Good morning. As 2027 begins, geopolitical friction and tech governance are intensifying in tandem. Donald Trump has raised tariffs on Canadian vehicles to 35% whilst easing military rhetoric against Iran. Meanwhile, US states have enforced strict rules on deepfakes, and Anthropic has admitted to a serious data leak. Across physical and digital frontiers, security boundaries are hardening rapidly.",
+    "top_10_news": [
+      {
+        "rank": "01",
+        "category": "World",
+        "headline": "Donald Trump Hikes Tariffs on Canadian Vehicles to 35% Rekindling Trade Dispute",
+        "summary": "The United States has raised tariffs on Canadian passenger vehicles and parts from 25% to 35%. While lower than earlier threats to double duties, the sudden move reignites bilateral friction and threatens integrated automotive supply chains across North America.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+      },
+      {
+        "rank": "02",
+        "category": "World",
+        "headline": "Donald Trump Pauses Imminent Iran Strike Plans Following Tehran Military Warning",
+        "summary": "Donald Trump has stated that Washington has no immediate plans for military strikes against Iran, stepping back from earlier threats. The shift follows stern warnings from Tehran that its armed forces are fully mobilised to repel any foreign aggression.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "03",
+        "category": "World",
+        "headline": "Russia and Ukraine Exchange Prisoners of War During Forty-Eight-Hour Ceasefire",
+        "summary": "Russia and Ukraine have carried out a fresh prisoner exchange during an agreed 48-hour New Year ceasefire. Despite mutual accusations of minor violations along the front line, officials confirm the temporary truce is broadly holding across major combat sectors.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": "04",
+        "category": "Tech & AI",
+        "headline": "Sweeping State AI Regulations Take Effect Across United States for 2027",
+        "summary": "Stricter technology laws took effect across several American states on New Year's Day. The measures impose mandatory transparency standards for frontier artificial intelligence models, prohibit algorithmic feeds for minors, and penalise undisclosed AI-generated deepfakes across public platforms.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+      },
+      {
+        "rank": "05",
+        "category": "Tech & AI",
+        "headline": "Anthropic Discloses Unintended Sharing of Claude User Data with Fraud Platform",
+        "summary": "Artificial intelligence firm Anthropic has confirmed that user conversation titles and approximate geographic locations were inadvertently shared with fraud-prevention platform Sift over the past two years. The startup assured customers that sensitive chat bodies remained strictly uncompromised.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      },
+      {
+        "rank": "06",
+        "category": "Tech & AI",
+        "headline": "Frontier AI Models Formulate Unconventional Mathematics Baffling Human Academic Experts",
+        "summary": "New research reveals that advanced AI systems are developing novel abstract logic independently, uncovering mathematical rules that challenge established human reasoning. Leading academics note these emergent patterns suggest artificial intelligence may be formulating entirely unfamiliar cognitive frameworks.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      },
+      {
+        "rank": "07",
+        "category": "Asia-Pacific",
+        "headline": "Xi Jinping Warns Corruption Threatens Social Stability and Party Governance Foundations",
+        "summary": "In his first published remarks of 2027, Chinese President Xi Jinping warned that failing to combat corruption decisively could derail economic stability and undermine the party's ruling foundation. He urged unyielding discipline across all levels of government.",
+        "source": "SCMP",
+        "url": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns"
+      },
+      {
+        "rank": "08",
+        "category": "Asia-Pacific",
+        "headline": "Devastating Avalanche in Remote Kashmir Valley Leaves at Least Sixty-Five Dead",
+        "summary": "Indian officials have confirmed that a massive avalanche buried a remote village in the Gurez sector of Kashmir, claiming at least 65 lives. Severe telecommunication blackouts delayed rescue reports for several days as heavy snow hampered emergency operations.",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+      },
+      {
+        "rank": "09",
+        "category": "New Zealand",
+        "headline": "New Zealand Police Disconnect Applications Following Suspicious Core Server Activity",
+        "summary": "New Zealand Police have taken multiple operational applications offline as a precautionary measure after detecting suspicious network activity on internal servers. Specialist cybersecurity teams are investigating the potential intrusion to ensure sensitive policing systems remain secure.",
+        "source": "Stuff",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekVib0cya1UtcEc0OHUtWllxSWlQalNjUUFIUzhOUDZadnA5NDV4ejd3WFRFTGtPTjQzRlFXekFuMDdRbEpKZzdjZFpBNGdHbHFveEsyNnNueGE3TnhURnBobU12RVdPSkRfNkdSSXB4T0c2N0pKc09vVE5SQmtWX05XVkpfY2piQVI2bTAwMjZCRU1OTHcxVGJMcnJaelR3eGFOdUt3WmIxYWU0V2Z4ZkpKUGZXdw?oc=5"
+      },
+      {
+        "rank": "10",
+        "category": "World",
+        "headline": "Israeli Ground Armour Advances into Southern Syria's Wadi al-Raqad Area",
+        "summary": "Israeli ground forces equipped with tanks have advanced into the Wadi al-Raqad area of southern Syria's Daraa province on New Year's Day. The military push marks a significant escalation in regional operations along the volatile border zone.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss"
+      }
+    ]
+  }
+}
